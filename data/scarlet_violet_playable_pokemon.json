@@ -32316,6 +32316,12 @@
     "total_source_images": 1025,
     "image_entries_linked": 826,
     "forms_policy": "Alle Formen derselben Art verweisen auf dasselbe hochauflösende Basisbild. Alternative Formbilder aus alt_images.rar werden nicht für einzelne Pokémonseiten verwendet.",
-    "repository_asset_status": "Metadaten und Zielpfade sind zugeordnet; die Binärdateien müssen noch unter assets/pokemon/large/ abgelegt und per Git LFS hochgeladen werden."
+    "repository_asset_status": "Metadaten und Zielpfade sind zugeordnet; die Binärdateien müssen noch unter assets/pokemon/large/ abgelegt und per Git LFS hochgeladen werden.",
+    "unique_national_dex_numbers_linked": 733,
+    "form_entries_linked": 826,
+    "archive_entry_distribution": {
+      "large_images_2.rar": 382,
+      "large_images_1.rar": 444
+    }
   }
 }
