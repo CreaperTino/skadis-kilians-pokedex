@@ -10,29 +10,9 @@
       "Wenn Quiekel einen Gegner angreift, stellen sich die Borsten auf seinem Rücken kerzengerade auf. Außerdem reagiert es äußerst empfindlich auf Geräusche."
     ],
     [
-      222,
-      "Corasonn",
-      "Abgebrochene Äste auf seinem Kopf wachsen wieder nach. Besonders schöne Äste werden von Menschen als Glücksbringer für eine sichere Geburt aufbewahrt."
-    ],
-    [
-      223,
-      "Remoraid",
-      "Das Wasser, das Remoraid aus seinem Maul schießt, trifft sogar bewegliche Beute aus großer Entfernung mit erstaunlicher Genauigkeit."
-    ],
-    [
-      224,
-      "Octillery",
-      "Octillery versteckt sich am liebsten in Höhlen oder Gefäßen wie Töpfen. Von dort aus spritzt es Tinte auf seine Gegner, bevor es angreift."
-    ],
-    [
       225,
       "Botogel",
       "Botogel trägt den ganzen Tag Nahrung mit sich herum. Es gibt Geschichten von Menschen, die sich verirrt hatten und dank seiner Essensvorräte gerettet wurden."
-    ],
-    [
-      226,
-      "Mantax",
-      "Wenn Mantax beim Schwimmen genügend Geschwindigkeit erreicht, springt es aus dem Wasser und gleitet weit über die Wellen hinweg."
     ],
     [
       227,
@@ -90,11 +70,6 @@
       "Kapoera greift mit Tritten an, während es sich um die eigene Achse dreht. Dreht es sich schnell genug, kann es sich sogar in den Boden bohren."
     ],
     [
-      238,
-      "Kussilla",
-      "Schon der kleinste Schmutzfleck im Gesicht bringt Kussilla dazu, sich sofort zu waschen. Wird dagegen sein Körper schmutzig, scheint es das kaum zu stören."
-    ],
-    [
       239,
       "Elekid",
       "Nähert sich ein Gewitter, wird Elekid unruhig. Sobald es Donner hört, ist es kaum noch zu bändigen."
@@ -103,11 +78,6 @@
       240,
       "Magby",
       "Magby ist noch klein und etwas schreckhaft. Wenn es aufgeregt ist oder sich erschreckt, kommen Flammen aus seinem Mund und seinen Nasenlöchern."
-    ],
-    [
-      241,
-      "Miltank",
-      "Miltank produziert besonders nahrhafte Milch. Schon seit langer Zeit trägt es damit zum Leben von Menschen und Pokémon bei."
     ],
     [
       242,
@@ -153,11 +123,6 @@
       250,
       "Ho-Oh",
       "Je nach Lichteinfall schillern Ho-Ohs Federn in sieben Farben. Sie sollen den Menschen, die sie besitzen, Glück bringen. Der Legende nach lebt Ho-Oh am Fuß eines Regenbogens."
-    ],
-    [
-      251,
-      "Celebi",
-      "Celebi stammt aus der Zukunft und kann durch die Zeit reisen. Man glaubt, dass eine strahlende Zukunft bevorsteht, solange Celebi erscheint."
     ],
     [
       252,
@@ -215,41 +180,6 @@
       "Bevor Magnayen angreift, kündigt es dies deutlich an: Es knurrt tief und duckt sich dicht zum Boden. Anschließend beißt es mit seinen spitzen Fangzähnen erbarmungslos zu."
     ],
     [
-      263,
-      "Zigzachs (Galar-Form)",
-      "Dieses Zigzachs markiert sein Revier, indem es sein struppiges Fell an Bäumen reibt. Im Vergleich zu seiner ursprünglichen Form ist es freundlicher und ruhiger."
-    ],
-    [
-      264,
-      "Geradaks (Galar-Form)",
-      "Sein Fell ist kräftig und zugleich geschmeidig. Die Borsten, die es verliert, sind als Material für hochwertige Rasierpinsel begehrt."
-    ],
-    [
-      265,
-      "Waumpel",
-      "Mit den Stacheln an seinem Hinterleib schält Waumpel Baumrinde ab, um den austretenden Pflanzensaft zu trinken. Dank der Saugnäpfe an seinen Füßen kann es sogar an glatten Glasscheiben haften."
-    ],
-    [
-      266,
-      "Schaloko",
-      "Schaloko befestigt sich mit Seidenfäden an einem Ast, damit es nicht herunterfällt. Dort hängt es regungslos und wartet auf seine Entwicklung. Durch ein kleines Loch in seinem Kokon beobachtet es die Umgebung."
-    ],
-    [
-      267,
-      "Papinella",
-      "Papinella liebt den süßen Blütenstaub von Blumen. Wer eines sehen möchte, kann eine blühende Topfpflanze ans offene Fenster stellen – Papinella wird vom Duft angelockt."
-    ],
-    [
-      268,
-      "Pupeux",
-      "Pupeux spinnt mit der feinen Seide aus seinem Mund einen schützenden Kokon um den gesamten Körper. Sobald die Seide erhärtet ist, bereitet es sich darin auf seine Entwicklung vor."
-    ],
-    [
-      269,
-      "Pudox",
-      "Pudox wird instinktiv von Licht angezogen. Ganze Schwärme fliegen zu den hell erleuchteten Städten und fressen dort die Blätter von Bäumen entlang der Straßen."
-    ],
-    [
       270,
       "Loturzel",
       "Loturzel sucht nach sauberem Wasser. Wenn es längere Zeit nichts trinkt, beginnt das Blatt auf seinem Kopf zu welken."
@@ -278,16 +208,6 @@
       275,
       "Tengulist",
       "Früher fürchtete man Tengulist als Wächter des Waldes. Es kann die Gedanken seiner Gegner lesen und dadurch vorausahnen, was sie als Nächstes tun werden."
-    ],
-    [
-      276,
-      "Schwalbini",
-      "Schwalbini stellt sich selbst viel stärkeren Gegnern mutig entgegen. Auch nach einer Niederlage gibt es nicht auf. Wird es jedoch hungrig, macht es lautstark auf sich aufmerksam."
-    ],
-    [
-      277,
-      "Schwalboss",
-      "Schwalboss zieht hoch oben am Himmel elegante Kreise. Sobald es Beute entdeckt, stürzt es steil herab und packt sie mit seinen kräftigen Krallenfüßen, sodass sie kaum entkommen kann."
     ],
     [
       278,
@@ -350,36 +270,6 @@
       "Letarking liegt den ganzen Tag herum und faulenzt. Es frisst das Gras, das es erreichen kann. Ist alles abgegrast, bewegt es sich widerwillig an eine andere Stelle."
     ],
     [
-      290,
-      "Nincada",
-      "Da Nincada fast sein ganzes Leben unter der Erde verbringt, ist es beinahe blind. Stattdessen orientiert es sich mit seinen Fühlern."
-    ],
-    [
-      291,
-      "Ninjask",
-      "Sein Ruf kann Kopfschmerzen verursachen, wenn man ihn zu lange hört. Ninjask bewegt sich so schnell, dass es beinahe unsichtbar wird."
-    ],
-    [
-      292,
-      "Ninjatom",
-      "Ninjatom ist ein äußerst rätselhaftes Pokémon: Auf unerklärliche Weise erscheint es in einem Pokéball, sobald sich Nincada entwickelt."
-    ],
-    [
-      293,
-      "Flurmel",
-      "Der Ruf von Flurmel erreicht eine Lautstärke von über 100 Dezibel. Wer direkt danebensteht, wenn es losschreit, hat möglicherweise den ganzen Tag Kopfschmerzen."
-    ],
-    [
-      294,
-      "Krakeelo",
-      "Krakeelos Ohren funktionieren wie Lautsprecher. Mit den Schallwellen, die es damit erzeugt, kann es sogar ein ganzes Haus wegblasen."
-    ],
-    [
-      295,
-      "Krawumms",
-      "Früher nutzten Menschen die lauten Stimmen von Krawumms, um Nachrichten zwischen weit voneinander entfernten Städten zu übermitteln."
-    ],
-    [
       296,
       "Makuhita",
       "Makuhita trainiert seine Schlagtechnik, indem es immer wieder gegen Baumstämme haut. Einmal soll es sogar einen Kokowei geschlagen haben – und wurde daraufhin weit weggeschleudert."
@@ -400,39 +290,9 @@
       "Nasgnet bewegt sich pro Jahr weniger als drei Zentimeter. Gerät es jedoch in Schwierigkeiten, dreht es sich blitzschnell und bohrt sich in den Boden."
     ],
     [
-      300,
-      "Eneco",
-      "Eneco lässt sich leicht von allem faszinieren, was sich bewegt, und jagt solchen Dingen gern hinterher. Es verfolgt sogar seinen eigenen Schweif, bis ihm schwindelig wird."
-    ],
-    [
-      301,
-      "Enekoro",
-      "Enekoro liebt ein unabhängiges Leben und tut am liebsten, was es möchte – in seinem eigenen Tempo. Da es frisst und schläft, wann immer ihm danach ist, hat es keinen festen Tagesablauf."
-    ],
-    [
       302,
       "Zobiris",
       "Zobiris ist gefürchtet. Wenn seine Edelsteinaugen unheimlich zu leuchten beginnen, heißt es, dass es Menschen die Seele stehlen könne."
-    ],
-    [
-      303,
-      "Flunkifer",
-      "Mit seinem harmlos wirkenden Gesicht wiegt Flunkifer Gegner in Sicherheit. Dann schnappt es mit seinem riesigen, unerbittlichen Kiefer zu."
-    ],
-    [
-      304,
-      "Stollunior",
-      "Stollunior frisst Eisenerz und manchmal sogar Eisenbahnschienen. Daraus bildet es die Stahlrüstung, die seinen Körper schützt."
-    ],
-    [
-      305,
-      "Stollrak",
-      "Stollrak lebt in Bergen, in denen es reichlich Quellwasser und Eisenerz gibt. Früher kam es deshalb häufig zu Konflikten zwischen diesen Pokémon und den Menschen."
-    ],
-    [
-      306,
-      "Stolloss",
-      "Stolloss besitzt ein Horn, das dicke Eisenplatten durchbohren kann. Es rammt seine Gegner mit dem Horn voran und bringt sie so zu Fall."
     ],
     [
       307,
@@ -443,16 +303,6 @@
       308,
       "Meditalis",
       "Durch Meditation soll Meditalis die Energie in seinem Körper steigern und seinen sechsten Sinn schärfen können. Es verbirgt seine Anwesenheit, indem es mit Feldern und Bergen zu verschmelzen scheint."
-    ],
-    [
-      309,
-      "Frizelbliz",
-      "Frizelbliz speichert statische Elektrizität in seinem Fell, um sie später abzugeben. Nähert sich ein Gewitter, sprühen Funken aus seinem Körper."
-    ],
-    [
-      310,
-      "Voltenso",
-      "Voltenso stimuliert seine Muskeln mit Elektrizität und kann sich dadurch besonders schnell bewegen. Auch Muskelkater lindert es mit Strom, sodass es sich rasch erholt."
     ],
     [
       311,
@@ -475,11 +325,6 @@
       "Illumise lockt mit einem süßen Duft ganze Schwärme von Volbeat an. Sind alle versammelt, führt es sie an und lässt sie leuchtende geometrische Muster an den Nachthimmel zeichnen."
     ],
     [
-      315,
-      "Roselia",
-      "Die Blüten von Roselia verströmen einen entspannenden Duft. Je kräftiger das Aroma ist, desto gesünder ist Roselia."
-    ],
-    [
       316,
       "Schluppuck",
       "Fast Schluppucks gesamter Körper besteht aus seinem Magen. Deshalb kann es sogar Dinge verschlucken, die genauso groß sind wie es selbst. Eine besondere Flüssigkeit in seinem Magen verdaut nahezu alles."
@@ -488,26 +333,6 @@
       317,
       "Schlukwech",
       "Entdeckt Schlukwech Beute, verspritzt es aus seinen Poren eine äußerst giftige Flüssigkeit. Ist die Beute dadurch geschwächt, verschlingt es sie mit seinem riesigen Maul im Ganzen."
-    ],
-    [
-      318,
-      "Kanivanha",
-      "Allein greift Kanivanha nicht an – selbst dann nicht, wenn es Beute entdeckt. Es wartet, bis weitere Kanivanha dazukommen. Erst dann greifen sie gemeinsam an."
-    ],
-    [
-      319,
-      "Tohaido",
-      "Sobald Tohaido die Witterung seiner Beute aufnimmt, stößt es Wasser aus seiner hinteren Körperöffnung aus und schießt mit bis zu 120 Kilometern pro Stunde auf sein Ziel zu."
-    ],
-    [
-      320,
-      "Wailmer",
-      "Wailmer spritzt gern Wasserfontänen aus den Nasenlöchern oberhalb seiner Augen, um andere zu beeindrucken. Jeden Tag frisst es eine ganze Tonne an Lusardin."
-    ],
-    [
-      321,
-      "Wailord",
-      "Wenn Wailord aus dem Wasser springt und mit seinem gewaltigen Körper wieder auf die Wasseroberfläche kracht, kann die entstehende Druckwelle Gegner außer Gefecht setzen."
     ],
     [
       322,
@@ -533,11 +358,6 @@
       326,
       "Groink",
       "Groink verstärkt mit den schwarzen Perlen an seinem Körper seine Psycho-Kräfte, um Gegner vollständig zu kontrollieren. Wenn es diese Kräfte einsetzt, wird sein Atem schwer und schnaufend."
-    ],
-    [
-      327,
-      "Pandir",
-      "Pandir macht wackelige, unsichere Schritte und stolpert häufig. Wenn es lange läuft, wird ihm schlecht."
     ],
     [
       328,
@@ -585,16 +405,6 @@
       "Vipitis und Sengo sind seit Generationen erbitterte Rivalen. Die Narben auf seinem Körper zeugen von ihren heftigen Kämpfen. Im Kampf setzt Vipitis seinen schwertscharfen Schweif ein."
     ],
     [
-      337,
-      "Lunastein",
-      "Die Mondphasen scheinen Einfluss auf Lunasteins Kräfte zu haben. Besonders aktiv ist es in Nächten mit Vollmond."
-    ],
-    [
-      338,
-      "Sonnfel",
-      "Wenn Sonnfel sich um die eigene Achse dreht, strahlt es Licht aus, das dem der Sonne ähnelt und seine Gegner blendet."
-    ],
-    [
       339,
       "Barschwa",
       "Barschwas schleimiger Körper ist nur schwer zu greifen. In einer bestimmten Region erzählt man sich, dass es aus hart gewordenem Schlamm entstanden sei."
@@ -615,36 +425,6 @@
       "Krebutack ist ein rauer Geselle, der wild mit seinen riesigen Scheren um sich schlägt. Es soll äußerst schwierig sein, es aufzuziehen."
     ],
     [
-      343,
-      "Puppance",
-      "Puppance bewegt sich, indem es sich auf seinem einzigen Fuß um die eigene Achse dreht. Manche Exemplare wurden sogar dabei beobachtet, wie sie auf dem Kopf rotierten."
-    ],
-    [
-      344,
-      "Lepumentas",
-      "Dieses geheimnisvolle Pokémon soll ursprünglich eine Tonfigur gewesen sein, die vor mehr als 20.000 Jahren hergestellt wurde."
-    ],
-    [
-      345,
-      "Liliep",
-      "Liliep wurde aus einem Fossil wieder zum Leben erweckt. Vor etwa 100 Millionen Jahren lebte es in warmen Meeren."
-    ],
-    [
-      346,
-      "Wielie",
-      "Wielie hat kurze Beine und kann deshalb nicht besonders schnell laufen. Dafür kann es seinen Hals und seine Tentakel auf mehr als das Dreifache ihrer normalen Länge ausstrecken, um Beute zu fangen."
-    ],
-    [
-      347,
-      "Anorith",
-      "Anorith wurde aus einem Fossil wieder zum Leben erweckt. Vor etwa 100 Millionen Jahren lebte es im Meer und jagte mit seinen beiden Klauen."
-    ],
-    [
-      348,
-      "Armaldo",
-      "Nach seiner Entwicklung verließ Armaldo das Wasser und kam an Land. Sein Unterkörper wurde dabei besonders kräftig, und Schläge mit seinem Schweif sind verheerend."
-    ],
-    [
       349,
       "Barschwa",
       "Obwohl Barschwa wenig attraktiv wirkt und kaum beliebt ist, besitzt es eine erstaunliche Lebenskraft. Deshalb ist es auch Gegenstand wissenschaftlicher Untersuchungen."
@@ -653,16 +433,6 @@
       350,
       "Milotic",
       "Milotic hat viele Künstler zu ihren Werken inspiriert. Manche halten es sogar für das schönste aller Pokémon."
-    ],
-    [
-      351,
-      "Formeo",
-      "Formeo verändert seine Gestalt je nach Wetterlage. Ursache dafür ist offenbar eine chemische Reaktion und nicht sein eigener Wille."
-    ],
-    [
-      352,
-      "Kecleon",
-      "Kecleon verändert seine Farbe, um mit seiner Umgebung zu verschmelzen. Wird es zu lange nicht beachtet, schmollt es und zeigt sich überhaupt nicht mehr."
     ],
     [
       353,
@@ -695,16 +465,6 @@
       "Palimpalim lässt seinen Ruf in seinem hohlen Körper widerhallen. Wird es wütend, erzeugt sein Ruf Ultraschallwellen, die Gegner weit fortschleudern können."
     ],
     [
-      359,
-      "Absol",
-      "Absol ist so schnell wie der Wind und durchstreift Felder und Berge. Sein gebogenes, sichelförmiges Horn nimmt die Anzeichen von Naturkatastrophen äußerst empfindlich wahr."
-    ],
-    [
-      360,
-      "Isso",
-      "Isso bewegt sich meist in Gruppen. Die einzelnen Pokémon drängen sich eng aneinander, um ihren Kampfgeist zu stärken."
-    ],
-    [
       361,
       "Schneppke",
       "Man sagt, dass Schneppke starken Schneefall auslösen, wenn man sie um Mitternacht sieht. Sie ernähren sich von Schnee und Eis."
@@ -713,41 +473,6 @@
       362,
       "Firnontor",
       "Firnontors Körper besteht aus Eis, das selbst durch Feuer nicht schmilzt. Es kann die Feuchtigkeit in der Luft augenblicklich gefrieren lassen."
-    ],
-    [
-      363,
-      "Seemops",
-      "Seemops besitzt eine dicke Fettschicht und einen auffallend runden Körper. Es kommt schneller voran, wenn es rollt, statt zu laufen."
-    ],
-    [
-      364,
-      "Seejong",
-      "Seejong lebt auf treibenden Eisschollen. Wenn es auf die Jagd geht, schwimmt es los und spürt seine Beute mit seinem Geruchssinn auf."
-    ],
-    [
-      365,
-      "Walraisa",
-      "Walraisa leben in Herden von 20 bis 30 Tieren. Taucht eine Gefahr auf, beschützt das Leittier die Gruppe mit seinem Leben."
-    ],
-    [
-      366,
-      "Perlu",
-      "Auch wenn Perlu harmlos aussieht, ist es ein Fleischfresser. Es schnappt seine Beute zwischen den beiden Schalenhälften ein und lässt erst wieder los, wenn sie sich nicht mehr bewegt."
-    ],
-    [
-      367,
-      "Aalabyss",
-      "Aalabyss ist kein besonders guter Schwimmer. Es lockt Beute mit seinem Schweif an und verschlingt sie, sobald sie nahe genug herankommt."
-    ],
-    [
-      368,
-      "Saganabyss",
-      "Die Körperfarbe von Saganabyss verändert sich je nach Wassertemperatur. Die Exemplare aus Alola besitzen eine besonders leuchtende, beinahe blendende Farbe."
-    ],
-    [
-      369,
-      "Relicanth",
-      "Seine steinharten Schuppen und die mit Öl gefüllten Schwimmblasen ermöglichen es Relicanth, dem enormen Wasserdruck in der Tiefsee standzuhalten."
     ],
     [
       370,
@@ -895,16 +620,6 @@
       "Die Muskeln in Staraptors Flügeln und Beinen sind sehr kräftig. Es kann problemlos fliegen, während es ein kleines Pokémon mit seinen Krallen festhält."
     ],
     [
-      399,
-      "Bidiza",
-      "Bidiza besitzt starke Nerven und lässt sich durch nichts aus der Ruhe bringen. Außerdem ist es beweglicher und aktiver, als es auf den ersten Blick wirkt."
-    ],
-    [
-      400,
-      "Bidifas",
-      "Bidifas baut sein Nest fleißig aus Ästen und Wurzeln, die es zuvor mit seinen kräftigen Schneidezähnen zerkleinert hat."
-    ],
-    [
       401,
       "Zirpurze",
       "Zirpurze verständigt sich mit anderen, indem es seine Fühler gegeneinanderschlägt. Die dabei entstehenden Geräusche sind typisch für den Herbst."
@@ -930,16 +645,6 @@
       "Luxtra kann durch feste Gegenstände hindurchsehen. Selbst Beute, die sich hinter dicken Mauern versteckt, entdeckt es sofort."
     ],
     [
-      406,
-      "Knospi",
-      "Der Blütenstaub, den Knospi freisetzt, enthält Gift. Wird es mit besonders sauberem Wasser aufgezogen, wird dieses Gift sogar noch stärker."
-    ],
-    [
-      407,
-      "Roserade",
-      "Roserade betört seine Gegner zunächst mit seinem süßen Duft. Anschließend schlägt es mit seinen dornigen Peitschen zu."
-    ],
-    [
       408,
       "Koknodon",
       "Koknodon ist ein urzeitliches Pokémon mit einem harten, robusten Schädel. Besonders intelligent ist es allerdings nicht."
@@ -958,21 +663,6 @@
       411,
       "Bollterus",
       "Die riesigen, harten Gesichtsknochen von Bollterus wurden zunächst für seine Wirbelsäule gehalten. Erst nachdem das Pokémon erfolgreich wiederbelebt worden war, erkannte man den Irrtum."
-    ],
-    [
-      412,
-      "Burmy",
-      "Um sich vor kalten Winterwinden zu schützen, hüllt Burmy sich in einen Mantel aus Zweigen und Blättern."
-    ],
-    [
-      413,
-      "Burmadame",
-      "Das Aussehen von Burmadame hängt davon ab, an welchem Ort es sich entwickelt hat. Die Materialien seiner Umgebung werden dabei Teil seines Körpers."
-    ],
-    [
-      414,
-      "Moterpel",
-      "Moterpel liebt den Nektar von Blumen und stiehlt den Honig, den Wadribie gesammelt hat."
     ],
     [
       415,
@@ -1000,16 +690,6 @@
       "Bojelin hält sich mit seinem gut entwickelten Schwimmkörper über Wasser. Es hilft sogar dabei, Menschen zu retten, die zu ertrinken drohen."
     ],
     [
-      420,
-      "Kikugi",
-      "Kikugi huscht flink umher, um den Schnäbeln von Vogel-Pokémon zu entkommen, die es auf seine kleine, nährstoffreiche Kugel abgesehen haben."
-    ],
-    [
-      421,
-      "Kinoso",
-      "Als Knospe bewegt sich Kinoso kaum. Es sitzt ruhig und geduldig da und wartet darauf, dass die Sonne wieder scheint."
-    ],
-    [
       422,
       "Schalellos",
       "Der Lebensraum beeinflusst den Körperbau von Schalellos. Einer Theorie zufolge entsteht seine unterschiedliche Gestalt durch das Leben in warmen Meeresströmungen."
@@ -1035,16 +715,6 @@
       "Manche sagen, Drifzepeli bestehe aus Seelen, die voller Reue sind und lautlos durch die Abenddämmerung schweben."
     ],
     [
-      427,
-      "Haspiror",
-      "Sind beide Ohren von Haspiror eingerollt, stimmt etwas mit seinem Körper oder seiner Gefühlswelt nicht. Dann braucht es ganz besonders viel Fürsorge."
-    ],
-    [
-      428,
-      "Schlapor",
-      "Schlapor behält seine Umgebung ständig aufmerksam im Blick. Nähert sich Gefahr, wehrt es sich mit äußerst kraftvollen Tritten."
-    ],
-    [
       429,
       "Traunmagil",
       "Traunmagil ist für seinen Zorn und die Flüche gefürchtet, die es verbreitet. Manchmal wirkt es jedoch auch Zauber, die Menschen helfen."
@@ -1053,16 +723,6 @@
       430,
       "Kramshef",
       "Kramshef verzeiht seinen Untergebenen weder Fehler noch Verrat. Nur so kann es die Ordnung innerhalb seines Schwarms aufrechterhalten."
-    ],
-    [
-      431,
-      "Charmian",
-      "Ist Charmian unzufrieden, fährt es seine Krallen aus. Fühlt es sich wohl, schnurrt es. Gerade seine wechselhafte Art macht es bei manchen Menschen beliebt."
-    ],
-    [
-      432,
-      "Shnurgarst",
-      "Findet Shnurgarst ein besonders gemütliches Nest, nimmt es dieses kurzerhand für sich selbst in Anspruch – auch wenn es einem anderen Pokémon gehört."
     ],
     [
       433,
@@ -1095,19 +755,9 @@
       "Mobai sondert sowohl Schweiß als auch Tränen über seine Augen ab. Der Schweiß schmeckt leicht salzig, die Tränen dagegen ein wenig bitter."
     ],
     [
-      439,
-      "Pantimimi",
-      "Pantimimi ahmt alle nach, die es sieht. Besonders fleißig übt es jedoch die eleganten Tanzschritte von Pantifrost."
-    ],
-    [
       440,
       "Wonneira",
       "Wonneira ahmt Chaneira nach und legt dafür einen eiförmigen Stein in seinen Bauchbeutel. Diesen Stein behandelt es wie einen kostbaren Schatz."
-    ],
-    [
-      441,
-      "Plaudagei",
-      "Plaudagei ahmt die Rufe anderer Pokémon nach, damit diese glauben, es gehöre zu ihrer Art. So greifen sie es nicht an."
     ],
     [
       442,
@@ -1155,16 +805,6 @@
       "Manchmal bleiben Steine in den Öffnungen an Hippoterus' Körper stecken. Lithomith helfen ihm, diese zu entfernen. Dafür kümmert sich Hippoterus um die kleinen Pokémon."
     ],
     [
-      451,
-      "Pionskora",
-      "Pionskora gräbt sich in den Sand ein und wartet geduldig darauf, dass Beute in seine Nähe kommt. Es und Thermopod haben gemeinsame Vorfahren."
-    ],
-    [
-      452,
-      "Piondragi",
-      "Piondragis Gift ist äußerst stark, doch es setzt es nur selten ein. Lieber verlässt es sich auf seine körperliche Kraft und richtet mit seinen gewaltigen Scheren großen Schaden an."
-    ],
-    [
       453,
       "Glibunkel",
       "Mit seinen giftgefüllten Backentaschen erzeugt Glibunkel unheimliche Geräusche. Schrecken seine Gegner zurück, stößt es blitzschnell mit seinem Giftstachel zu."
@@ -1175,11 +815,6 @@
       "Toxiquak springt auf seine Gegner zu und verletzt sie mit seinen giftigen Krallen. Schon ein kleiner Kratzer reicht aus, um einen Gegner kampfunfähig zu machen."
     ],
     [
-      455,
-      "Venuflibis",
-      "Venuflibis lockt Beute mit seinem süßlich duftenden Speichel an und schnappt dann zu. Für eine Mahlzeit braucht es einen ganzen Tag."
-    ],
-    [
       456,
       "Finneon",
       "Wenn es dunkel wird, beginnen die rosafarbenen Muster von Finneon zu leuchten. Taucher mögen diese Pokémon sehr. Manche Ferienanlagen füttern sie deshalb, damit sie in der Nähe bleiben."
@@ -1188,11 +823,6 @@
       457,
       "Lumineon",
       "Tief unten am Meeresgrund gibt es nur wenig Beute. Deshalb kommt es zwischen Lumineon und Lanturn häufig zu heftigen Streitigkeiten um Nahrung."
-    ],
-    [
-      458,
-      "Mantirps",
-      "Mantirps aus Galar wirken etwas träge. Möglicherweise liegt das an den besonders kalten Gewässern, in denen sie dort leben."
     ],
     [
       459,
@@ -1215,19 +845,9 @@
       "Manche glauben, Magnezone empfange über die Antenne auf seinem Kopf Signale aus dem Weltall und werde von einem geheimnisvollen Wesen gesteuert."
     ],
     [
-      463,
-      "Schlurplek",
-      "Schlurpleks ungewöhnlich lange Zunge kann ein Vielfaches seiner Körperlänge erreichen. Bis heute weiß niemand genau, wie sie sich so weit ausstrecken kann."
-    ],
-    [
       464,
       "Rihornior",
       "Rihornior kann in die Öffnungen seiner Arme bis zu drei Geschosse laden. Es verschießt damit entweder Felsen oder sogar Kiesling."
-    ],
-    [
-      465,
-      "Tangoloss",
-      "Tangoloss kann seine beiden Arme beliebig weit ausstrecken. Neuere Forschungen haben gezeigt, dass diese Arme tatsächlich aus Bündeln von Ranken bestehen."
     ],
     [
       466,
@@ -1238,11 +858,6 @@
       467,
       "Magbrant",
       "Wenn Magbrant tief einatmet, lodert das Feuer in seinem Bauch stärker auf. Dabei kann es eine Temperatur von über 2.000 Grad Celsius erreichen."
-    ],
-    [
-      468,
-      "Togekiss",
-      "Togekiss hält sich niemals in der Nähe von Streit oder Unruhen auf. In letzter Zeit wird es überhaupt nur noch äußerst selten gesehen."
     ],
     [
       469,
@@ -1370,11 +985,6 @@
       "Den Legenden von Sinnoh zufolge schlüpfte Arceus aus einem Ei und erschuf alles, was es auf dieser Welt gibt."
     ],
     [
-      494,
-      "Victini",
-      "Victini bringt den Sieg. Man sagt, dass Trainer, die mit Victini unterwegs sind, jeden Kampf und jede Begegnung gewinnen."
-    ],
-    [
       495,
       "Serpifeu",
       "Sonnenlicht macht Serpifeus Bewegungen schneller. Mit seinen Ranken kann es geschickter umgehen als mit seinen Händen."
@@ -1420,96 +1030,6 @@
       "In der Zeit, in der ein Gegner blinzelt, kann Admurai die Klingen an seinen Vorderbeinen ziehen und wieder in ihre Scheiden zurückstecken."
     ],
     [
-      504,
-      "Nagelotz",
-      "Nagelotz bewahrt Nahrung in seinen Backentaschen auf und kann damit tagelang Wache halten. Mit seinem Schweif verständigt es sich mit anderen."
-    ],
-    [
-      505,
-      "Kukmarda",
-      "Kukmarda bringt seinen Körper und seine Augen mit einem leuchtenden Stoff zum Glühen. Damit blendet es angreifende Gegner."
-    ],
-    [
-      506,
-      "Yorkleff",
-      "Yorkleff ist mutig, aber auch vorsichtig. Mit dem weichen Fell in seinem Gesicht nimmt es Informationen über seine Umgebung auf."
-    ],
-    [
-      507,
-      "Terribark",
-      "Terribark ist sehr intelligent und freundlich. Deshalb gibt es die Theorie, dass es das erste Pokémon war, das eine enge Partnerschaft mit Menschen einging."
-    ],
-    [
-      508,
-      "Bissbark",
-      "Bissbark lebt gern mit Menschen zusammen. Selbst ein wild gefangenes Bissbark fasst bereits nach etwa drei Tagen Vertrauen zu ihnen."
-    ],
-    [
-      509,
-      "Felilou",
-      "Felilou stiehlt Menschen Dinge, nur um sich an deren verärgerten Reaktionen zu erfreuen. Mit dem Pokémon Kleptifux verbindet es eine Rivalität."
-    ],
-    [
-      510,
-      "Kleoparda",
-      "Lass dich nicht von Kleopardas wunderschönem Fell und seiner eleganten Gestalt täuschen. Es ist launisch und kann äußerst grausam sein."
-    ],
-    [
-      511,
-      "Vegimak",
-      "Vegimak teilt das Blatt auf seinem Kopf mit erschöpften Pokémon. Diese Blätter sollen beruhigend wirken und Stress lindern."
-    ],
-    [
-      512,
-      "Vegichita",
-      "Vegichita greift Gegner mit Schlägen seines dornigen Schweifs an. Es besitzt ein wildes und ungestümes Temperament."
-    ],
-    [
-      513,
-      "Grillmak",
-      "Grillmak ist sehr intelligent und röstet Beeren, bevor es sie frisst. Außerdem hilft es gern Menschen."
-    ],
-    [
-      514,
-      "Grillchita",
-      "Im Körper von Grillchita brennt eine Flamme. Es schleudert Glut von seinem Kopf und Schweif, um Gegner zu versengen."
-    ],
-    [
-      515,
-      "Sodamak",
-      "Das Wasser, das Sodamak in seinem Haarschopf speichert, ist reich an Nährstoffen. Mit seinem Schweif verteilt es dieses Wasser auf Pflanzen."
-    ],
-    [
-      516,
-      "Sodachita",
-      "Der Wasserstrahl, den Sodachita mit hohem Druck aus seinem Schweif schießt, ist so stark, dass er sogar eine Betonwand zerstören kann."
-    ],
-    [
-      517,
-      "Somniam",
-      "Spät in der Nacht taucht Somniam neben den Kopfkissen von Menschen auf. Es ernährt sich von Träumen, wobei die Muster auf seinem Körper schwach leuchten."
-    ],
-    [
-      518,
-      "Somnivora",
-      "Wenn dunkler Nebel aus Somnivoras Körper aufsteigt, sollte man ihm nicht zu nahe kommen. Sonst können die eigenen Albträume Wirklichkeit werden."
-    ],
-    [
-      519,
-      "Dusselgurr",
-      "Dusselgurr folgt Menschen überallhin. Wer Futter ausstreut, sollte vorsichtig sein: Es können sich auf einmal mehrere Hundert dieser Pokémon versammeln."
-    ],
-    [
-      520,
-      "Navitaub",
-      "Navitaub fliegt recht schnell. Ganz gleich, wie weit es sich von zu Hause entfernt – es findet immer zu seinem Trainer und seinem Nest zurück."
-    ],
-    [
-      521,
-      "Fasasnob",
-      "Fasasnob ist ein hervorragender Flieger. Weibchen besitzen besonders viel Ausdauer, während Männchen schneller fliegen können."
-    ],
-    [
       522,
       "Elezeba",
       "Wenn Gewitterwolken den Himmel verdunkeln, taucht Elezeba auf. Mit seiner Mähne fängt es Blitze ein und speichert die elektrische Energie."
@@ -1520,31 +1040,6 @@
       "Dieses temperamentvolle Pokémon schießt Blitze aus seiner Mähne in alle Richtungen, wenn es ungestüm umherläuft."
     ],
     [
-      524,
-      "Kiesling",
-      "Kiesling ist so hart wie Stahl. Offenbar wird sein Körper jedoch etwas weicher, wenn er längere Zeit in Wasser liegt."
-    ],
-    [
-      525,
-      "Sedimantur",
-      "Beginnen die orangefarbenen Kristalle an Sedimanturs Körper zu leuchten, ist Vorsicht geboten: Gleich stößt es kräftige Energiestöße aus."
-    ],
-    [
-      526,
-      "Brockoloss",
-      "Dieses robuste Pokémon ist häufig auf Baustellen und in Bergwerken anzutreffen. Dort arbeitet es sogar mit Menschen und Copperajah zusammen."
-    ],
-    [
-      527,
-      "Fleknoil",
-      "Wenn du in einer Höhle an der Decke viele herzförmige Abdrücke entdeckst, ist das ein Zeichen dafür, dass dort Fleknoil leben."
-    ],
-    [
-      528,
-      "Fletiamo",
-      "Die starken Schallwellen, die Fletiamo erzeugt, kosten es viel Kraft. Danach kann es eine Weile nicht mehr fliegen."
-    ],
-    [
       529,
       "Rotomurf",
       "Rotomurf legt seine Krallen aneinander und dreht sich blitzschnell um die eigene Achse. So wirbelt es auf seine Beute zu."
@@ -1553,11 +1048,6 @@
       530,
       "Stalobor",
       "Manche Tunnel, die wie natürliche Höhlen aussehen, wurden in Wirklichkeit von Stalobor gegraben."
-    ],
-    [
-      531,
-      "Ohrdoch",
-      "Ohrdoch besitzt ein außergewöhnlich gutes Gehör. Selbst einen kleinen Stein, der mehr als einen Kilometer entfernt über den Boden rollt, kann es hören."
     ],
     [
       532,
@@ -1575,31 +1065,6 @@
       "Der Beton, den Meistagrif mischt, ist deutlich widerstandsfähiger als gewöhnlicher Beton – obwohl beide aus denselben Bestandteilen bestehen."
     ],
     [
-      535,
-      "Schallquap",
-      "Zarte Wellen, die über die Wasseroberfläche gleiten, verraten, dass Schallquap darunter mit hoher Stimme singen."
-    ],
-    [
-      536,
-      "Mebrana",
-      "Mebrana schwächt seine Beute mit Schallwellen, die starke Kopfschmerzen verursachen können. Anschließend fängt es sie mit seiner klebrigen Zunge."
-    ],
-    [
-      537,
-      "Branawarz",
-      "Die Erhebungen auf Branawarz' Körper vibrieren und lösen Erschütterungen aus, die an Erdbeben erinnern. Branawarz und Glibunkel sind eng miteinander verwandt."
-    ],
-    [
-      538,
-      "Jiutesto",
-      "Jiutesto beherrscht Wurftechniken meisterhaft. Mit jedem Kampf wird sein Gürtel dunkler, weil er den Schweiß seines Trägers aufnimmt."
-    ],
-    [
-      539,
-      "Karadonis",
-      "Wer Karadonis hoch oben in den Bergen beim unerbittlichen Krafttraining beobachtet, sollte es am besten ruhig und ungestört weitermachen lassen."
-    ],
-    [
       540,
       "Waumboll",
       "Waumboll fertigt seine Kleidung selbst: Es zerkaut Blätter und näht sie mit klebrigen Fäden zusammen, die es aus seinem Mund spinnt."
@@ -1613,21 +1078,6 @@
       542,
       "Matrifol",
       "Findet Matrifol ein kleines Pokémon, fertigt es ihm aus Blättern ein Kleidungsstück. Dafür verwendet es klebrige Seide, die es aus seinem Mund spinnt."
-    ],
-    [
-      543,
-      "Toxiped",
-      "Toxiped und Thermopod sind miteinander verwandt. Begegnen sich die beiden Arten, kommt es jedoch häufig zu heftigen Kämpfen."
-    ],
-    [
-      544,
-      "Rollum",
-      "Rollum dreht sich blitzschnell um die eigene Achse und rammt seine Gegner. Dabei erreicht es eine Höchstgeschwindigkeit von etwas mehr als 95 Kilometern pro Stunde."
-    ],
-    [
-      545,
-      "Cerapendra",
-      "Cerapendra packt seine Beute mit den Klauen an seinem Hals, schleudert sie zu Boden und verletzt sie anschließend mit seinen giftigen Stacheln."
     ],
     [
       546,
@@ -1670,31 +1120,6 @@
       "Rabigator wird auch „Tyrann der Wüste“ genannt. Mit seinem gewaltigen Kiefer kann es selbst dicke Eisenplatten mühelos durchbeißen."
     ],
     [
-      554,
-      "Flampion",
-      "Flampion bezieht seine Kraft aus dem Feuer in seinem Körper. Erlischt die Flamme beinahe, schläft es sofort ein."
-    ],
-    [
-      555,
-      "Flampivian",
-      "Die kräftigen Arme dieses hitzköpfigen Pokémon können so wuchtige Schläge austeilen, dass sie sogar einen Lastwagen zerstören."
-    ],
-    [
-      556,
-      "Maracamba",
-      "Mit Geräuschen, die wie das Rasseln von Maracas klingen, erzeugt Maracamba einen fröhlichen Rhythmus. Damit erschreckt es Vogel-Pokémon und lässt sie eilig davonfliegen."
-    ],
-    [
-      557,
-      "Lithomith",
-      "Findet Lithomith einen Stein, der ihm gefällt, höhlt es ihn aus und nutzt ihn als Zuhause. Kiesling und Klonkett sind seine natürlichen Feinde."
-    ],
-    [
-      558,
-      "Castellith",
-      "Castellith ist sehr territorial und bevorzugt trockene Lebensräume. An Regentagen kommt es nicht aus seinem Felsengehäuse heraus."
-    ],
-    [
       559,
       "Zurrokex",
       "Wenn Zurrokex dir direkt in die Augen sieht, solltest du aufpassen: Dieses freche Pokémon teilt ohne Vorwarnung kräftige Kopfstöße aus."
@@ -1703,51 +1128,6 @@
       560,
       "Irokex",
       "Irokex' Tritte wirken manchmal lustlos, besitzen aber genug Kraft, um sogar die Betonpfeiler von Meistagrif zu zertrümmern."
-    ],
-    [
-      561,
-      "Symvolara",
-      "Symvolara kann mithilfe seiner Psycho-Kräfte fliegen. Manche glauben, dass diese Pokémon einst eine uralte Stadt bewachten. Andere halten sie für die Boten ihrer Wächter."
-    ],
-    [
-      562,
-      "Makabaja",
-      "Makabaja wandert nachts durch Ruinen und trägt dabei eine Maske bei sich. Angeblich zeigt sie das Gesicht, das es zu Lebzeiten als Mensch hatte."
-    ],
-    [
-      563,
-      "Echnatoll",
-      "Echnatolls Körper besteht aus glänzendem Gold. Man sagt, dass es sich nicht mehr daran erinnert, dass es einst ein Mensch war."
-    ],
-    [
-      564,
-      "Galapaflos",
-      "Galapaflos lebte einst in urzeitlichen Meeren. Obwohl es nur kriechen kann, kommt es noch immer an Land, um nach Beute zu suchen."
-    ],
-    [
-      565,
-      "Karippas",
-      "Karippas verschlingt seine Beute vollständig – einschließlich Knochen und Panzer. Deshalb ist sein eigener Panzer besonders dick und stabil."
-    ],
-    [
-      566,
-      "Flapteryx",
-      "Flapteryx wurde erfolgreich aus einem Fossil wiederbelebt. Wie Forschungen vermuten ließen, kann es nicht fliegen, dafür aber sehr gut springen."
-    ],
-    [
-      567,
-      "Aeropteryx",
-      "Um abheben zu können, braucht Aeropteryx einen langen Anlauf. Es muss zunächst fast 40 Kilometer pro Stunde erreichen und dafür etwa vier Kilometer weit laufen."
-    ],
-    [
-      568,
-      "Unratütox",
-      "Unratütox fühlt sich an schmutzigen Orten besonders wohl. Lässt du Müll herumliegen, kann es sogar passieren, dass sich eines in deinem Zimmer einnistet."
-    ],
-    [
-      569,
-      "Deponitox",
-      "Deponitox frisst Müll, der sich in seinem Körper in Gift verwandelt. Welche Stoffe das Gift hauptsächlich enthält, hängt davon ab, was es gefressen hat."
     ],
     [
       570,
@@ -1810,21 +1190,6 @@
       "Trotz ihres eleganten Aussehens können Swaroness kräftig mit den Flügeln schlagen und Tausende Kilometer weit fliegen."
     ],
     [
-      582,
-      "Gelatini",
-      "Gelatini verträgt keine Hitze. Deshalb atmet es so kalte Luft aus, dass Schnee entsteht. Zum Schlafen gräbt es sich in den Schnee ein."
-    ],
-    [
-      583,
-      "Gelatroppo",
-      "Gelatroppo nimmt reines Wasser auf, um seinen Eiskörper wachsen zu lassen. An warmen, sonnigen Tagen ist es deshalb nur schwer zu finden."
-    ],
-    [
-      584,
-      "Gelatwino",
-      "Wenn Gelatwinos Zorn überhandnimmt, entfesselt es einen gewaltigen Schneesturm. Dabei gefriert alles in seiner Umgebung – Freund und Feind gleichermaßen."
-    ],
-    [
       585,
       "Sesokitz",
       "Die Fellfarbe von Sesokitz verändert sich mit den Jahreszeiten. Auch Temperatur und Luftfeuchtigkeit können den Farbton leicht beeinflussen."
@@ -1835,21 +1200,6 @@
       "Kronjuwild ziehen je nach Jahreszeit in andere Gebiete. An ihrem Geweih können Menschen erkennen, welche Jahreszeit gerade herrscht."
     ],
     [
-      587,
-      "Emolga",
-      "Wenn Emolga durch die Luft gleitet, knistert es vor Elektrizität. Es sieht niedlich aus, kann aber eine Menge Unfug anstellen."
-    ],
-    [
-      588,
-      "Laukaps",
-      "Laukaps reagiert auf elektrische Energie auf ungewöhnliche Weise. Befindet sich ein Schnuthelm in seiner Nähe, kann es sich entwickeln."
-    ],
-    [
-      589,
-      "Cavalanzas",
-      "Cavalanzas verwenden die Schalen, die sie Schnuthelm abgenommen haben, als Rüstung und Schutz. In der Galar-Region sind sie besonders beliebt."
-    ],
-    [
       590,
       "Tarnpignon",
       "Niemand weiß, was das Pokéball-ähnliche Muster auf Tarnpignons Hut bedeutet oder warum es dieses Muster trägt."
@@ -1858,16 +1208,6 @@
       591,
       "Hutsassa",
       "Hutsassa stößt giftige Sporen auf seine Gegner aus. Werden diese nicht schnell abgewaschen, wachsen an den Stellen, auf denen sie landen, Pilze."
-    ],
-    [
-      592,
-      "Quabbel",
-      "Quabbel umschlingt seine Beute mit seinen schleierartigen Armen und zieht sie hinab in die Tiefsee – bis in mehrere Kilometer Tiefe."
-    ],
-    [
-      593,
-      "Apoquallyp",
-      "Der Körper von Apoquallyp besteht größtenteils aus denselben Stoffen wie Meerwasser. Gesunkene Schiffe nutzt es als Versteck."
     ],
     [
       594,
@@ -1885,31 +1225,6 @@
       "Voltula schleudert elektrisch geladene Haare aus seinem Hinterleib auf Gegner. Wer davon getroffen wird, kann bis zu drei Tage und Nächte gelähmt sein."
     ],
     [
-      597,
-      "Kastadur",
-      "Kastadur verteidigt sich, indem es Stacheln abschießt. Anfangs trifft es damit nicht besonders gut, doch durch viel Übung verbessert es seine Zielgenauigkeit."
-    ],
-    [
-      598,
-      "Tentantel",
-      "Tentantel schabt mit seinen Stacheln über Felsen. Anschließend nimmt es mit den Spitzen seiner Fühler die darin enthaltenen Nährstoffe auf."
-    ],
-    [
-      599,
-      "Klikk",
-      "Die beiden kleinen Zahnräder, aus denen Klikk besteht, sind enger miteinander verbunden als Zwillinge. Sie greifen nur dann richtig ineinander, wenn sie zusammengehören."
-    ],
-    [
-      600,
-      "Kliklak",
-      "Wenn Kliklak seine ganze Kraft einsetzt, greift das kleine Zahnrad perfekt in den äußeren Teil des großen Zahnrads. Dadurch erhöht sich seine Drehgeschwindigkeit stark."
-    ],
-    [
-      601,
-      "Klikdiklak",
-      "Aus seinen Stacheln feuert Klikdiklak mächtige elektrische Entladungen ab. Sein roter Kern enthält eine gewaltige Menge Energie."
-    ],
-    [
       602,
       "Zapplardin",
       "Ein einzelnes Zapplardin besitzt nur wenig Kraft. Viele Zapplardin, die sich zu einer Kette verbinden, können jedoch so stark sein wie ein Blitz."
@@ -1923,16 +1238,6 @@
       604,
       "Zapplarang",
       "Zapplarang saugt seine Beute mit seinem Saugnapfmaul an. Anschließend versetzt es ihr mit seinen Fangzähnen einen kräftigen Stromschlag."
-    ],
-    [
-      605,
-      "Pygraulon",
-      "Stellt sich Pygraulon neben einen Fernseher, erscheinen auf dem Bildschirm manchmal seltsame Landschaften. Angeblich zeigen sie seine Heimat."
-    ],
-    [
-      606,
-      "Megalon",
-      "Immer wenn Megalon auf einem Bauernhof auftaucht, verschwindet auf geheimnisvolle Weise ein Wolly."
     ],
     [
       607,
@@ -1980,21 +1285,6 @@
       "Mit seinen eisigen Ketten lässt Frigometri alles gefrieren, dem es begegnet. Anschließend bringt es seine Opfer an einen unbekannten Ort."
     ],
     [
-      616,
-      "Schnuthelm",
-      "Wird Schnuthelm angegriffen, zieht es den Kopf ein und verschließt den Deckel seines Gehäuses fest. Gegen Laukaps hilft ihm diese Verteidigung jedoch nicht, denn es kann trotzdem in die Schale eindringen."
-    ],
-    [
-      617,
-      "Hydragil",
-      "Hydragil bewegt sich blitzschnell und schleudert Gift auf seine Gegner. Filme oder Comics mit Hydragil in der Hauptrolle werden angeblich garantiert ein Erfolg."
-    ],
-    [
-      618,
-      "Flunschlik",
-      "Dank bestimmter Bakterien, die mit ihm im Schlamm lebten, entwickelte Flunschlik die Organe, mit denen es Elektrizität erzeugen kann."
-    ],
-    [
       619,
       "Lin-Fu",
       "Ein gut trainiertes Lin-Fu kann innerhalb einer Minute mehr als 100 schnelle Hiebe mit seinen Armen ausführen."
@@ -2003,11 +1293,6 @@
       620,
       "Wie-Shu",
       "Trifft Wie-Shu auf einen besonders starken Gegner, beißt es sich manchmal das Fell an den Armen ab, um leichter und beweglicher zu werden."
-    ],
-    [
-      621,
-      "Shardrago",
-      "Shardrago lebt in Höhlen, vergisst aber niemals, sich in der Sonne aufzuwärmen. Wird sein Körper zu kalt, kann es sich nicht mehr bewegen."
     ],
     [
       622,
@@ -2030,11 +1315,6 @@
       "Caesurio wird von einer großen Gruppe Gladiantri begleitet. Es beobachtet seine Untergebenen genau und duldet nicht, dass eines von ihnen an Verrat denkt."
     ],
     [
-      626,
-      "Bisofank",
-      "Bisofank können mit einem einzigen Kopfstoß sogar ein Auto zertrümmern. Je üppiger das Fell auf dem Kopf ist, desto höher steht ein Bisofank in der Rangordnung seiner Herde."
-    ],
-    [
       627,
       "Geronimatz",
       "Entdeckt Geronimatz ein starkes Pokémon, kann es nicht widerstehen, es zum Kampf herauszufordern. Verliert es, fängt es allerdings bitterlich an zu weinen."
@@ -2053,16 +1333,6 @@
       630,
       "Grypheldis",
       "Grypheldis ist zwar ein kleiner Raufbold, nimmt sich aber verirrter Skallyk an und versorgt sie, bis sie das Nest verlassen können."
-    ],
-    [
-      631,
-      "Furnifraß",
-      "Durch ein Loch in seinem Schweif zieht Furnifraß Luft ein, die es zum Brennen seines Feuers benötigt. Wird das Loch verstopft, wird es krank."
-    ],
-    [
-      632,
-      "Fermicula",
-      "Fermicula legen ihre Eier tief im Inneren ihres Nests ab. Werden sie von Furnifraß angegriffen, wehren sie sich mit ihren gewaltigen Kiefern."
     ],
     [
       633,
@@ -2145,11 +1415,6 @@
       "Die Melodien, die Meloetta singt, können Pokémon, die sie hören, glücklich oder traurig stimmen."
     ],
     [
-      649,
-      "Genesect",
-      "Dieses urzeitliche Käfer-Pokémon wurde von Team Plasma verändert. Dabei wurde vor allem die Kanone auf seinem Rücken verbessert."
-    ],
-    [
       650,
       "Igamaro",
       "Die Stacheln auf Igamaros Kopf sind normalerweise weich. Spannt es sie jedoch an, werden ihre Spitzen so hart und scharf, dass sie sogar Felsen durchbohren können."
@@ -2193,16 +1458,6 @@
       658,
       "Quajutsu",
       "Quajutsu formt aus verdichtetem Wasser Wurfsterne. Wirbelt es sie herum und schleudert sie mit hoher Geschwindigkeit, können sie sogar Metall zerteilen."
-    ],
-    [
-      659,
-      "Scoppel",
-      "Scoppel ist ein hervorragender Gräber. Mit seinen Ohren kann es innerhalb einer Nacht einen Bau graben, der etwa zehn Meter tief ist."
-    ],
-    [
-      660,
-      "Grebbit",
-      "Grebbit gräbt mit einer Kraft, die der eines Baggers gleicht, sogar durch hartes Gestein. Beim Bau von Tunneln ist es deshalb eine große Hilfe."
     ],
     [
       661,
@@ -2270,21 +1525,6 @@
       "An der Art, wie sein Trainer seine Hörner hält, erkennt Chevrumm dessen Gefühle. Dank dieser besonderen Verbindung können beide laufen, als wären sie eins."
     ],
     [
-      674,
-      "Pam-Pam",
-      "Pam-Pam sucht sich ein Pandagro als Vorbild und ahmt dessen Verhalten nach. Auf diese Weise lernt es, zu kämpfen und Beute zu jagen."
-    ],
-    [
-      675,
-      "Pandagro",
-      "Pandagro wird schnell wütend und setzt seine enorme Kraft ohne zu zögern ein, um seinen Willen durchzusetzen. Besonders gern misst es sich mit Barrakiefa."
-    ],
-    [
-      676,
-      "Coiffwaff",
-      "Früher wetteiferten Adelige darum, wer seinem Coiffwaff die kunstvollste und prächtigste Frisur verpassen konnte."
-    ],
-    [
       677,
       "Psiau",
       "Psiaus Gesichtsausdruck verändert sich kaum. Hinter seinem scheinbar leeren Blick verbirgt sich jedoch ein gewaltiger Kampf, mit dem es seine zerstörerischen Psycho-Kräfte unter Kontrolle hält."
@@ -2295,41 +1535,6 @@
       "Wenn Psiaugon die augenähnlichen Muster auf der Innenseite seiner Ohren zeigt, entfesselt es seine Psycho-Kräfte. Normalerweise hält es diese Muster verborgen."
     ],
     [
-      679,
-      "Gramokles",
-      "Die Seele, die in Gramokles wohnt, gehörte einst einem Menschen, der vor langer Zeit durch das Schwert getötet wurde, aus dem dieses Pokémon entstand."
-    ],
-    [
-      680,
-      "Duokles",
-      "Aus Gramokles entwickeln sich zwei miteinander verbundene Klingen. Reiben sie aneinander, entsteht ein metallisches Geräusch, das Gegner verunsichert."
-    ],
-    [
-      681,
-      "Durengard",
-      "In seiner Schildform nutzt Durengard seinen Stahlkörper und ein Schutzfeld aus Geisterkraft, um die Wucht gegnerischer Attacken zu verringern."
-    ],
-    [
-      682,
-      "Parfi",
-      "Ein Duftbeutel im Körper von Parfi ermöglicht es ihm, verschiedene Gerüche zu erzeugen. Was es frisst, beeinflusst dabei den Duft, den es verströmt."
-    ],
-    [
-      683,
-      "Parfinesse",
-      "Der Duft, den Parfinesse ständig aus seinem Fell verströmt, ist so intensiv, dass andere Pokémon in seiner Nähe mit der Zeit ihren Geruchssinn verlieren."
-    ],
-    [
-      684,
-      "Flauschling",
-      "Flauschling frisst jeden Tag eine Zuckermenge, die seinem eigenen Körpergewicht entspricht. Bekommt es nicht genug Zucker, wird es ausgesprochen mürrisch."
-    ],
-    [
-      685,
-      "Sabbaione",
-      "Sabbaione kann am Geruch eines Menschen erkennen, wie es ihm körperlich und seelisch geht. Diese Fähigkeit könnte eines Tages auch in der Medizin nützlich sein."
-    ],
-    [
       686,
       "Iscalar",
       "Iscalar dreht sich im Kreis und lässt dabei die leuchtenden Punkte an seinem Körper aufblinken. Mit unterschiedlichen Lichtmustern verständigt es sich mit anderen."
@@ -2338,16 +1543,6 @@
       687,
       "Calamanero",
       "Wer in Calamaneros leuchtende Punkte blickt, gerät schnell in einen hypnotischen Zustand und lässt sich von ihm kontrollieren."
-    ],
-    [
-      688,
-      "Bithora",
-      "Finden zwei Bithora einen passenden Felsen, heften sie sich daran und leben gemeinsam auf ihm. Bei Flut arbeiten sie zusammen, um Nahrung zu sammeln."
-    ],
-    [
-      689,
-      "Thanathora",
-      "Sieben Bithora schließen sich zu einem Thanathora zusammen. Das Bithora, das den Kopf bildet, gibt den anderen, die Arme und Beine darstellen, Befehle."
     ],
     [
       690,
@@ -2368,36 +1563,6 @@
       693,
       "Wummer",
       "Mit den Fühlern an seiner übergroßen Schere ortet Wummer seine Beute. Anschließend schießt es einen Wasserstrahl wie eine Kanonenkugel auf sie ab."
-    ],
-    [
-      694,
-      "Eguana",
-      "Wenn Eguana die Hautlappen an seinem Kopf ausbreitet, funktionieren sie wie Solarzellen. Damit erzeugt es die Energie für seine Elektro-Attacken."
-    ],
-    [
-      695,
-      "Elezard",
-      "Eine längst verschwundene Wüstenkultur verehrte diese Pokémon. Als Elezard in die Galar-Region kam, soll es deshalb auch einen Schatz mitgebracht haben."
-    ],
-    [
-      696,
-      "Balgoras",
-      "Balgoras ist ein urzeitliches Pokémon, das aus einem Fossil wiederbelebt wurde. Es ist sehr wild und zerreißt alles, was zwischen seine kräftigen Kiefer gerät."
-    ],
-    [
-      697,
-      "Monargoras",
-      "Monargoras lebte vor etwa 100 Millionen Jahren. Es besitzt die Ausstrahlung eines Königs: majestätisch, aber auch äußerst gefährlich."
-    ],
-    [
-      698,
-      "Amarino",
-      "Amarino wurde erfolgreich aus einem Fossil wiederbelebt. Früher lebte es mit Artgenossen in kalten Gebieten, in denen es nur wenige Fressfeinde gab."
-    ],
-    [
-      699,
-      "Amagarga",
-      "Amagarga wurde aus einem Fossil wiederbelebt. Angeblich erscheinen Polarlichter am Nachthimmel, wenn es seinen Ruf ausstößt."
     ],
     [
       700,
