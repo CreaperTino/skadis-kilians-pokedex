@@ -148,3 +148,29 @@ Die Profilseiten wurden auf typische Sonderfälle geprüft. Ergebnis: Die Seiten
 - https://pokemondb.net/pokedex/umbreon
 - https://pokemondb.net/pokedex/scizor
 - https://pokemondb.net/pokedex/meowth
+
+
+## Neue Hauptreferenz für Entwicklungsreihen: Pokémon Database Evolution Guide
+
+Nutzer hat auf die Generation-9-Sektion des Evolution Guides hingewiesen:
+https://pokemondb.net/evolution#evo-g9
+
+Die Seite wurde geöffnet und die Generation-9-Sektion geprüft. Sie gruppiert Pokémon nach Entwicklungsreihen und nennt die jeweiligen Bedingungen (z. B. Level, Item, Freundschaft, Tageszeit, besondere Aktionen/Attacken). Damit ist sie eine deutlich bessere Arbeitsgrundlage für die systematische Erfassung der Evolutionsketten als die bisherige leere Platzhaltersektion im PDF-Generator.
+
+### Auswertungshinweise
+- Die Seite erklärt, dass die Evolutionsketten nach der Generation sortiert sind, in der die Pokémon erstmals erschienen sind; generationenübergreifende Entwicklungen stehen daher nicht zwingend in Gen 9.
+- Die Seite ist ein generationsweiter Evolution Guide und nicht automatisch eine exklusive Liste der in Karmesin/Purpur verfügbaren Pokémon.
+- Für jedes Karmesin/Purpur-Datenblatt muss daher zusätzlich geprüft werden, ob die betreffende Art/Form im Spiel verfügbar ist und ob die angezeigte Bedingung für Scarlet/Violet gilt.
+- Formen (z. B. regionale Formen), Geschlechtsunterschiede und Verzweigungen sind separat zu erfassen, wenn die Evolutionsbedingungen oder resultierenden Formen abweichen.
+- Der Guide nennt teils spielübergreifende Bedingungen. Wo er selbst einen Spielkontext nennt, diesen Kontext bewahren und bei Unklarheit die Einzelprofile bzw. Scarlet/Violet-spezifischen Angaben gegenprüfen.
+
+### Beispiel aus der geprüften Gen-9-Sektion
+- Felori → Feliospa: Level 16
+- Feliospa → Maskagato: Level 36
+- Kwaks → Krawalloro: Level 16
+- Krawalloro → Bailonda: Level 36
+- Rellor → Sanktuskrab: 1.000 Schritte im Let's-Go-Modus
+- Normifin → Delfinator: Level 38 während Multiplayer-Spiel
+- Rasaff → Epitaff: nach 20-maligem Einsatz von Zornesfaust
+
+Diese Einträge zeigen, dass der Guide neben einfachen Level-Entwicklungen auch besondere Spielaktionen enthält. Die vollständige Liste ist noch systematisch gegen den Scarlet/Violet-Verfügbarkeitsbestand zu filtern und in die Datenstruktur zu übertragen.
