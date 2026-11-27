@@ -107,7 +107,9 @@
       "evolution_ref": {
         "species_id": 1,
         "evolution_chain_id": 1
-      }
+      },
+      "description_de": "Seit seiner Geburt trägt dieses Pokémon einen Pflanzensamen auf dem Rücken. Der Samen wächst langsam heran.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ivysaur",
@@ -150,7 +152,9 @@
       "evolution_ref": {
         "species_id": 2,
         "evolution_chain_id": 1
-      }
+      },
+      "description_de": "Wenn die Knospe auf seinem Rücken größer wird, scheint es nicht mehr auf seinen Hinterbeinen stehen zu können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Venusaur",
@@ -193,7 +197,9 @@
       "evolution_ref": {
         "species_id": 3,
         "evolution_chain_id": 1
-      }
+      },
+      "description_de": "Seine Pflanze blüht, wenn sie Sonnenenergie aufnimmt. Es ist ständig unterwegs, um sonnige Plätze zu finden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Charmander",
@@ -236,7 +242,9 @@
       "evolution_ref": {
         "species_id": 4,
         "evolution_chain_id": 2
-      }
+      },
+      "description_de": "Es bevorzugt heiße Dinge. Wenn es regnet, soll Dampf aus der Spitze seines Schwanzes aufsteigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Charmeleon",
@@ -279,7 +287,9 @@
       "evolution_ref": {
         "species_id": 5,
         "evolution_chain_id": 2
-      }
+      },
+      "description_de": "Es hat ein wildes Temperament. Im Kampf schwingt es seinen brennenden Schwanz und setzt seine scharfen Krallen ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Charizard",
@@ -322,7 +332,9 @@
       "evolution_ref": {
         "species_id": 6,
         "evolution_chain_id": 2
-      }
+      },
+      "description_de": "Es speit Feuer, das heiß genug ist, um Felsen zu schmelzen. Mit seinen Flammen kann es sogar Waldbrände auslösen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Squirtle",
@@ -365,7 +377,9 @@
       "evolution_ref": {
         "species_id": 7,
         "evolution_chain_id": 3
-      }
+      },
+      "description_de": "Zieht es seinen langen Hals in den Panzer zurück, spritzt es mit großer Kraft Wasser heraus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Wartortle",
@@ -408,7 +422,9 @@
       "evolution_ref": {
         "species_id": 8,
         "evolution_chain_id": 3
-      }
+      },
+      "description_de": "Es gilt als Symbol für ein langes Leben. Hat sein Panzer Algen angesetzt, ist dieses Pokémon besonders alt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Blastoise",
@@ -451,7 +467,9 @@
       "evolution_ref": {
         "species_id": 9,
         "evolution_chain_id": 3
-      }
+      },
+      "description_de": "Es bringt Gegner mit seinem schweren Körper zu Fall. In Gefahr zieht es sich in seinen Panzer zurück.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ekans",
@@ -494,7 +512,9 @@
       "evolution_ref": {
         "species_id": 23,
         "evolution_chain_id": 9
-      }
+      },
+      "description_de": "Je älter es wird, desto länger wächst es. Nachts wickelt es seinen langen Körper zum Schlafen um Äste.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Arbok",
@@ -537,7 +557,9 @@
       "evolution_ref": {
         "species_id": 24,
         "evolution_chain_id": 9
-      }
+      },
+      "description_de": "Die unheimlichen Muster auf seinem Bauch wurden untersucht. Bisher konnten sechs verschiedene Varianten bestätigt werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Pikachu",
@@ -584,7 +606,9 @@
       "evolution_ref": {
         "species_id": 25,
         "evolution_chain_id": 10
-      }
+      },
+      "description_de": "Pikachu, die besonders starke Elektrizität erzeugen können, haben besonders weiche und dehnbare Backentaschen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Alolan Raichu",
@@ -622,7 +646,9 @@
       "evolution_ref": {
         "species_id": 26,
         "evolution_chain_id": 10
-      }
+      },
+      "description_de": "Sein langer Schweif dient als Erdung und schützt es vor der eigenen Hochspannung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Raichu",
@@ -669,7 +695,9 @@
       "evolution_ref": {
         "species_id": 26,
         "evolution_chain_id": 10
-      }
+      },
+      "description_de": "Sein langer Schweif dient als Erdung und schützt es vor der eigenen Hochspannung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Alolan Sandshrew",
@@ -708,7 +736,9 @@
       "evolution_ref": {
         "species_id": 27,
         "evolution_chain_id": 11
-      }
+      },
+      "description_de": "Es badet gern im Sand trockener Gebiete. Dadurch entfernt es Schmutz und Feuchtigkeit, die an seinem Körper haften.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sandshrew",
@@ -755,7 +785,9 @@
       "evolution_ref": {
         "species_id": 27,
         "evolution_chain_id": 11
-      }
+      },
+      "description_de": "Es badet gern im Sand trockener Gebiete. Dadurch entfernt es Schmutz und Feuchtigkeit, die an seinem Körper haften.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Alolan Sandslash",
@@ -794,7 +826,9 @@
       "evolution_ref": {
         "species_id": 28,
         "evolution_chain_id": 11
-      }
+      },
+      "description_de": "Je trockener das Gebiet ist, in dem es lebt, desto härter und glatter fühlen sich seine Stacheln an.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sandslash",
@@ -841,7 +875,9 @@
       "evolution_ref": {
         "species_id": 28,
         "evolution_chain_id": 11
-      }
+      },
+      "description_de": "Je trockener das Gebiet ist, in dem es lebt, desto härter und glatter fühlen sich seine Stacheln an.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Clefairy",
@@ -884,7 +920,9 @@
       "evolution_ref": {
         "species_id": 35,
         "evolution_chain_id": 14
-      }
+      },
+      "description_de": "Es heißt, dass Menschen Glück widerfährt, wenn sie eine Gruppe von Piepi bei Mondschein tanzen sehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Clefable",
