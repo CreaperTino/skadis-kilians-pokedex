@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 591,
-    "description_de_species": 520
+    "description_de_entries": 626,
+    "description_de_species": 552
   },
   "sources": [
     {
@@ -26752,7 +26752,9 @@
       "evolution_ref": {
         "species_id": 761,
         "evolution_chain_id": 392
-      }
+      },
+      "description_de": "Frubberl verströmt einen süßen, fruchtigen Duft, der für Vogel-Pokémon besonders verlockend ist.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Steenee",
@@ -26795,7 +26797,9 @@
       "evolution_ref": {
         "species_id": 762,
         "evolution_chain_id": 392
-      }
+      },
+      "description_de": "Wenn Frubaila sich wie eine Tänzerin dreht, verbreitet sich ein süßer Duft. Wer ihn einatmet, wird sofort von einem Glücksgefühl erfüllt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tsareena",
@@ -26838,7 +26842,9 @@
       "evolution_ref": {
         "species_id": 763,
         "evolution_chain_id": 392
-      }
+      },
+      "description_de": "Dieses gefürchtete Pokémon hat lange, schlanke Beine und ein grausames Wesen. Es kennt keine Gnade und zertritt seine Gegner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Comfey",
@@ -26881,7 +26887,9 @@
       "evolution_ref": {
         "species_id": 764,
         "evolution_chain_id": 393
-      }
+      },
+      "description_de": "Curelei pflückt mit seiner Ranke Blumen und schmückt sich damit. Aus irgendeinem Grund verwelken die Blumen nicht, solange sie an seinem Körper befestigt sind.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Oranguru",
@@ -26924,7 +26932,9 @@
       "evolution_ref": {
         "species_id": 765,
         "evolution_chain_id": 394
-      }
+      },
+      "description_de": "Mit einem Fächer aus Blättern und seinem eigenen Fell gibt Kommandutan anderen Pokémon geschickt Anweisungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Passimian",
@@ -26967,7 +26977,9 @@
       "evolution_ref": {
         "species_id": 766,
         "evolution_chain_id": 395
-      }
+      },
+      "description_de": "Quartermak arbeitet hervorragend im Team. Alle folgen den Befehlen ihres Anführers und helfen gemeinsam dabei, ihre Lieblingsbeeren zu suchen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sandygast",
@@ -27010,7 +27022,9 @@
       "evolution_ref": {
         "species_id": 769,
         "evolution_chain_id": 397
-      }
+      },
+      "description_de": "Der Groll Verstorbener hat einen Sandhaufen beseelt und ihn in dieses Pokémon verwandelt. Sankabuh hängt besonders an der Schaufel auf seinem Kopf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Palossand",
@@ -27053,7 +27067,9 @@
       "evolution_ref": {
         "species_id": 770,
         "evolution_chain_id": 397
-      }
+      },
+      "description_de": "Colossand wird auch der Albtraum des Strandes genannt. Es kontrolliert den Sand, zieht seine Beute damit in die Tiefe und saugt ihr anschließend die Seele aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Minior",
@@ -27096,7 +27112,9 @@
       "evolution_ref": {
         "species_id": 774,
         "evolution_chain_id": 400
-      }
+      },
+      "description_de": "Meteno lebt in der Ozonschicht und wird dort zur Beute stärkerer Pokémon. Bei einem Fluchtversuch stürzt es schließlich auf die Erde.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Minior (Core)",
@@ -27135,7 +27153,9 @@
       "evolution_ref": {
         "species_id": 774,
         "evolution_chain_id": 400
-      }
+      },
+      "description_de": "Meteno lebt in der Ozonschicht und wird dort zur Beute stärkerer Pokémon. Bei einem Fluchtversuch stürzt es schließlich auf die Erde.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Komala",
@@ -27178,7 +27198,9 @@
       "evolution_ref": {
         "species_id": 775,
         "evolution_chain_id": 401
-      }
+      },
+      "description_de": "Koalelu schläft von dem Moment an, in dem es geboren wird. Fällt es in einen besonders tiefen Schlaf, bewegt es sich überhaupt nicht mehr.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Mimikyu",
@@ -27225,7 +27247,9 @@
       "evolution_ref": {
         "species_id": 778,
         "evolution_chain_id": 404
-      }
+      },
+      "description_de": "Mimigma trägt einen Fetzen Stoff, der wie ein Pikachu-Kostüm aussieht, damit es weniger furchterregend wirkt. Leider sieht es dadurch nur noch unheimlicher aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Bruxish",
@@ -27272,7 +27296,9 @@
       "evolution_ref": {
         "species_id": 779,
         "evolution_chain_id": 405
-      }
+      },
+      "description_de": "Knirfish gräbt sich in den Sand ein und strahlt mit dem Fortsatz auf seinem Kopf Psycho-Kräfte aus. So beobachtet es seine Umgebung und wartet auf Beute.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Jangmo-o",
@@ -27315,7 +27341,9 @@
       "evolution_ref": {
         "species_id": 782,
         "evolution_chain_id": 408
-      }
+      },
+      "description_de": "Miniras trainiert das Kämpfen, indem es seine Kopfschuppen gegen die seiner Artgenossen schlägt. Diese Duelle stärken sowohl seine Fähigkeiten als auch seinen Kampfgeist.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hakamo-o",
@@ -27358,7 +27386,9 @@
       "evolution_ref": {
         "species_id": 783,
         "evolution_chain_id": 408
-      }
+      },
+      "description_de": "Die vernarbten Stellen ohne Schuppen gelten als Zeichen seiner Stärke. Mediras zeigt sie stolz Gegnern, die es besiegt hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kommo-o",
@@ -27401,7 +27431,9 @@
       "evolution_ref": {
         "species_id": 784,
         "evolution_chain_id": 408
-      }
+      },
+      "description_de": "Grandiras lässt seine Schwanzschuppen klappern, um Gegner einzuschüchtern. Es kämpft nur gegen diejenigen, die diesem Eindruck standhalten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cosmog",
@@ -27439,7 +27471,9 @@
       "evolution_ref": {
         "species_id": 789,
         "evolution_chain_id": 413
-      }
+      },
+      "description_de": "Cosmogs hilfloser Körper besteht aus Gas und kann schon von einer leichten Brise davongetragen werden. Das scheint es jedoch überhaupt nicht zu stören.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cosmoem",
@@ -27477,7 +27511,9 @@
       "evolution_ref": {
         "species_id": 790,
         "evolution_chain_id": 413
-      }
+      },
+      "description_de": "Ein König, der vor langer Zeit über Alola herrschte, nannte Cosmovum den „Kokon der Sterne“ und ließ zu seiner Verehrung einen Altar errichten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Solgaleo",
@@ -27515,7 +27551,9 @@
       "evolution_ref": {
         "species_id": 791,
         "evolution_chain_id": 413
-      }
+      },
+      "description_de": "Wenn Solgaleo ein Ultrapforte öffnet, gelangen manchmal Energie und Lebewesen aus anderen Welten in diese Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Lunala",
@@ -27553,7 +27591,9 @@
       "evolution_ref": {
         "species_id": 792,
         "evolution_chain_id": 413
-      }
+      },
+      "description_de": "In uralten Schriften wird Lunala erwähnt. Damals war es unter dem Namen „Bestie, die den Mond ruft“ bekannt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Necrozma",
@@ -27591,7 +27631,9 @@
       "evolution_ref": {
         "species_id": 800,
         "evolution_chain_id": 421
-      }
+      },
+      "description_de": "Necrozma wirkt gequält und rast auf der Suche nach Licht umher, denn Licht dient ihm als Energiequelle. Offenbar stammt es aus einer anderen Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Necrozma (Dawn)",
@@ -27630,7 +27672,9 @@
       "evolution_ref": {
         "species_id": 800,
         "evolution_chain_id": 421
-      }
+      },
+      "description_de": "Necrozma wirkt gequält und rast auf der Suche nach Licht umher, denn Licht dient ihm als Energiequelle. Offenbar stammt es aus einer anderen Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Necrozma (Dusk)",
@@ -27669,7 +27713,9 @@
       "evolution_ref": {
         "species_id": 800,
         "evolution_chain_id": 421
-      }
+      },
+      "description_de": "Necrozma wirkt gequält und rast auf der Suche nach Licht umher, denn Licht dient ihm als Energiequelle. Offenbar stammt es aus einer anderen Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Magearna",
@@ -27707,7 +27753,9 @@
       "evolution_ref": {
         "species_id": 801,
         "evolution_chain_id": 422
-      }
+      },
+      "description_de": "Magearna kann sein Bewusstsein mit dem anderer Lebewesen verbinden und dadurch ihre Gefühle verstehen. Deshalb eignet es sich gut dazu, sich um Menschen zu kümmern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Grookey",
@@ -27750,7 +27798,9 @@
       "evolution_ref": {
         "species_id": 810,
         "evolution_chain_id": 430
-      }
+      },
+      "description_de": "Wenn Chimpep mit seinem besonderen Stock einen Rhythmus schlägt, übertragen die entstehenden Schallwellen belebende Energie auf Pflanzen und Blumen in der Umgebung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Thwackey",
@@ -27793,7 +27843,9 @@
       "evolution_ref": {
         "species_id": 811,
         "evolution_chain_id": 430
-      }
+      },
+      "description_de": "Je schneller Chimstix mit seinen beiden Stöcken einen Rhythmus schlagen kann, desto mehr Anerkennung erhält es von seinen Artgenossen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Rillaboom",
@@ -27836,7 +27888,9 @@
       "evolution_ref": {
         "species_id": 812,
         "evolution_chain_id": 430
-      }
+      },
+      "description_de": "Durch sein Trommeln nutzt Gortrom die Kraft seines besonderen Baumstumpfs. Dessen Wurzeln folgen im Kampf seinen Bewegungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Scorbunny",
@@ -27879,7 +27933,9 @@
       "evolution_ref": {
         "species_id": 813,
         "evolution_chain_id": 431
-      }
+      },
+      "description_de": "Wenn Hopplo sich beim Laufen aufwärmt, breitet sich Feuerenergie in seinem Körper aus. Danach ist es bereit, mit voller Kraft zu kämpfen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Raboot",
@@ -27922,7 +27978,9 @@
       "evolution_ref": {
         "species_id": 814,
         "evolution_chain_id": 431
-      }
+      },
+      "description_de": "Sein dichtes, flauschiges Fell schützt Kickerlo vor Kälte und ermöglicht ihm, besonders heiße Feuer-Attacken einzusetzen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cinderace",
@@ -27965,7 +28023,9 @@
       "evolution_ref": {
         "species_id": 815,
         "evolution_chain_id": 431
-      }
+      },
+      "description_de": "Liberlo jongliert mit den Füßen einen Kieselstein und verwandelt ihn dabei in einen brennenden Fußball. Seine Schüsse treffen Gegner mit voller Wucht und versengen sie.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sobble",
@@ -28008,7 +28068,9 @@
       "evolution_ref": {
         "species_id": 816,
         "evolution_chain_id": 432
-      }
+      },
+      "description_de": "Wenn Memmeon Angst bekommt, weint es. Seine Tränen reizen so stark wie hundert Zwiebeln, sodass Angreifer unweigerlich ebenfalls weinen müssen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Drizzile",
@@ -28051,7 +28113,9 @@
       "evolution_ref": {
         "species_id": 817,
         "evolution_chain_id": 432
-      }
+      },
+      "description_de": "Phlegleon ist ein geschickter Kämpfer. Es greift mit Wasserballons an, die es aus Feuchtigkeit herstellt, die seine Handflächen absondern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Inteleon",
@@ -28094,7 +28158,9 @@
       "evolution_ref": {
         "species_id": 818,
         "evolution_chain_id": 432
-      }
+      },
+      "description_de": "Intelleon besitzt viele verborgene Fähigkeiten. Es kann zum Beispiel Wasser aus seinen Fingerspitzen schießen und mit einer Flughaut auf seinem Rücken durch die Luft gleiten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Skwovet",
@@ -28141,7 +28207,9 @@
       "evolution_ref": {
         "species_id": 819,
         "evolution_chain_id": 433
-      }
+      },
+      "description_de": "Raffel ist in ganz Galar verbreitet. Es wird unruhig, wenn seine Backentaschen einmal völlig leer sind und keine Beeren mehr enthalten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Greedent",
@@ -28188,7 +28256,9 @@
       "evolution_ref": {
         "species_id": 820,
         "evolution_chain_id": 433
-      }
+      },
+      "description_de": "Schlaraffel versteckt so viele Beeren in seinem Schweif, dass ständig welche herausfallen. Da es etwas begriffsstutzig ist, bemerkt es den Verlust jedoch nicht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Rookidee",
@@ -36855,9 +36925,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 363,
-      "integrated_species": 520,
-      "integrated_entries_added": 591
+      "sidecar_entries": 395,
+      "integrated_species": 552,
+      "integrated_entries_added": 626
     }
   }
 }
