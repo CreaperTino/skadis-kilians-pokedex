@@ -603,6 +603,306 @@
       340,
       "Schmerbe",
       "Schmerbe baut sein Nest am Grund von Sümpfen. Es frisst alles, was ihm begegnet – solange es lebt, kommt es als Nahrung infrage."
+    ],
+    [
+      341,
+      "Krebscorps",
+      "Krebscorps kommt selbst mit stark verschmutztem Flusswasser zurecht und kann sich daran anpassen. Es besitzt einen ausgeprägten Überlebenswillen."
+    ],
+    [
+      342,
+      "Krebutack",
+      "Krebutack ist ein rauer Geselle, der wild mit seinen riesigen Scheren um sich schlägt. Es soll äußerst schwierig sein, es aufzuziehen."
+    ],
+    [
+      343,
+      "Puppance",
+      "Puppance bewegt sich, indem es sich auf seinem einzigen Fuß um die eigene Achse dreht. Manche Exemplare wurden sogar dabei beobachtet, wie sie auf dem Kopf rotierten."
+    ],
+    [
+      344,
+      "Lepumentas",
+      "Dieses geheimnisvolle Pokémon soll ursprünglich eine Tonfigur gewesen sein, die vor mehr als 20.000 Jahren hergestellt wurde."
+    ],
+    [
+      345,
+      "Liliep",
+      "Liliep wurde aus einem Fossil wieder zum Leben erweckt. Vor etwa 100 Millionen Jahren lebte es in warmen Meeren."
+    ],
+    [
+      346,
+      "Wielie",
+      "Wielie hat kurze Beine und kann deshalb nicht besonders schnell laufen. Dafür kann es seinen Hals und seine Tentakel auf mehr als das Dreifache ihrer normalen Länge ausstrecken, um Beute zu fangen."
+    ],
+    [
+      347,
+      "Anorith",
+      "Anorith wurde aus einem Fossil wieder zum Leben erweckt. Vor etwa 100 Millionen Jahren lebte es im Meer und jagte mit seinen beiden Klauen."
+    ],
+    [
+      348,
+      "Armaldo",
+      "Nach seiner Entwicklung verließ Armaldo das Wasser und kam an Land. Sein Unterkörper wurde dabei besonders kräftig, und Schläge mit seinem Schweif sind verheerend."
+    ],
+    [
+      349,
+      "Barschwa",
+      "Obwohl Barschwa wenig attraktiv wirkt und kaum beliebt ist, besitzt es eine erstaunliche Lebenskraft. Deshalb ist es auch Gegenstand wissenschaftlicher Untersuchungen."
+    ],
+    [
+      350,
+      "Milotic",
+      "Milotic hat viele Künstler zu ihren Werken inspiriert. Manche halten es sogar für das schönste aller Pokémon."
+    ],
+    [
+      351,
+      "Formeo",
+      "Formeo verändert seine Gestalt je nach Wetterlage. Ursache dafür ist offenbar eine chemische Reaktion und nicht sein eigener Wille."
+    ],
+    [
+      352,
+      "Kecleon",
+      "Kecleon verändert seine Farbe, um mit seiner Umgebung zu verschmelzen. Wird es zu lange nicht beachtet, schmollt es und zeigt sich überhaupt nicht mehr."
+    ],
+    [
+      353,
+      "Shuppet",
+      "Shuppet ernährt sich von Gefühlen wie Boshaftigkeit, Eifersucht und Groll. Deshalb sind manche Menschen sogar froh, wenn es in ihrer Nähe auftaucht."
+    ],
+    [
+      354,
+      "Banette",
+      "Banette war ursprünglich ein weggeworfenes Stofftier, das von einem Geist besessen wurde. Seitdem sucht es nach der Person, die es fortgeworfen hat, um sich zu rächen."
+    ],
+    [
+      355,
+      "Zwirrlicht",
+      "Der Legende nach entführt Zwirrlicht unartige Kinder, die nicht auf ihre Eltern hören."
+    ],
+    [
+      356,
+      "Zwirrklop",
+      "Zwirrklops Körper ist vollständig hohl. Öffnet es sein Maul, saugt es alles in seiner Nähe ein, als wäre es ein schwarzes Loch."
+    ],
+    [
+      357,
+      "Tropius",
+      "Die Fruchtbüschel am Hals von Tropius aus Alola sind besonders süß. Sie schmecken süßer als die Früchte von Tropius aus anderen Regionen."
+    ],
+    [
+      358,
+      "Palimpalim",
+      "Palimpalim lässt seinen Ruf in seinem hohlen Körper widerhallen. Wird es wütend, erzeugt sein Ruf Ultraschallwellen, die Gegner weit fortschleudern können."
+    ],
+    [
+      359,
+      "Absol",
+      "Absol ist so schnell wie der Wind und durchstreift Felder und Berge. Sein gebogenes, sichelförmiges Horn nimmt die Anzeichen von Naturkatastrophen äußerst empfindlich wahr."
+    ],
+    [
+      360,
+      "Isso",
+      "Isso bewegt sich meist in Gruppen. Die einzelnen Pokémon drängen sich eng aneinander, um ihren Kampfgeist zu stärken."
+    ],
+    [
+      361,
+      "Schneppke",
+      "Man sagt, dass Schneppke starken Schneefall auslösen, wenn man sie um Mitternacht sieht. Sie ernähren sich von Schnee und Eis."
+    ],
+    [
+      362,
+      "Firnontor",
+      "Firnontors Körper besteht aus Eis, das selbst durch Feuer nicht schmilzt. Es kann die Feuchtigkeit in der Luft augenblicklich gefrieren lassen."
+    ],
+    [
+      363,
+      "Seemops",
+      "Seemops besitzt eine dicke Fettschicht und einen auffallend runden Körper. Es kommt schneller voran, wenn es rollt, statt zu laufen."
+    ],
+    [
+      364,
+      "Seejong",
+      "Seejong lebt auf treibenden Eisschollen. Wenn es auf die Jagd geht, schwimmt es los und spürt seine Beute mit seinem Geruchssinn auf."
+    ],
+    [
+      365,
+      "Walraisa",
+      "Walraisa leben in Herden von 20 bis 30 Tieren. Taucht eine Gefahr auf, beschützt das Leittier die Gruppe mit seinem Leben."
+    ],
+    [
+      366,
+      "Perlu",
+      "Auch wenn Perlu harmlos aussieht, ist es ein Fleischfresser. Es schnappt seine Beute zwischen den beiden Schalenhälften ein und lässt erst wieder los, wenn sie sich nicht mehr bewegt."
+    ],
+    [
+      367,
+      "Aalabyss",
+      "Aalabyss ist kein besonders guter Schwimmer. Es lockt Beute mit seinem Schweif an und verschlingt sie, sobald sie nahe genug herankommt."
+    ],
+    [
+      368,
+      "Saganabyss",
+      "Die Körperfarbe von Saganabyss verändert sich je nach Wassertemperatur. Die Exemplare aus Alola besitzen eine besonders leuchtende, beinahe blendende Farbe."
+    ],
+    [
+      369,
+      "Relicanth",
+      "Seine steinharten Schuppen und die mit Öl gefüllten Schwimmblasen ermöglichen es Relicanth, dem enormen Wasserdruck in der Tiefsee standzuhalten."
+    ],
+    [
+      370,
+      "Liebiskus",
+      "Früher wurde Liebiskus stark gejagt. Es hieß, wer eine seiner herzförmigen Schuppen besitze, werde seine große Liebe finden."
+    ],
+    [
+      371,
+      "Kindwurm",
+      "Kindwurm springt jeden Tag von Klippen, um stärker zu werden. Es hofft, eines Tages endlich fliegen zu können."
+    ],
+    [
+      372,
+      "Draschel",
+      "Draschel schützt seinen Körper mit einer harten Schale, deren Material dem von Knochen ähnelt. Darin sammelt es Energie für seine Entwicklung."
+    ],
+    [
+      373,
+      "Brutalanda",
+      "Brutalanda ist ein ungewöhnliches Pokémon: Allein durch seinen unermüdlichen Wunsch zu fliegen hat es schließlich einen Körper mit Flügeln entwickelt."
+    ],
+    [
+      374,
+      "Tanhel",
+      "Tanhel erzeugt an seinem Hinterteil eine magnetische Kraft, mit der es Gegner blitzschnell heranzieht. Diese werden dann von seinen scharfen Klauen aufgespießt."
+    ],
+    [
+      375,
+      "Metang",
+      "Metang entsteht, wenn sich zwei Tanhel durch ihre magnetischen Kräfte miteinander verbinden. Da es nun zwei Gehirne besitzt, ist auch seine Psycho-Kraft doppelt so stark."
+    ],
+    [
+      376,
+      "Metagross",
+      "Bei eisigen Temperaturen werden Metagross' magnetische Kräfte noch stärker. Deshalb sind Metagross, die in verschneiten Bergen leben, besonders energiegeladen."
+    ],
+    [
+      377,
+      "Regirock",
+      "Regirocks Körper besteht vollständig aus Stein. Wenn Teile davon verwittern, setzt es neue Steine ein, um die beschädigten Stellen zu ersetzen."
+    ],
+    [
+      378,
+      "Regice",
+      "Regice kann die Luft auf bis zu minus 200 Grad Celsius abkühlen. Jedes Lebewesen, das sich ihm nähert, kann dadurch augenblicklich gefrieren."
+    ],
+    [
+      379,
+      "Registeel",
+      "Registeels Körper besteht aus einem geheimnisvollen Material. Es lässt sich dehnen und zusammenziehen und ist zugleich widerstandsfähiger als jedes bekannte Metall."
+    ],
+    [
+      380,
+      "Latias",
+      "Latias nimmt die Gefühle von Menschen sehr fein wahr. Spürt es Feindseligkeit, sträubt es sein ganzes Gefieder und stößt einen schrillen Schrei aus, um den Gegner einzuschüchtern."
+    ],
+    [
+      381,
+      "Latios",
+      "Latios kann anderen ein Bild zeigen, das es selbst gesehen oder sich vorgestellt hat. Es ist sehr intelligent und versteht die menschliche Sprache."
+    ],
+    [
+      382,
+      "Kyogre",
+      "Durch die Protomorphose entfesselt Kyogre die volle Kraft der Natur und nimmt seine ursprüngliche Gestalt an. Es kann gewaltige Stürme heraufbeschwören, durch die der Meeresspiegel steigt."
+    ],
+    [
+      383,
+      "Groudon",
+      "Groudon gilt als Verkörperung des Festlands. Legenden erzählen von seinen zahlreichen Kämpfen gegen Kyogre, bei denen beide die Kräfte der Natur für sich gewinnen wollten."
+    ],
+    [
+      384,
+      "Rayquaza",
+      "Rayquaza soll seit Hunderten Millionen Jahren leben. Einer Legende zufolge beendete es einst den gewaltigen Kampf zwischen Kyogre und Groudon."
+    ],
+    [
+      385,
+      "Jirachi",
+      "Der Legende nach erfüllt Jirachi jeden Wunsch, der auf Zettel geschrieben wird, die an seinem Kopf befestigt sind – allerdings nur, wenn es erwacht. Spürt es Gefahr, kämpft es, ohne aufzuwachen."
+    ],
+    [
+      386,
+      "Deoxys",
+      "Deoxys entstand, als sich die DNA eines Weltraumvirus durch einen Laserstrahl plötzlich veränderte. Das kristallartige Organ auf seiner Brust scheint sein Gehirn zu sein."
+    ],
+    [
+      387,
+      "Chelast",
+      "Im Sonnenlicht findet auf Chelasts gesamtem Körper Fotosynthese statt. Der Panzer auf seinem Rücken besteht in Wirklichkeit aus verhärteter Erde."
+    ],
+    [
+      388,
+      "Chelcarain",
+      "Chelcarain lebt in Wäldern in der Nähe von Gewässern. Tagsüber verlässt es den Wald, um seinen baumbewachsenen Panzer in der Sonne aufzuwärmen."
+    ],
+    [
+      389,
+      "Chelterrar",
+      "Die Menschen der Antike glaubten, dass tief unter der Erde ein riesiges Chelterrar lebte."
+    ],
+    [
+      390,
+      "Panflam",
+      "Das Feuer an Panflams Hinterteil wird durch Gas aus seinem Bauch genährt. Selbst Regen kann diese Flamme nicht löschen."
+    ],
+    [
+      391,
+      "Panpyro",
+      "Panpyro kann die Stärke des Feuers an seinem Schweif geschickt regulieren. So hält es seine Gegner stets auf dem für es passenden Abstand."
+    ],
+    [
+      392,
+      "Panferno",
+      "Die Flammenkrone auf Panfernos Kopf zeigt sein feuriges Wesen. In Sachen Schnelligkeit kann ihm kein Gegner das Wasser reichen."
+    ],
+    [
+      393,
+      "Plinfa",
+      "Plinfa lässt sich nicht gern umsorgen. Es ist schwierig, eine enge Bindung zu ihm aufzubauen, da es nur ungern auf die Befehle seines Trainers hört."
+    ],
+    [
+      394,
+      "Pliprin",
+      "Pliprin lebt lieber allein und hält sich von anderen fern. Offenbar glaubt jedes einzelne Pliprin, es sei das wichtigste Pokémon überhaupt."
+    ],
+    [
+      395,
+      "Impoleon",
+      "Impoleon schwimmt so schnell wie ein Düsenboot. Die Kanten seiner Flügel sind scharf genug, um treibende Eisschollen zu zerschneiden."
+    ],
+    [
+      396,
+      "Staralili",
+      "Staralili treten in großen Schwärmen auf. Obwohl sie klein sind, schlagen sie mit erstaunlich kräftigen Flügeln."
+    ],
+    [
+      397,
+      "Staravia",
+      "Staravia leben in riesigen Schwärmen. Zwischen den verschiedenen Gruppen kommt es allerdings häufig zu heftigen Auseinandersetzungen."
+    ],
+    [
+      398,
+      "Staraptor",
+      "Die Muskeln in Staraptors Flügeln und Beinen sind sehr kräftig. Es kann problemlos fliegen, während es ein kleines Pokémon mit seinen Krallen festhält."
+    ],
+    [
+      399,
+      "Bidiza",
+      "Bidiza besitzt starke Nerven und lässt sich durch nichts aus der Ruhe bringen. Außerdem ist es beweglicher und aktiver, als es auf den ersten Blick wirkt."
+    ],
+    [
+      400,
+      "Bidifas",
+      "Bidifas baut sein Nest fleißig aus Ästen und Wurzeln, die es zuvor mit seinen kräftigen Schneidezähnen zerkleinert hat."
     ]
   ],
   "schema_version": "1.1",
