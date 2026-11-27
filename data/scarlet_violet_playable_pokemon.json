@@ -6289,7 +6289,9 @@
       "evolution_ref": {
         "species_id": 161,
         "evolution_chain_id": 82
-      }
+      },
+      "description_de": "Wenn Wiesor schläft, hält ein anderes Mitglied seiner Gruppe Wache. Bei Gefahr weckt der Wächter die anderen. Wird ein Wiesor von seiner Gruppe getrennt, kann es aus Angst nicht mehr schlafen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Furret",
@@ -6332,7 +6334,9 @@
       "evolution_ref": {
         "species_id": 162,
         "evolution_chain_id": 82
-      }
+      },
+      "description_de": "Wiesenior hat einen sehr schlanken Körper. Bei Gefahr kann es sich geschickt durch enge Spalten zwängen und entkommen. Trotz seiner kurzen Beine ist es flink und schnell.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hoothoot",
@@ -6375,7 +6379,9 @@
       "evolution_ref": {
         "species_id": 163,
         "evolution_chain_id": 83
-      }
+      },
+      "description_de": "Hoothoot steht immer auf einem Bein. Es wechselt so schnell das Standbein, dass man die Bewegung kaum sehen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Noctowl",
@@ -6418,7 +6424,9 @@
       "evolution_ref": {
         "species_id": 164,
         "evolution_chain_id": 83
-      }
+      },
+      "description_de": "Seine Augen sind besonders entwickelt und ermöglichen ihm selbst bei schwachem Licht und in undurchdringlicher Dunkelheit eine klare Sicht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Spinarak",
@@ -6461,7 +6469,9 @@
       "evolution_ref": {
         "species_id": 167,
         "evolution_chain_id": 85
-      }
+      },
+      "description_de": "Mit Fäden aus seinem Mund spinnt es stabile Netze, die selbst dann nicht reißen, wenn man einen Stein darauflegt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ariados",
@@ -6504,7 +6514,9 @@
       "evolution_ref": {
         "species_id": 168,
         "evolution_chain_id": 85
-      }
+      },
+      "description_de": "Jede Nacht streift es auf der Suche nach Beute umher. Mit Fäden fesselt es seine Opfer, bevor es ihnen seine Giftzähne entgegenstreckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Chinchou",
@@ -6547,7 +6559,9 @@
       "evolution_ref": {
         "species_id": 170,
         "evolution_chain_id": 86
-      }
+      },
+      "description_de": "Seine Antennen haben sich aus Flossen entwickelt. Durch sie fließen sowohl positive als auch negative elektrische Ladungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Lanturn",
@@ -6590,7 +6604,9 @@
       "evolution_ref": {
         "species_id": 171,
         "evolution_chain_id": 86
-      }
+      },
+      "description_de": "Sein Licht ist so hell, dass es sogar aus mehr als fünf Kilometern Tiefe die Meeresoberfläche erleuchten kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Pichu",
@@ -6637,7 +6653,9 @@
       "evolution_ref": {
         "species_id": 172,
         "evolution_chain_id": 10
-      }
+      },
+      "description_de": "Trotz seiner geringen Größe kann es sogar erwachsene Menschen mit einem Stromschlag treffen. Dabei erschrickt es manchmal selbst über die eigene Kraft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Cleffa",
@@ -6680,7 +6698,9 @@
       "evolution_ref": {
         "species_id": 173,
         "evolution_chain_id": 14
-      }
+      },
+      "description_de": "Einem örtlichen Volksglauben zufolge sieht man Pii häufig an Orten, an denen Sternschnuppen niedergegangen sind.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Igglybuff",
@@ -6723,7 +6743,9 @@
       "evolution_ref": {
         "species_id": 174,
         "evolution_chain_id": 16
-      }
+      },
+      "description_de": "Fluffeluff singt für sein Leben gern. Sein marshmallowartiger Körper verströmt einen leicht süßlichen Duft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Mareep",
@@ -6766,7 +6788,9 @@
       "evolution_ref": {
         "species_id": 179,
         "evolution_chain_id": 89
-      }
+      },
+      "description_de": "Kleidung aus Voltilamms Wolle lädt sich leicht statisch auf. Deshalb muss die Wolle vor der Verarbeitung speziell behandelt werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Flaaffy",
@@ -6809,7 +6833,9 @@
       "evolution_ref": {
         "species_id": 180,
         "evolution_chain_id": 89
-      }
+      },
+      "description_de": "An den Stellen, an denen keine Wolle wächst, ist seine Haut gummiartig und leitet keinen Strom. Dort kann man es gefahrlos berühren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ampharos",
@@ -6852,7 +6878,9 @@
       "evolution_ref": {
         "species_id": 181,
         "evolution_chain_id": 89
-      }
+      },
+      "description_de": "Das Licht an seinem Schweif ist sogar aus dem Weltraum sichtbar. Damit niemand seinen Aufenthaltsort erkennt, lässt es die Leuchte normalerweise ausgeschaltet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Bellossom",
@@ -6895,7 +6923,9 @@
       "evolution_ref": {
         "species_id": 182,
         "evolution_chain_id": 18
-      }
+      },
+      "description_de": "Blubella kommt in tropischen Regionen häufig vor. Wenn es tanzt, reiben seine Blütenblätter aneinander und erzeugen ein angenehmes Klingeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Marill",
@@ -6938,7 +6968,9 @@
       "evolution_ref": {
         "species_id": 183,
         "evolution_chain_id": 90
-      }
+      },
+      "description_de": "Marill benutzt seinen runden Schweif als Schwimmhilfe. Die Kugel am Ende enthält Nährstoffe, die in Öl umgewandelt wurden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Azumarill",
@@ -6981,7 +7013,9 @@
       "evolution_ref": {
         "species_id": 184,
         "evolution_chain_id": 90
-      }
+      },
+      "description_de": "Azumarill verbringt die meiste Zeit im Wasser. An sonnigen Tagen treibt es an der Oberfläche und lässt sich von der Sonne wärmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sudowoodo",
@@ -7028,7 +7062,9 @@
       "evolution_ref": {
         "species_id": 185,
         "evolution_chain_id": 91
-      }
+      },
+      "description_de": "Wenn sich ein Baumzweig bewegt, obwohl kein Wind weht, könnte es ein Mogelbaum sein. Es tarnt sich als Baum und versteckt sich vor Regen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Politoed",
@@ -7071,7 +7107,9 @@
       "evolution_ref": {
         "species_id": 186,
         "evolution_chain_id": 26
-      }
+      },
+      "description_de": "Bei Sonnenuntergang erscheinen diese Pokémon an den Ufern von Seen. Mit lauten Rufen verkünden sie, welches Gebiet zu ihrem Revier gehört.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hoppip",
@@ -7114,7 +7152,9 @@
       "evolution_ref": {
         "species_id": 187,
         "evolution_chain_id": 92
-      }
+      },
+      "description_de": "Hoppspross lässt sich vom Wind treiben. Wenn es starken Wind kommen spürt, verbindet es seine Blätter mit denen anderer Hoppspross, damit sie nicht fortgeweht werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Skiploom",
@@ -7157,7 +7197,9 @@
       "evolution_ref": {
         "species_id": 188,
         "evolution_chain_id": 92
-      }
+      },
+      "description_de": "Die Blüte von Hubelupf öffnet sich, wenn die Temperatur über etwa 18 Grad Celsius steigt. Wie weit sie sich öffnet, hängt von der Wärme ab. Deshalb wird es manchmal als Thermometer verwendet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Jumpluff",
@@ -7200,7 +7242,9 @@
       "evolution_ref": {
         "species_id": 189,
         "evolution_chain_id": 92
-      }
+      },
+      "description_de": "Papungha nutzt warme Südwinde, um über das Meer in ferne Länder zu gelangen. Trifft es während des Flugs auf kalte Luft, sinkt es zu Boden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Aipom",
@@ -7243,7 +7287,9 @@
       "evolution_ref": {
         "species_id": 190,
         "evolution_chain_id": 93
-      }
+      },
+      "description_de": "Weil Griffel seinen Schweif immer häufiger benutzt hat, sind seine Hände ungeschickt geworden. Sein Nest baut es hoch oben in den Baumkronen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sunkern",
@@ -7286,7 +7332,9 @@
       "evolution_ref": {
         "species_id": 191,
         "evolution_chain_id": 94
-      }
+      },
+      "description_de": "Sonnkern bewegt sich so wenig wie möglich, um alle gespeicherten Nährstoffe für seine Entwicklung aufzusparen. Es frisst nichts und ernährt sich ausschließlich von Morgentau.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sunflora",
@@ -7329,7 +7377,9 @@
       "evolution_ref": {
         "species_id": 192,
         "evolution_chain_id": 94
-      }
+      },
+      "description_de": "Sonnflora wandelt Sonnenenergie in Nahrung um. Bei warmem Tageslicht bewegt es sich lebhaft. Sobald die Sonne untergeht, bleibt es stehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Yanma",
@@ -7372,7 +7422,9 @@
       "evolution_ref": {
         "species_id": 193,
         "evolution_chain_id": 95
-      }
+      },
+      "description_de": "Yanma kann sehen, was rund um es herum geschieht, ohne seine Augen bewegen zu müssen. Es fliegt geschickt, kann abrupt abbremsen und mitten in der Luft die Richtung wechseln, um Beute zu verfolgen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Paldean Wooper",
@@ -7411,7 +7463,9 @@
       "evolution_ref": {
         "species_id": 194,
         "evolution_chain_id": 96
-      }
+      },
+      "description_de": "Felino lebt in kaltem Wasser. Wenn es draußen kalt wird, verlässt es das Wasser, um an Land nach Nahrung zu suchen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Wooper",
@@ -7458,7 +7512,9 @@
       "evolution_ref": {
         "species_id": 194,
         "evolution_chain_id": 96
-      }
+      },
+      "description_de": "Felino lebt in kaltem Wasser. Wenn es draußen kalt wird, verlässt es das Wasser, um an Land nach Nahrung zu suchen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Quagsire",
@@ -7501,7 +7557,9 @@
       "evolution_ref": {
         "species_id": 195,
         "evolution_chain_id": 96
-      }
+      },
+      "description_de": "Morlord ist sehr gelassen. Beim Schwimmen stört es sich nicht einmal daran, wenn es mit dem Kopf gegen Boote oder Felsen stößt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Espeon",
@@ -7544,7 +7602,9 @@
       "evolution_ref": {
         "species_id": 196,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Psiana kann Luftströmungen lesen und dadurch beispielsweise das Wetter oder den nächsten Schritt eines Gegners vorhersagen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Umbreon",
@@ -7587,7 +7647,9 @@
       "evolution_ref": {
         "species_id": 197,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Wenn Nachtara wütend wird, sondern seine Poren giftigen Schweiß ab. Diesen spritzt es seinen Gegnern gezielt in die Augen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Murkrow",
@@ -7630,7 +7692,9 @@
       "evolution_ref": {
         "species_id": 198,
         "evolution_chain_id": 97
-      }
+      },
+      "description_de": "Kramurx hat eine besondere Vorliebe für glänzende Dinge. Auf der Suche nach Schätzen schleicht es sich sogar in die Nester von Knakrack, die für ihre Edelsteinsammlungen bekannt sind.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Galarian Slowking",
@@ -7669,7 +7733,9 @@
       "evolution_ref": {
         "species_id": 199,
         "evolution_chain_id": 33
-      }
+      },
+      "description_de": "Durch das Gift von Muschas, das sich im Gehirn dieses ehemaligen Flegmon ausbreitete, wurde auf wundersame Weise dessen verborgenes Denkvermögen geweckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Slowking",
@@ -7716,7 +7782,9 @@
       "evolution_ref": {
         "species_id": 199,
         "evolution_chain_id": 33
-      }
+      },
+      "description_de": "Durch das Gift von Muschas, das sich im Gehirn dieses ehemaligen Flegmon ausbreitete, wurde auf wundersame Weise dessen verborgenes Denkvermögen geweckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Misdreavus",
@@ -7759,7 +7827,9 @@
       "evolution_ref": {
         "species_id": 200,
         "evolution_chain_id": 98
-      }
+      },
+      "description_de": "Traunfugil liebt es, andere zu erschrecken. Hält man sein Ohr an die roten Kugeln um seinen Hals, kann man ein schrilles Kreischen hören.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Girafarig",
@@ -7806,7 +7876,9 @@
       "evolution_ref": {
         "species_id": 203,
         "evolution_chain_id": 101
-      }
+      },
+      "description_de": "Auch der hintere Kopf von Girafarig besitzt ein Gehirn, allerdings ein sehr kleines. Er reagiert auf Gerüche und Geräusche. Wer sich von hinten nähert, riskiert einen plötzlichen Biss.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Pineco",
@@ -7849,7 +7921,9 @@
       "evolution_ref": {
         "species_id": 204,
         "evolution_chain_id": 102
-      }
+      },
+      "description_de": "Es hängt regungslos an Bäumen und wartet darauf, dass Insekten-Pokémon in seine Nähe kommen. In Alola gehört Cutiefly zu seiner bevorzugten Beute.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Forretress",
@@ -7892,7 +7966,9 @@
       "evolution_ref": {
         "species_id": 205,
         "evolution_chain_id": 102
-      }
+      },
+      "description_de": "Nähert sich etwas, schleudert Forstellka Teile seiner Stahlschale als Angriff ab. Das geschieht nicht bewusst, sondern ist ein automatischer Reflex.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Dunsparce",
@@ -7939,7 +8015,9 @@
       "evolution_ref": {
         "species_id": 206,
         "evolution_chain_id": 103
-      }
+      },
+      "description_de": "Seine winzigen Flügel lassen manche Wissenschaftler vermuten, dass Dummisel in längst vergangenen Zeiten durch die Lüfte fliegen konnte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Gligar",
@@ -7982,7 +8060,9 @@
       "evolution_ref": {
         "species_id": 207,
         "evolution_chain_id": 104
-      }
+      },
+      "description_de": "Skorgla gleitet lautlos durch die Luft. Es klammert sich mit seinen Krallen an das Gesicht eines Gegners und injiziert ihm mit seinem Giftstachel Gift.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Snubbull",
@@ -8025,7 +8105,9 @@
       "evolution_ref": {
         "species_id": 209,
         "evolution_chain_id": 105
-      }
+      },
+      "description_de": "Es schließt schnell Freundschaft mit anderen und lässt sich leicht verwöhnen. Der Gegensatz zwischen seinem Gesichtsausdruck und seinem Verhalten macht es bei vielen jungen Menschen beliebt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Granbull",
@@ -8068,7 +8150,9 @@
       "evolution_ref": {
         "species_id": 210,
         "evolution_chain_id": 105
-      }
+      },
+      "description_de": "Granbull besitzt kräftige Kiefer, mag aber keinen Streit. Deshalb kommt es nur selten dazu, dass es seine Stärke zeigen muss.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hisuian Qwilfish",
@@ -8106,7 +8190,9 @@
       "evolution_ref": {
         "species_id": 211,
         "evolution_chain_id": 106
-      }
+      },
+      "description_de": "Wenn es einem größeren Gegner gegenübersteht, schluckt Baldorfish so viel Wasser wie möglich, um genauso groß zu wirken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Qwilfish",
@@ -8153,7 +8239,9 @@
       "evolution_ref": {
         "species_id": 211,
         "evolution_chain_id": 106
-      }
+      },
+      "description_de": "Wenn es einem größeren Gegner gegenübersteht, schluckt Baldorfish so viel Wasser wie möglich, um genauso groß zu wirken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Scizor",
@@ -8200,7 +8288,9 @@
       "evolution_ref": {
         "species_id": 212,
         "evolution_chain_id": 58
-      }
+      },
+      "description_de": "Seine massiven Scheren machen ein Drittel seines Körpergewichts aus. Mit einem einzigen Schlag kann Scherox damit einen Felsen zertrümmern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Heracross",
@@ -8247,7 +8337,9 @@
       "evolution_ref": {
         "species_id": 214,
         "evolution_chain_id": 108
-      }
+      },
+      "description_de": "Skaraborn liebt süßen Baumsaft und sucht in Wäldern danach. Mit seinen beiden Fühlern nimmt es dabei Gerüche wahr.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hisuian Sneasel",
@@ -8286,7 +8378,9 @@
       "evolution_ref": {
         "species_id": 215,
         "evolution_chain_id": 109
-      }
+      },
+      "description_de": "Unter seinen Pfoten verbergen sich scharfe Krallen. Wird es angegriffen, fährt es sie plötzlich aus und überrascht damit seinen Gegner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sneasel",
@@ -8333,7 +8427,9 @@
       "evolution_ref": {
         "species_id": 215,
         "evolution_chain_id": 109
-      }
+      },
+      "description_de": "Unter seinen Pfoten verbergen sich scharfe Krallen. Wird es angegriffen, fährt es sie plötzlich aus und überrascht damit seinen Gegner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Teddiursa",
@@ -8376,7 +8472,9 @@
       "evolution_ref": {
         "species_id": 216,
         "evolution_chain_id": 110
-      }
+      },
+      "description_de": "Teddiursa leckt gerne seine Pfoten, wenn sie durch Honig süß geworden sind. Seinen Honig stellt es selbst her, indem es Früchte mit dem von Bibor gesammelten Blütenstaub vermischt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ursaring",
@@ -8419,7 +8517,9 @@
       "evolution_ref": {
         "species_id": 217,
         "evolution_chain_id": 110
-      }
+      },
+      "description_de": "In den Wäldern, in denen Ursaring lebt, gibt es viele Bäche und hohe Bäume, an denen es Nahrung findet. Jeden Tag durchstreift es sein Revier auf der Suche nach Futter.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Slugma",
@@ -8462,7 +8562,9 @@
       "evolution_ref": {
         "species_id": 218,
         "evolution_chain_id": 111
-      }
+      },
+      "description_de": "In Schneckmags Blutgefäßen fließt glühendes Magma. Kühlt es ab, erstarrt das Magma, sein Körper wird brüchig und Stücke brechen ab. Dadurch wird es kleiner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Magcargo",
@@ -8505,7 +8607,9 @@
       "evolution_ref": {
         "species_id": 219,
         "evolution_chain_id": 111
-      }
+      },
+      "description_de": "Magcargos Panzer besteht aus seiner Haut, die durch Abkühlung hart geworden ist. Er ist äußerst brüchig und zerfällt schon bei einer Berührung. Durch ein Bad in Magma erhält Magcargo seine ursprüngliche Größe zurück.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Swinub",
@@ -8548,7 +8652,9 @@
       "evolution_ref": {
         "species_id": 220,
         "evolution_chain_id": 112
-      }
+      },
+      "description_de": "Quiekel reibt seine Schnauze über den Boden, um Nahrung aufzuspüren und auszugraben. Dabei entdeckt es manchmal sogar heiße Quellen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Piloswine",
