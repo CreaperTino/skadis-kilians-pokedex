@@ -69,3 +69,27 @@ Damit deckt Pokémon Database genau mehrere bislang offene Felder unseres Datenb
 ### Geprüfte Links
 - Meowscarada: https://pokemondb.net/pokedex/meowscarada
 - Generation-9-Lernset: https://pokemondb.net/pokedex/meowscarada/moves/9
+
+
+## Hauptquelle festgelegt: Pokémon Database
+
+Auf Grundlage der Nutzerentscheidung ist Pokémon Database (pokemondb.net) ab jetzt die primäre Referenz für die Pokémon-Einzelprofile. Nicht nur die Beispielseite Meowscarada, sondern die National-Pokédex-Übersicht führt ausdrücklich alle 1.025 Pokémon der Generation 9 auf:
+https://pokemondb.net/pokedex/national
+
+Die Einzelprofile enthalten strukturierte Abschnitte zu:
+- Nationaldexnummer, Typ(en) und Sprachvarianten einschließlich Deutsch,
+- Entwicklungsreihe und Levelbedingungen,
+- Scarlet/Violet-Level-Attacken mit Level, Typ und Kategorie,
+- Attacken bei Entwicklung,
+- Erinnerungsattacken,
+- Zuchtattacken,
+- TM-Attacken.
+
+Für Meowscarada wurde die Scarlet/Violet-Tabelle direkt geprüft. Die Seite enthält außerdem separate Tabs/Abschnitte für andere Spiele; beim Erfassen muss deshalb stets explizit der Scarlet/Violet-Abschnitt verwendet werden.
+
+### Verbindliche Arbeitsregel
+1. Pokémon Database ist die erste Anlaufstelle für die Profil- und Attackendaten.
+2. Bei unklaren Formen, Sonderentwicklungen, abweichenden Lernmethoden oder fehlenden Angaben wird die zugehörige Detailseite und ggf. eine weitere verlinkte Referenz geöffnet.
+3. PokeAPI, Fortelle und weitere Quellen dienen zur Gegenprüfung und zum Ergänzen fehlender deutscher Bezeichnungen, nicht als Ersatz für vorhandene Pokémon-Database-Angaben.
+4. Keine Vermutungen bei unklaren Daten: Abweichungen oder fehlende Informationen werden markiert und gezielt nachrecherchiert.
+5. Die Nationaldex-Übersicht liefert die 1.025 Basis-Pokémon; zusätzliche Formseiten sind gesondert zu prüfen, damit Regionalformen und spielrelevante Formen nicht mit eigenen Arten verwechselt oder ausgelassen werden.
