@@ -7307,8 +7307,13 @@
             "version_group_id": 5,
             "verified_in_scarlet_violet": false,
             "is_default": true,
-            "description": "Abspaltung",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Ab Level 20; bei der Entwicklung zu Ninjask muss ein Platz im Team frei sein und mindestens ein Pokéball im Beutel liegen.",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "minimum_level": 20,
+            "empty_party_slot": true,
+            "pokeball_in_bag": true,
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -24769,11 +24774,12 @@
       "349→350: Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit",
       "Weitere Tauschreihen mit PokémonDB abgeglichen und für Karmesin/Purpur als Tauschbedingungen erfasst: Kadabra, Maschock, Georok, Alpollo, Onix, Quaputzi, Rizeros, Seemon, Elektek, Magmar, Porygon, Porygon2, Zwirrklop und Perlu.",
       "Barschwa → Milotic: fehlerhaften zweiten Datensatz mit Meteorit entfernt; korrekt ist Tausch mit getragener Prismaschuppe. Maximaler Schönheitswert bleibt nur als ältere alternative Methode dokumentiert, nicht als Karmesin/Purpur-Weg.",
-      "Weitere PokémonDB-Abgleiche für Karmesin/Purpur ergänzt: Skorgla → Skorgro (Scharfzahn nachts), Klingplim → Palimpalim (Freundschaft nachts), Wonneira → Chaneira (Ovaler Stein tags), Mantirps → Mantax (Remoraid im Team), Knospi → Roselia (Freundschaft tags), Riolu → Lucario (Freundschaft tags), Barschwa → Milotic (Prismaschuppe-Tausch), Griffel → Ambidiffel (Doppelschlag), Schlurp → Schlurplek (Walzer), Mobai → Mogelbaum (Mimikry), Rabauz → Kicklee/Nockchan/Kapoera (Angriffs-/Verteidigungsvergleich)."
+      "Weitere PokémonDB-Abgleiche für Karmesin/Purpur ergänzt: Skorgla → Skorgro (Scharfzahn nachts), Klingplim → Palimpalim (Freundschaft nachts), Wonneira → Chaneira (Ovaler Stein tags), Mantirps → Mantax (Remoraid im Team), Knospi → Roselia (Freundschaft tags), Riolu → Lucario (Freundschaft tags), Barschwa → Milotic (Prismaschuppe-Tausch), Griffel → Ambidiffel (Doppelschlag), Schlurp → Schlurplek (Walzer), Mobai → Mogelbaum (Mimikry), Rabauz → Kicklee/Nockchan/Kapoera (Angriffs-/Verteidigungsvergleich).",
+      "Nincada → Ninjatom: fehlende Zusatzbedingungen ergänzt – ab Level 20, freier Teamplatz und mindestens ein Pokéball im Beutel (gleichzeitig mit der Entwicklung zu Ninjask)."
     ],
     "remaining_unverified_edges": 518,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; weitere Sonderbedingungen und ein fehlerhafter Barschwa-Datensatz korrigiert, restliche Familien folgen.",
-    "last_audit_batch": "PokémonDB-Übersicht: zusätzliche Zeit-, Freundschafts-, getragenes-Item-, Attacken-, Team- und Statusvergleichsbedingungen geprüft; Barschwa-Duplikat bereinigt."
+    "last_audit_batch": "PokémonDB-Übersicht: Nincada/Ninjatom-Sonderbedingung ergänzt; Barschwa-Duplikat bereinigt und weitere Zeit-, Freundschafts-, Item-, Attacken- und Statusvergleichsbedingungen abgeglichen."
   }
 }
