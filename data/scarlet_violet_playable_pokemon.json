@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 668,
-    "description_de_species": 591
+    "description_de_entries": 734,
+    "description_de_species": 648
   },
   "sources": [
     {
@@ -30238,7 +30238,9 @@
       "evolution_ref": {
         "species_id": 884,
         "evolution_chain_id": 465
-      }
+      },
+      "description_de": "Duraludons Körper glänzt wie poliertes Metall. Er ist zugleich leicht und sehr stabil. Allerdings rostet dieses Pokémon leicht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dreepy",
@@ -30281,7 +30283,9 @@
       "evolution_ref": {
         "species_id": 885,
         "evolution_chain_id": 466
-      }
+      },
+      "description_de": "Nachdem Grolldra als Geist-Pokémon wiedergeboren wurde, streift es durch die Gebiete, in denen es einst als Lebewesen der urzeitlichen Meere lebte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Drakloak",
@@ -30324,7 +30328,9 @@
       "evolution_ref": {
         "species_id": 886,
         "evolution_chain_id": 466
-      }
+      },
+      "description_de": "Phandra kann schneller als 190 Kilometer pro Stunde fliegen. Es kämpft gemeinsam mit Grolldra und kümmert sich liebevoll um sie, bis sie sich weiterentwickeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dragapult",
@@ -30367,7 +30373,9 @@
       "evolution_ref": {
         "species_id": 887,
         "evolution_chain_id": 466
-      }
+      },
+      "description_de": "Wenn Katapuldra nicht kämpft, versteckt es Grolldra in den Öffnungen seiner Hörner. Beginnt ein Kampf, schießt es sie wie Überschallraketen auf den Gegner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zacian",
@@ -30405,7 +30413,9 @@
       "evolution_ref": {
         "species_id": 888,
         "evolution_chain_id": 467
-      }
+      },
+      "description_de": "Zacian gilt als legendärer Held. Es nimmt Metallpartikel in seinen Körper auf und verwandelt sie in eine Waffe, mit der es kämpft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zacian (Crowned)",
@@ -30444,7 +30454,9 @@
       "evolution_ref": {
         "species_id": 888,
         "evolution_chain_id": 467
-      }
+      },
+      "description_de": "Zacian gilt als legendärer Held. Es nimmt Metallpartikel in seinen Körper auf und verwandelt sie in eine Waffe, mit der es kämpft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zamazenta",
@@ -30482,7 +30494,9 @@
       "evolution_ref": {
         "species_id": 889,
         "evolution_chain_id": 468
-      }
+      },
+      "description_de": "Vor langer Zeit kämpfte Zamazenta gemeinsam mit einem menschlichen König, um die Galar-Region zu retten. Es nimmt Metall in seinen Körper auf und verwendet es im Kampf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zamazenta (Crowned)",
@@ -30521,7 +30535,9 @@
       "evolution_ref": {
         "species_id": 889,
         "evolution_chain_id": 468
-      }
+      },
+      "description_de": "Vor langer Zeit kämpfte Zamazenta gemeinsam mit einem menschlichen König, um die Galar-Region zu retten. Es nimmt Metall in seinen Körper auf und verwendet es im Kampf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Eternatus",
@@ -30559,7 +30575,9 @@
       "evolution_ref": {
         "species_id": 890,
         "evolution_chain_id": 469
-      }
+      },
+      "description_de": "Der Kern auf Endynalos' Brust nimmt Energie auf, die aus dem Boden der Galar-Region strömt. Diese Energie hält das Pokémon am Leben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kubfu",
@@ -30598,7 +30616,9 @@
       "evolution_ref": {
         "species_id": 891,
         "evolution_chain_id": 470
-      }
+      },
+      "description_de": "Dakuma trainiert hart, um seine Attacken zu perfektionieren. Welche Techniken es dabei meistert, entscheidet darüber, welche Form es bei seiner Entwicklung annimmt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Urshifu",
@@ -30637,7 +30657,9 @@
       "evolution_ref": {
         "species_id": 892,
         "evolution_chain_id": 470
-      }
+      },
+      "description_de": "Diese Form von Wulaosu setzt auf den entscheidenden Treffer. Es springt dicht an seine Gegner heran und versetzt ihnen mit seiner gehärteten Faust einen verheerenden Schlag.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Urshifu (Rapid Strike)",
@@ -30676,7 +30698,9 @@
       "evolution_ref": {
         "species_id": 892,
         "evolution_chain_id": 470
-      }
+      },
+      "description_de": "Diese Form von Wulaosu setzt auf den entscheidenden Treffer. Es springt dicht an seine Gegner heran und versetzt ihnen mit seiner gehärteten Faust einen verheerenden Schlag.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zarude",
@@ -30714,7 +30738,9 @@
       "evolution_ref": {
         "species_id": 893,
         "evolution_chain_id": 471
-      }
+      },
+      "description_de": "Zarude lebt in dichten Wäldern gemeinsam mit Artgenossen in Rudeln. Es ist äußerst aggressiv und wird von den anderen Pokémon des Waldes gefürchtet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Regieleki",
@@ -30752,7 +30778,9 @@
       "evolution_ref": {
         "species_id": 894,
         "evolution_chain_id": 472
-      }
+      },
+      "description_de": "Regieleki besteht aus gebündelter elektrischer Energie. Angeblich würde seine verborgene Kraft freigesetzt, wenn man die Ringe an seinem Körper entfernte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Regidrago",
@@ -30790,7 +30818,9 @@
       "evolution_ref": {
         "species_id": 895,
         "evolution_chain_id": 473
-      }
+      },
+      "description_de": "Einer wissenschaftlichen Theorie zufolge waren Regidragos Arme einst der Kopf eines uralten Drachen-Pokémon. Bewiesen ist diese Vermutung jedoch nicht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Glastrier",
@@ -30829,7 +30859,9 @@
       "evolution_ref": {
         "species_id": 896,
         "evolution_chain_id": 474
-      }
+      },
+      "description_de": "Aus Polaross' Hufen strömt eisige Kälte. Es ist außerdem äußerst grob und nimmt sich mit Gewalt, was immer es haben möchte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Spectrier",
@@ -30868,7 +30900,9 @@
       "evolution_ref": {
         "species_id": 897,
         "evolution_chain_id": 475
-      }
+      },
+      "description_de": "Phantoross nimmt seine Umgebung mit allen Sinnen außer dem Sehsinn wahr. Seine Tritte sollen angeblich die Seele vom Körper trennen können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Calyrex",
@@ -30906,7 +30940,9 @@
       "evolution_ref": {
         "species_id": 898,
         "evolution_chain_id": 476
-      }
+      },
+      "description_de": "Coronospa ist ein barmherziges Pokémon, das Wunden heilen und Segen spenden kann. In längst vergangenen Zeiten herrschte es über die Galar-Region.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Calyrex (Ice)",
@@ -30945,7 +30981,9 @@
       "evolution_ref": {
         "species_id": 898,
         "evolution_chain_id": 476
-      }
+      },
+      "description_de": "Coronospa ist ein barmherziges Pokémon, das Wunden heilen und Segen spenden kann. In längst vergangenen Zeiten herrschte es über die Galar-Region.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Calyrex (Shadow)",
@@ -30984,7 +31022,9 @@
       "evolution_ref": {
         "species_id": 898,
         "evolution_chain_id": 476
-      }
+      },
+      "description_de": "Coronospa ist ein barmherziges Pokémon, das Wunden heilen und Segen spenden kann. In längst vergangenen Zeiten herrschte es über die Galar-Region.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Wyrdeer",
@@ -31022,7 +31062,9 @@
       "evolution_ref": {
         "species_id": 899,
         "evolution_chain_id": 120
-      }
+      },
+      "description_de": "Wenn Damythir unsichtbare Barrieren errichtet, leuchten die schwarzen Kugeln an seinem Geweih unheimlich. Die Haare aus seinem Bart halten besonders warm und eignen sich gut für Winterkleidung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kleavor",
@@ -31065,7 +31107,9 @@
       "evolution_ref": {
         "species_id": 900,
         "evolution_chain_id": 58
-      }
+      },
+      "description_de": "Axantor ist ein grobes, wildes und gewalttätiges Pokémon. Mit seinen großen, schweren Steinäxten schlägt es auf seine Beute ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Ursaluna",
@@ -31108,7 +31152,9 @@
       "evolution_ref": {
         "species_id": 901,
         "evolution_chain_id": 110
-      }
+      },
+      "description_de": "Vermutlich haben die sumpfigen Gebiete Hisuis Ursaluna seinen kräftigen Körperbau verliehen. Dort entwickelte es auch die Fähigkeit, Torf nach Belieben zu formen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Ursaluna (Bloodmoon)",
@@ -31147,7 +31193,9 @@
       "evolution_ref": {
         "species_id": 901,
         "evolution_chain_id": 110
-      }
+      },
+      "description_de": "Vermutlich haben die sumpfigen Gebiete Hisuis Ursaluna seinen kräftigen Körperbau verliehen. Dort entwickelte es auch die Fähigkeit, Torf nach Belieben zu formen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Basculegion",
@@ -31190,7 +31238,9 @@
       "evolution_ref": {
         "species_id": 902,
         "evolution_chain_id": 280
-      }
+      },
+      "description_de": "Salmagnis kann unglaublich hoch springen. Teile seines Körpers sind rot gefärbt – ein Zeichen für die Wut seiner gefallenen Artgenossen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Basculegion (Female)",
@@ -31229,7 +31279,9 @@
       "evolution_ref": {
         "species_id": 902,
         "evolution_chain_id": 280
-      }
+      },
+      "description_de": "Salmagnis kann unglaublich hoch springen. Teile seines Körpers sind rot gefärbt – ein Zeichen für die Wut seiner gefallenen Artgenossen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sneasler",
@@ -31268,7 +31320,9 @@
       "evolution_ref": {
         "species_id": 903,
         "evolution_chain_id": 109
-      }
+      },
+      "description_de": "Wegen seines äußerst giftigen Giftes und seiner beeindruckenden Körperkraft kann Snieboss im verschneiten Hochland kein anderes Pokémon das Wasser reichen. Es lebt am liebsten allein und bildet keine Rudel.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Overqwil",
@@ -31311,7 +31365,9 @@
       "evolution_ref": {
         "species_id": 904,
         "evolution_chain_id": 106
-      }
+      },
+      "description_de": "Myriador ist äußerst wild und schnell reizbar. Die Spitzen seiner Stacheln sind mit Widerhaken versehen, die sich nur schwer entfernen lassen, wenn sie sich einmal festgesetzt haben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Enamorus",
@@ -31349,7 +31405,9 @@
       "evolution_ref": {
         "species_id": 905,
         "evolution_chain_id": 477
-      }
+      },
+      "description_de": "Wenn Cupidos über das Meer in dieses Land fliegt, endet der bittere Winter. Der Legende nach lässt seine Liebe überall neues Leben erblühen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Enamorus (Therian)",
@@ -31388,7 +31446,9 @@
       "evolution_ref": {
         "species_id": 905,
         "evolution_chain_id": 477
-      }
+      },
+      "description_de": "Wenn Cupidos über das Meer in dieses Land fliegt, endet der bittere Winter. Der Legende nach lässt seine Liebe überall neues Leben erblühen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sprigatito",
@@ -31431,7 +31491,9 @@
       "evolution_ref": {
         "species_id": 906,
         "evolution_chain_id": 478
-      }
+      },
+      "description_de": "Der süße Duft, den Feloris Körper verströmt, betört alle in seiner Umgebung. Wenn es in der Sonne liegt, wird der Duft noch stärker.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Floragato",
@@ -31474,7 +31536,9 @@
       "evolution_ref": {
         "species_id": 907,
         "evolution_chain_id": 478
-      }
+      },
+      "description_de": "Wie hart Feliospas Fell ist, hängt von seiner Stimmung ab. Wenn es kampfbereit ist, wird sein Fell spitz und scharf wie Nadeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Meowscarada",
@@ -31517,7 +31581,9 @@
       "evolution_ref": {
         "species_id": 908,
         "evolution_chain_id": 478
-      }
+      },
+      "description_de": "Mit geschickten Täuschungsmanövern heftet Maskagato mit Pollen gefüllte Blumenbomben an seine Gegner. Es lässt sie explodieren, bevor diese überhaupt merken, was geschieht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Fuecoco",
@@ -31560,7 +31626,9 @@
       "evolution_ref": {
         "species_id": 909,
         "evolution_chain_id": 479
-      }
+      },
+      "description_de": "Krokels Feuerbeutel ist klein, sodass ständig Energie entweicht. Sie tritt aus der Delle auf seinem Kopf aus und flackert dort hin und her.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Crocalor",
@@ -31603,7 +31671,9 @@
       "evolution_ref": {
         "species_id": 910,
         "evolution_chain_id": 479
-      }
+      },
+      "description_de": "Das Ventil in Lokrokos Feuerbeutel ist eng mit seinen Stimmbändern verbunden. Wenn es Flammen in alle Richtungen speit, stößt es einen tiefen, rauen Schrei aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Skeledirge",
@@ -31646,7 +31716,9 @@
       "evolution_ref": {
         "species_id": 911,
         "evolution_chain_id": 479
-      }
+      },
+      "description_de": "Skelokroks sanfter Gesang beruhigt die Seelen aller, die ihn hören. Seine Gegner verbrennt es mit Flammen, die über 3.000 Grad Celsius heiß werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Quaxly",
@@ -31689,7 +31761,9 @@
       "evolution_ref": {
         "species_id": 912,
         "evolution_chain_id": 480
-      }
+      },
+      "description_de": "Dank seiner kräftigen Beine kann Kwaks selbst in schnell fließenden Flüssen mühelos schwimmen. Es mag Ordnung und neigt dazu, über alles zu viel nachzudenken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Quaxwell",
@@ -31732,7 +31806,9 @@
       "evolution_ref": {
         "species_id": 913,
         "evolution_chain_id": 480
-      }
+      },
+      "description_de": "Fuentente beobachtet fleißig Menschen und Pokémon aus verschiedenen Regionen und baut deren Bewegungen in seine eigenen Tanzschritte ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Quaquaval",
@@ -31775,7 +31851,9 @@
       "evolution_ref": {
         "species_id": 914,
         "evolution_chain_id": 480
-      }
+      },
+      "description_de": "Bailonda tanzt auf eine Weise, die an weit entfernte Länder erinnert, und zieht damit alle in seinen Bann. Mit seinen kunstvollen Wasserfedern schneidet es seine Gegner.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Lechonk",
@@ -31818,7 +31896,9 @@
       "evolution_ref": {
         "species_id": 915,
         "evolution_chain_id": 481
-      }
+      },
+      "description_de": "Ferkuli verschmäht alles außer besonders hochwertigem Futter. Sein Körper verströmt einen kräuterartigen Geruch, den Käfer-Pokémon nicht mögen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Oinkologne",
@@ -31861,7 +31941,9 @@
       "evolution_ref": {
         "species_id": 916,
         "evolution_chain_id": 481
-      }
+      },
+      "description_de": "Fragrunz betört weibliche Pokémon mit dem süßen, verführerischen Duft, der von seinem ganzen Körper ausgeht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Oinkologne (Female)",
@@ -31900,7 +31982,9 @@
       "evolution_ref": {
         "species_id": 916,
         "evolution_chain_id": 481
-      }
+      },
+      "description_de": "Fragrunz betört weibliche Pokémon mit dem süßen, verführerischen Duft, der von seinem ganzen Körper ausgeht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tarountula",
@@ -31943,7 +32027,9 @@
       "evolution_ref": {
         "species_id": 917,
         "evolution_chain_id": 482
-      }
+      },
+      "description_de": "Der Faden, den Tarundel an seinem Hinterleib absondert, ist so stark wie Draht. Forschende untersuchen noch immer, worin das Geheimnis seiner Festigkeit liegt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Spidops",
@@ -31986,7 +32072,9 @@
       "evolution_ref": {
         "species_id": 918,
         "evolution_chain_id": 482
-      }
+      },
+      "description_de": "Spinsidias spannt in seinem Revier zähe, klebrige Fäden, um Fallen für Eindringlinge vorzubereiten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Nymble",
@@ -32029,7 +32117,9 @@
       "evolution_ref": {
         "species_id": 919,
         "evolution_chain_id": 483
-      }
+      },
+      "description_de": "Micrick beherrscht einen besonderen Kampfstil: Mit weiten Sprüngen weicht es gegnerischen Attacken aus und fügt seinen Gegnern gleichzeitig Schaden zu.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Lokix",
@@ -32072,7 +32162,9 @@
       "evolution_ref": {
         "species_id": 920,
         "evolution_chain_id": 483
-      }
+      },
+      "description_de": "Im Showdown-Modus setzt Lextremo sein normalerweise angeklapptes drittes Beinpaar ein. Das belastet seinen Körper stark, weshalb es diesen Zustand nicht lange aufrechterhalten kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Pawmi",
@@ -32115,7 +32207,9 @@
       "evolution_ref": {
         "species_id": 921,
         "evolution_chain_id": 484
-      }
+      },
+      "description_de": "Die Ballen an Pam os Pfoten sind Organe, mit denen es Elektrizität abgeben kann. Es richtet sich unsicher auf seine Hinterbeine auf und feuert Strom aus den Vorderpfoten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Pawmo",
@@ -32158,7 +32252,9 @@
       "evolution_ref": {
         "species_id": 922,
         "evolution_chain_id": 484
-      }
+      },
+      "description_de": "Pamamo verwendet eine besondere Kampftechnik: Es schlägt mit seinen Vorderpfoten zu und versetzt Gegnern gleichzeitig Stromstöße mit den elektrischen Ballen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Pawmot",
@@ -32201,7 +32297,9 @@
       "evolution_ref": {
         "species_id": 923,
         "evolution_chain_id": 484
-      }
+      },
+      "description_de": "Das flauschige Fell von Pamomamo funktioniert wie eine Batterie. Es kann darin so viel Strom speichern wie ein Elektroauto.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tandemaus",
@@ -32248,7 +32346,9 @@
       "evolution_ref": {
         "species_id": 924,
         "evolution_chain_id": 485
-      }
+      },
+      "description_de": "Dieses Zwieps-Paar hält immer zusammen. Jede Nahrung, die es findet, teilt es genau in zwei Hälften und frisst sie gemeinsam.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Maushold",
@@ -32295,7 +32395,9 @@
       "evolution_ref": {
         "species_id": 925,
         "evolution_chain_id": 485
-      }
+      },
+      "description_de": "Das größere Paar beschützt die Kleinen während eines Kampfes. Wenn ein starker Gegner auftaucht, beteiligt sich die ganze Gruppe am Kampf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Fidough",
@@ -32338,7 +32440,9 @@
       "evolution_ref": {
         "species_id": 926,
         "evolution_chain_id": 486
-      }
+      },
+      "description_de": "Die Hefe in Hefels Atem eignet sich gut zum Kochen. Deshalb wird dieses Pokémon schon seit langer Zeit von Menschen beschützt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dachsbun",
@@ -32381,7 +32485,9 @@
       "evolution_ref": {
         "species_id": 927,
         "evolution_chain_id": 486
-      }
+      },
+      "description_de": "Wenn Backels Haut großer Hitze ausgesetzt ist, wird ihre Oberfläche hart. Außerdem verströmt sein Körper einen appetitlichen Duft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Smoliv",
@@ -32424,7 +32530,9 @@
       "evolution_ref": {
         "species_id": 928,
         "evolution_chain_id": 487
-      }
+      },
+      "description_de": "Olini wandelt Nährstoffe in Öl um und speichert es in der Frucht auf seinem Kopf. Es kann problemlos eine ganze Woche ohne Nahrung und Wasser auskommen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dolliv",
@@ -32467,7 +32575,9 @@
       "evolution_ref": {
         "species_id": 929,
         "evolution_chain_id": 487
-      }
+      },
+      "description_de": "Olivinio genießt die Sonne, bis die Früchte auf seinem Kopf reif sind. Danach verlässt es menschliche Siedlungen und begibt sich auf eine Reise.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Arboliva",
@@ -32510,7 +32620,9 @@
       "evolution_ref": {
         "species_id": 930,
         "evolution_chain_id": 487
-      }
+      },
+      "description_de": "Olithena vertreibt Gegner, indem es sein reichhaltiges, aromatisches Öl mit solcher Wucht auf sie schleudert, dass es sogar Felsen zerschmettern kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Squawkabilly",
@@ -32553,7 +32665,9 @@
       "evolution_ref": {
         "species_id": 931,
         "evolution_chain_id": 488
-      }
+      },
+      "description_de": "Schwärme mit grünem Gefieder haben den größten Einfluss. Wenn sie morgens und abends nach Nahrung suchen, wird es besonders laut.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Nacli",
@@ -32596,7 +32710,9 @@
       "evolution_ref": {
         "species_id": 932,
         "evolution_chain_id": 489
-      }
+      },
+      "description_de": "Während Geosali umherwandert, reibt sein Körper über den Boden und hinterlässt Salz. In seinem Inneren wird ständig neues Salz gebildet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Naclstack",
@@ -32639,7 +32755,9 @@
       "evolution_ref": {
         "species_id": 933,
         "evolution_chain_id": 489
-      }
+      },
+      "description_de": "Sedisal presst Steinsalz in seinem Körper zusammen und schießt gehärtete Salzkugeln mit solcher Wucht ab, dass sie sogar Eisenbleche durchlöchern können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Garganacl",
@@ -32682,7 +32800,9 @@
       "evolution_ref": {
         "species_id": 934,
         "evolution_chain_id": 489
-      }
+      },
+      "description_de": "Viele Pokémon versammeln sich um Saltigant, weil sie hoffen, von seinem mineralreichen Salz lecken zu können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Charcadet",
@@ -32725,7 +32845,9 @@
       "evolution_ref": {
         "species_id": 935,
         "evolution_chain_id": 490
-      }
+      },
+      "description_de": "Wenn Knarbon kämpft, steigt seine Feuerkraft auf über 1.000 Grad Celsius. Besonders gern frisst es Beeren mit hohem Fettgehalt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Armarouge",
@@ -32768,7 +32890,9 @@
       "evolution_ref": {
         "species_id": 936,
         "evolution_chain_id": 490
-      }
+      },
+      "description_de": "Crimanzo trägt eine Rüstung, die durch Psycho- und Feuerenergie verstärkt wurde. Damit kann es glühende Feuerbälle abfeuern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Ceruledge",
@@ -32811,7 +32935,9 @@
       "evolution_ref": {
         "species_id": 937,
         "evolution_chain_id": 490
-      }
+      },
+      "description_de": "Azugladis entwickelte sich aus einer alten Rüstung, in der sich tiefer Groll angesammelt hatte. Es zerteilt seine Gegner ohne jede Gnade.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tadbulb",
@@ -32854,7 +32980,9 @@
       "evolution_ref": {
         "species_id": 938,
         "evolution_chain_id": 491
-      }
+      },
+      "description_de": "Blipp schwebt mithilfe der Elektrizität, die es in seinem Körper speichert. Wenn Gewitterwolken aufziehen, steigt es noch höher in die Luft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Bellibolt",
@@ -32897,7 +33025,9 @@
       "evolution_ref": {
         "species_id": 939,
         "evolution_chain_id": 491
-      }
+      },
+      "description_de": "Was bei Wampitz wie Augen aussieht, sind in Wirklichkeit Organe, mit denen es die Elektrizität aus seinem Bauchnabel-Generator abgibt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Wattrel",
@@ -32940,7 +33070,9 @@
       "evolution_ref": {
         "species_id": 940,
         "evolution_chain_id": 492
-      }
+      },
+      "description_de": "Voltrel baut seine Nester an steilen Küstenklippen. Sie haben eine ungewöhnliche, knisternde Oberfläche und gelten als besondere Delikatesse.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kilowattrel",
@@ -37009,9 +37141,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 434,
-      "integrated_species": 591,
-      "integrated_entries_added": 668
+      "sidecar_entries": 491,
+      "integrated_species": 648,
+      "integrated_entries_added": 734
     }
   }
 }
