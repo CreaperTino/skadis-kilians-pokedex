@@ -3322,18 +3322,19 @@
           "from": 123,
           "to": 212,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
-            "is_default": false,
-            "trigger_item": {
+            "trigger": "trade",
+            "trigger_de": "Tausch",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "description": "Tausch; mit getragenem Item Metallmantel",
+            "held_item": {
               "id": 210,
               "name_de": "Metallmantel"
             },
-            "description": "Entwicklungsitem einsetzen; mit Metallmantel",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Scizor Pokédex / Evolution chart",
+            "verification_url": "https://pokemondb.net/pokedex/scizor"
           }
         },
         {
@@ -3352,7 +3353,7 @@
             },
             "description": "Entwicklungsitem einsetzen; mit Schwarzaugit",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
-            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; diese Entwicklungsmethode gilt nur in Pokémon-Legenden: Arceus. Schwarzaugit ist keine Entwicklungsoption in Karmesin/Purpur.",
+            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Axantor wird nur in Pokémon-Legenden: Arceus mit Schwarzaugit entwickelt.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -5589,9 +5590,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "scarlet-violet",
-            "version_group_id": 25,
-            "verified_in_scarlet_violet": true,
+            "version_group": "legends-arceus",
+            "version_group_id": 24,
+            "verified_in_scarlet_violet": false,
             "is_default": true,
             "known_move": {
               "id": 839,
@@ -5602,7 +5603,7 @@
               "identifier": "qwilfish-hisui"
             },
             "description": "Levelaufstieg; kennt Giftstachelregen; Form-ID 10403 erforderlich",
-            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; diese Entwicklungsmethode gilt nur in Pokémon-Legenden: Arceus. Hisui-Flegmon? Hisui-Toxiquak/Qwilfish-Entwicklung über Barb Barrage ist nur in Legenden: Arceus.",
+            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Hisui-Baldorfish entwickelt sich in Pokémon-Legenden: Arceus nach 20 Einsätzen von Giftstachelregen im Kraft-Stil.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -11994,7 +11995,7 @@
             "minimum_damage_taken": 294,
             "description": "Rückstoßschaden erleiden; männlich; Form-ID 10416 erforderlich; 294 Schaden erleiden",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
-            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; diese Entwicklungsmethode gilt nur in Pokémon-Legenden: Arceus. Weiße Basculin-Form entwickelt sich nur in Legenden: Arceus.",
+            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Weißstreifen-Barschuft entwickelt sich nur in Pokémon-Legenden: Arceus nach insgesamt 294 erlittenem Rückstoßschaden.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -12020,7 +12021,10 @@
             },
             "minimum_damage_taken": 294,
             "description": "Rückstoßschaden erleiden; weiblich; Form-ID 10416 erforderlich; 294 Schaden erleiden",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Weißstreifen-Barschuft entwickelt sich nur in Pokémon-Legenden: Arceus nach insgesamt 294 erlittenem Rückstoßschaden.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -24624,7 +24628,9 @@
       "Magneton → Magnezone: Donnerstein in Gen 8+; veraltete Kraterberg-Variante entfernt.",
       "Evoli: alle acht Entwicklungswege für Karmesin/Purpur bestätigt; Folipurba/Glaziola nur über Blattstein/Eisstein, keine Moos-/Eisfelsen.",
       "Sniebel → Snibunna: korrekt als Levelaufstieg mit getragener Scharfklaue bei Nacht erfasst.",
-      "Ursaring → Ursaluna: ausdrücklich als nicht in Karmesin/Purpur ausführbare Entwicklung gekennzeichnet."
+      "Ursaring → Ursaluna: ausdrücklich als nicht in Karmesin/Purpur ausführbare Entwicklung gekennzeichnet.",
+      "Sichlor → Scherox: auf Tausch mit getragenem Metallmantel (Karmesin/Purpur) korrigiert; Axantor bleibt als nicht in Karmesin/Purpur entwickelbar markiert.",
+      "Hisui-Baldorfish → Myriador und Weißstreifen-Barschuft → Salmagnis als nur in Legenden: Arceus entwickelbar gekennzeichnet."
     ],
     "remaining_unverified_edges": 545,
     "note": "Older fallback records remain explicitly unverified unless checked against a Scarlet/Violet-specific Pokédex entry or clearly applicable evolution chart. Game-inapplicable methods are retained for evolutionary-family completeness but carry game_applicability notes."
