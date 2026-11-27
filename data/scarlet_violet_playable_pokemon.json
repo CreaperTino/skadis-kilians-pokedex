@@ -20442,9 +20442,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Kubfu über Snackworths Legenden-Begegnung im DLC Indigo-Disk erhalten und mit einer Schriftrolle zu Urshifu entwickeln.",
+        "confidence": "medium",
+        "source": "Bulbapedia – Pokémon availability; Indigo-Disk-Legenden-Begegnungen"
       }
     },
     {
@@ -24836,9 +24837,19 @@
   ],
   "acquisition_summary": {
     "Regulär fangbar": 431,
-    "Über DLC erhältlich": 316,
+    "Über DLC erhältlich": 317,
     "Nur über Pokémon HOME übertragbar": 58,
-    "Event-exklusiv": 20,
-    "Prüfung erforderlich": 1
+    "Event-exklusiv": 20
+  },
+  "acquisition_unique_species_summary": {
+    "Über DLC erhältlich": 287,
+    "Regulär fangbar": 406,
+    "Nur über Pokémon HOME übertragbar": 33,
+    "Event-exklusiv": 7
+  },
+  "acquisition_review": {
+    "form_entries_total": 826,
+    "form_entries_classified": 826,
+    "form_entries_unresolved": []
   }
 }
