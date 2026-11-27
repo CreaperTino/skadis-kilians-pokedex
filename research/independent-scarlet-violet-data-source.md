@@ -309,3 +309,27 @@ Quellen:
 - https://bulbapedia.bulbagarden.net/wiki/Paldea_Pok%C3%A9dex
 - https://www.nintendo.com/us/whatsnew/pokemon-home-can-now-be-linked-with-pokemon-scarlet-and-pokemon-violet/
 - https://www.nintendo.com/us/store/products/pokemon-scarlet-the-hidden-treasure-of-area-zero-switch/
+
+
+## Hochauflösende Pokémon-Bilder nach Nationaldexnummer zugeordnet (27.11.2026)
+
+Die beiden vom Nutzer bereitgestellten Archive wurden inventarisiert und ihre Dateinamen gegen die originale Nationaldexnummer abgeglichen:
+
+- `large_images_2.rar`: 480 PNG-Dateien, `001.png` bis `480.png`, keine Lücken.
+- `large_images_1.rar`: 545 PNG-Dateien, `481.png` bis `1025.png`, keine Lücken.
+- Zusammen: 1.025 Bilder, lückenlose Abdeckung der Nationaldexnummern 1–1025, keine Überschneidung.
+- Die PNGs aus dem zweiten Archiv wurden stichprobenartig geöffnet; Beispiele sind RGBA-Bilder mit hoher Auflösung (z. B. 774×774 und 828×828 Pixel). Die erste Archivdatei ließ sich im aktuellen Lauf nicht pixelweise öffnen; ihre vollständige Dateiliste und Größenangaben wurden jedoch aus dem RAR-Index ausgelesen.
+
+### Zuordnungsregel
+
+Jeder der 826 Datenbankeinträge enthält jetzt:
+- `image.national_dex_number`
+- `image.filename`
+- `image.path` als Zielpfad `assets/pokemon/large/NNN.png`
+- `image.source_archive`
+- `image.source_member`
+- `image.resolution_class` und `image.variant`
+
+Die Zuordnung erfolgt ausschließlich über die originale Nationaldexnummer. Alle Formen einer Art verwenden dasselbe Basisbild. Alternative Formbilder aus `alt_images.rar` werden für einzelne Pokémonseiten ausdrücklich nicht verwendet.
+
+**Wichtig zum aktuellen Stand:** Die Bildzuordnung und Zielpfade sind in der JSON-Datenbank gespeichert. Die 1.025 PNG-Binärdateien selbst sind noch nicht in das GitHub-Repository hochgeladen. Dafür ist Git LFS sinnvoll, weil es sich um insgesamt rund 577 MB unkomprimierte PNG-Daten handelt und GitHub normale Git-Dateien auf 100 MB begrenzt. Die Bilder müssen lokal unter `assets/pokemon/large/` abgelegt und mit Git LFS versioniert werden.
