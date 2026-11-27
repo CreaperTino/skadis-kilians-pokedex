@@ -686,9 +686,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 885,
@@ -703,7 +703,8 @@
               "identifier": "sandslash-alola"
             },
             "description": "Entwicklungsitem einsetzen; mit Eisstein; Form-ID 10203 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -955,9 +956,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 885,
@@ -972,7 +973,8 @@
               "identifier": "ninetales-alola"
             },
             "description": "Entwicklungsitem einsetzen; mit Eisstein; Form-ID 10205 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -1408,9 +1410,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "required_form": {
@@ -1422,7 +1424,8 @@
               "identifier": "persian-alola"
             },
             "description": "Levelaufstieg; Freundschaft mindestens 160; Form-ID 10209 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -1431,9 +1434,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 28,
             "required_form": {
@@ -1441,7 +1444,8 @@
               "identifier": "meowth-galar"
             },
             "description": "Levelaufstieg; ab Level 28; Form-ID 10320 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -2016,9 +2020,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "required_form": {
@@ -2030,7 +2034,8 @@
               "identifier": "graveler-alola"
             },
             "description": "Levelaufstieg; ab Level 25; Form-ID 10211 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -2429,9 +2434,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 38,
             "required_form": {
@@ -2443,7 +2448,8 @@
               "identifier": "muk-alola"
             },
             "description": "Levelaufstieg; ab Level 38; Form-ID 10214 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -10319,9 +10325,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "required_form": {
@@ -10333,7 +10339,8 @@
               "identifier": "gastrodon-west"
             },
             "description": "Levelaufstieg; ab Level 30; Form-ID 422 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -10342,9 +10349,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "required_form": {
@@ -10356,7 +10363,8 @@
               "identifier": "gastrodon-east"
             },
             "description": "Levelaufstieg; ab Level 30; Form-ID 10039 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -13225,9 +13233,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 34,
             "required_form": {
@@ -13239,7 +13247,8 @@
               "identifier": "sawsbuck-spring"
             },
             "description": "Levelaufstieg; ab Level 34; Form-ID 585 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -13248,9 +13257,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 34,
             "required_form": {
@@ -13262,7 +13271,8 @@
               "identifier": "sawsbuck-summer"
             },
             "description": "Levelaufstieg; ab Level 34; Form-ID 10068 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -13271,9 +13281,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 34,
             "required_form": {
@@ -13285,7 +13295,8 @@
               "identifier": "sawsbuck-autumn"
             },
             "description": "Levelaufstieg; ab Level 34; Form-ID 10069 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -13294,9 +13305,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 34,
             "required_form": {
@@ -13308,7 +13319,8 @@
               "identifier": "sawsbuck-winter"
             },
             "description": "Levelaufstieg; ab Level 34; Form-ID 10070 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -14916,9 +14928,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -14930,7 +14942,8 @@
               "identifier": "spewpa-icy-snow"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 664 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -14939,9 +14952,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -14953,7 +14966,8 @@
               "identifier": "spewpa-polar"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10271 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -14962,9 +14976,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -14976,7 +14990,8 @@
               "identifier": "spewpa-tundra"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10272 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -14985,9 +15000,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -14999,7 +15014,8 @@
               "identifier": "spewpa-continental"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10273 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15008,9 +15024,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15022,7 +15038,8 @@
               "identifier": "spewpa-garden"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10274 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15031,9 +15048,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15045,7 +15062,8 @@
               "identifier": "spewpa-elegant"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10275 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15054,9 +15072,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15068,7 +15086,8 @@
               "identifier": "spewpa-meadow"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10276 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15077,9 +15096,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15091,7 +15110,8 @@
               "identifier": "spewpa-modern"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10277 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15100,9 +15120,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15114,7 +15134,8 @@
               "identifier": "spewpa-marine"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10278 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15123,9 +15144,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15137,7 +15158,8 @@
               "identifier": "spewpa-archipelago"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10279 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15146,9 +15168,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15160,7 +15182,8 @@
               "identifier": "spewpa-high-plains"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10280 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15169,9 +15192,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15183,7 +15206,8 @@
               "identifier": "spewpa-sandstorm"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10281 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15192,9 +15216,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15206,7 +15230,8 @@
               "identifier": "spewpa-river"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10282 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15215,9 +15240,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15229,7 +15254,8 @@
               "identifier": "spewpa-monsoon"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10283 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15238,9 +15264,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15252,7 +15278,8 @@
               "identifier": "spewpa-savanna"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10284 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15261,9 +15288,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15275,7 +15302,8 @@
               "identifier": "spewpa-sun"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10285 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15284,9 +15312,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15298,7 +15326,8 @@
               "identifier": "spewpa-ocean"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10286 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15307,9 +15336,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15321,7 +15350,8 @@
               "identifier": "spewpa-jungle"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10287 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15330,9 +15360,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15344,7 +15374,8 @@
               "identifier": "spewpa-fancy"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10288 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15353,9 +15384,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 9,
             "required_form": {
@@ -15367,7 +15398,8 @@
               "identifier": "spewpa-poke-ball"
             },
             "description": "Levelaufstieg; ab Level 9; Form-ID 10289 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15376,9 +15408,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15390,7 +15422,8 @@
               "identifier": "vivillon-icy-snow"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 665 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15399,9 +15432,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15413,7 +15446,8 @@
               "identifier": "vivillon-polar"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10290 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15422,9 +15456,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15436,7 +15470,8 @@
               "identifier": "vivillon-tundra"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10291 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15445,9 +15480,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15459,7 +15494,8 @@
               "identifier": "vivillon-continental"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10292 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15468,9 +15504,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15482,7 +15518,8 @@
               "identifier": "vivillon-garden"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10293 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15491,9 +15528,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15505,7 +15542,8 @@
               "identifier": "vivillon-elegant"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10294 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15514,9 +15552,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15528,7 +15566,8 @@
               "identifier": "vivillon-meadow"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10295 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15537,9 +15576,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15551,7 +15590,8 @@
               "identifier": "vivillon-modern"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10296 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15560,9 +15600,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15574,7 +15614,8 @@
               "identifier": "vivillon-marine"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10297 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15583,9 +15624,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15597,7 +15638,8 @@
               "identifier": "vivillon-archipelago"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10298 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15606,9 +15648,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15620,7 +15662,8 @@
               "identifier": "vivillon-high-plains"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10299 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15629,9 +15672,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15643,7 +15686,8 @@
               "identifier": "vivillon-sandstorm"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10300 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15652,9 +15696,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15666,7 +15710,8 @@
               "identifier": "vivillon-river"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10301 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15675,9 +15720,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15689,7 +15734,8 @@
               "identifier": "vivillon-monsoon"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10302 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15698,9 +15744,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15712,7 +15758,8 @@
               "identifier": "vivillon-savanna"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10303 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15721,9 +15768,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15735,7 +15782,8 @@
               "identifier": "vivillon-sun"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10304 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15744,9 +15792,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15758,7 +15806,8 @@
               "identifier": "vivillon-ocean"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10305 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15767,9 +15816,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15781,7 +15830,8 @@
               "identifier": "vivillon-jungle"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10306 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15790,9 +15840,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15804,7 +15854,8 @@
               "identifier": "vivillon-fancy"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10307 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15813,9 +15864,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 12,
             "required_form": {
@@ -15827,7 +15878,8 @@
               "identifier": "vivillon-poke-ball"
             },
             "description": "Levelaufstieg; ab Level 12; Form-ID 10308 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -15911,9 +15963,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 19,
             "required_form": {
@@ -15925,7 +15977,8 @@
               "identifier": "floette-red"
             },
             "description": "Levelaufstieg; ab Level 19; Form-ID 669 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15934,9 +15987,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 19,
             "required_form": {
@@ -15948,7 +16001,8 @@
               "identifier": "floette-yellow"
             },
             "description": "Levelaufstieg; ab Level 19; Form-ID 10103 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15957,9 +16011,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 19,
             "required_form": {
@@ -15971,7 +16025,8 @@
               "identifier": "floette-orange"
             },
             "description": "Levelaufstieg; ab Level 19; Form-ID 10104 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -15980,9 +16035,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 19,
             "required_form": {
@@ -15994,7 +16049,8 @@
               "identifier": "floette-blue"
             },
             "description": "Levelaufstieg; ab Level 19; Form-ID 10105 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16003,9 +16059,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 19,
             "required_form": {
@@ -16017,7 +16073,8 @@
               "identifier": "floette-white"
             },
             "description": "Levelaufstieg; ab Level 19; Form-ID 10106 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16026,9 +16083,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
@@ -16043,7 +16100,8 @@
               "identifier": "florges-red"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein; Form-ID 670 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16052,9 +16110,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
@@ -16069,7 +16127,8 @@
               "identifier": "florges-yellow"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein; Form-ID 10107 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16078,9 +16137,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
@@ -16095,7 +16154,8 @@
               "identifier": "florges-orange"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein; Form-ID 10108 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16104,9 +16164,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
@@ -16121,7 +16181,8 @@
               "identifier": "florges-blue"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein; Form-ID 10109 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16130,9 +16191,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
@@ -16147,7 +16208,8 @@
               "identifier": "florges-white"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein; Form-ID 10110 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -17797,9 +17859,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "time_of_day": "day",
@@ -17812,7 +17874,8 @@
               "identifier": "lycanroc-midday"
             },
             "description": "Levelaufstieg; ab Level 25; tags; Form-ID 744 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -17821,9 +17884,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "time_of_day": "night",
@@ -17836,7 +17899,8 @@
               "identifier": "lycanroc-midnight"
             },
             "description": "Levelaufstieg; ab Level 25; nachts; Form-ID 744 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -17845,9 +17909,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "time_of_day": "dusk",
@@ -17860,7 +17924,8 @@
               "identifier": "lycanroc-dusk"
             },
             "description": "Levelaufstieg; ab Level 25; in der Abenddämmerung; Form-ID 10310 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -20066,9 +20131,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 1311,
@@ -20083,7 +20148,8 @@
               "identifier": "polteageist-phony"
             },
             "description": "Entwicklungsitem einsetzen; mit Rissige Kanne; Form-ID 854 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -20092,9 +20158,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 1312,
@@ -20109,7 +20175,8 @@
               "identifier": "polteageist-antique"
             },
             "description": "Entwicklungsitem einsetzen; mit Löchrige Kanne; Form-ID 10344 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -25351,11 +25418,12 @@
       "Voltobal → Lektrobal: Form-Entwicklung in Karmesin/Purpur bestätigt",
       "Hisui-Sniebel → Snieboss: Itemeinsatz statt Levelaufstieg mit getragenem Item",
       "Zorua → Zoroark: Form-Entwicklung in Karmesin/Purpur bestätigt",
-      "Viscargot → Viscogon: Form-Entwicklung in Karmesin/Purpur bestätigt"
+      "Viscargot → Viscogon: Form-Entwicklung in Karmesin/Purpur bestätigt",
+      "In Karmesin/Purpur vorhandene Form-Entwicklungen zusätzlich abgeglichen und bestätigt: Alola-Sandan, Alola-Vulpix, Alola-Mauzi, Alola-Kleinstein, Alola-Sleima, Galar-Mauzi, Schalellos, Sesokitz, Purmel/Puponcho (Vivillon-Muster), Flabébé/Floette, Wuffels (inkl. Tempomacher-Form) und Fatalitee (beide Kannenformen)."
     ],
-    "remaining_unverified_edges": 303,
+    "remaining_unverified_edges": 236,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; mehrere fehlende Standard-Entwicklungswege neben Regionalformen ergänzt und eine falsche Hisui-Sniebel-Bedingung korrigiert.",
-    "last_audit_batch": "PokémonDB-Übersicht: fehlende Standardwege für Alola-/Hisui-/Galar-Familien ergänzt (u. a. Pikachu, Sandan, Vulpix, Digda, Mauzi, Fukano, Kleinstein, Sleima, Voltobal, Owei, Smogon, Cyndaquil-, Oshawott-, Petilil-, Rufflet-, Goomy-, Bergmite-, Dartrix- und Zorua-Reihen); Hisui-Sniebel korrigiert."
+    "last_audit_batch": "PokémonDB-Übersicht: Standard- und Regionalform-Wege ergänzt; Alola-/Galar-Formen sowie Formfamilien von Schalellos, Sesokitz, Vivillon, Flabébé, Wuffels und Fatalitee bestätigt."
   }
 }
