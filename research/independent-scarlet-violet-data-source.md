@@ -248,3 +248,22 @@ Das externe Projekt beschreibt seine Datenquellen und Gegenprüfungen im README:
 - https://github.com/Scotts-Thoughts/pokemon-data
 - https://github.com/Scotts-Thoughts/pokemon-data/blob/main/pokedex/scarlet_violet.js
 - https://github.com/Scotts-Thoughts/pokemon-data/blob/main/regional_dex/scarlet_violet.js
+
+
+## Dreisprachige Namen geprüft und ergänzt (27.11.2026)
+
+Die Datei `data/scarlet_violet_playable_pokemon.json` wurde für alle 826 Arten-/Formeinträge um die drei vereinbarten Namensfelder erweitert:
+
+- `names.de`: Deutsch
+- `names.ja`: Japanisch in Originalschriftzeichen
+- `names.en`: Englisch
+
+**Prüfergebnis: 826 von 826 Einträgen haben alle drei Felder befüllt; keine leeren Namensfelder.**
+
+Datenquellen:
+- `pokemon_species_names.csv`: lokalisierte Grundnamen
+- `pokemon_form_names.csv`: lokalisierte Formnamen, soweit für die jeweilige Sprache vorhanden
+
+Für japanische Formen wird der japanische Grundname mit der japanischen Formbezeichnung ergänzt. Wo PokéAPI keine eigene deutsche Formbezeichnung bereitstellt, bleibt der deutsche Artname erhalten; die konkrete Form ist weiterhin über den eigenen Formeintrag/englischen Formschlüssel unterscheidbar. Beispiel: Paldean Tauros (Combat Breed) hat als deutschen Pokémon-Namen „Tauros“, während die Paldea-Form im japanischen Namen ausdrücklich bezeichnet wird.
+
+Die Namen wurden nicht aus den englischen Bezeichnungen frei übersetzt, sondern aus den Sprachfeldern der Datenquelle übernommen. Die drei Namensfelder stehen jetzt direkt in jedem Eintrag des JSON-Arbeitsbestands.
