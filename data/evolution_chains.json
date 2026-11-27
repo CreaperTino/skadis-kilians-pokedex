@@ -8464,8 +8464,16 @@
             "verified_in_scarlet_violet": false,
             "is_default": false,
             "minimum_beauty": 170,
-            "description": "Levelaufstieg; Schönheit mindestens 170",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Tausch; mit getragener Prismaschuppe",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "alternative_conditions": [
+              {
+                "trigger": "level-up",
+                "trigger_de": "Levelaufstieg",
+                "minimum_beauty": 170,
+                "description": "Levelaufstieg mit maximaler Schönheit"
+              }
+            ]
           }
         },
         {
@@ -24633,6 +24641,7 @@
       "Hisui-Baldorfish → Myriador und Weißstreifen-Barschuft → Salmagnis als nur in Legenden: Arceus entwickelbar gekennzeichnet."
     ],
     "remaining_unverified_edges": 545,
-    "note": "Older fallback records remain explicitly unverified unless checked against a Scarlet/Violet-specific Pokédex entry or clearly applicable evolution chart. Game-inapplicable methods are retained for evolutionary-family completeness but carry game_applicability notes."
+    "note": "Older fallback records remain explicitly unverified unless checked against a Scarlet/Violet-specific Pokédex entry or clearly applicable evolution chart. Game-inapplicable methods are retained for evolutionary-family completeness but carry game_applicability notes.",
+    "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen."
   }
 }
