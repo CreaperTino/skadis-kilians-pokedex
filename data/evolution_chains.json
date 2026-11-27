@@ -2981,10 +2981,6 @@
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 110,
-              "name_de": "Ovaler Stein"
-            },
             "time_of_day": "day",
             "description": "Levelaufstieg; mit getragenem Ovalen Stein; tags",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
@@ -5513,10 +5509,6 @@
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 304,
-              "name_de": "Scharfzahn"
-            },
             "time_of_day": "night",
             "description": "Levelaufstieg; mit getragenem Scharfzahn; nachts",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
@@ -24688,6 +24680,6 @@
     "remaining_unverified_edges": 530,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen.",
-    "last_audit_batch": "Abgleich der ersten Generationen und zahlreicher Sonderbedingungen anhand der vollständigen PokémonDB-Evolutionsübersicht."
+    "last_audit_batch": "PokémonDB-Evolutionsübersicht: Tauschreihen der Generationen 1–4 sowie ausgewählte Zeit-, Freundschafts-, Item-, Attacken- und Team-Bedingungen geprüft."
   }
 }
