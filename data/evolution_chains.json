@@ -627,13 +627,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 220,
             "description": "Levelaufstieg; Freundschaft mindestens 220",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -916,13 +917,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "description": "Levelaufstieg; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1055,13 +1057,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "description": "Levelaufstieg; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1337,9 +1340,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 26,
             "required_form": {
@@ -1351,7 +1354,8 @@
               "identifier": "dugtrio-alola"
             },
             "description": "Levelaufstieg; ab Level 26; Form-ID 10207 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -3190,13 +3194,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "description": "Levelaufstieg; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -4321,13 +4326,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "description": "Levelaufstieg; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5138,13 +5144,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "ruby-sapphire",
-            "version_group_id": 5,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 160,
             "description": "Levelaufstieg; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -10188,14 +10195,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 21,
             "gender": "weiblich",
             "description": "Levelaufstieg; ab Level 21; weiblich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -12173,13 +12181,14 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_happiness": 220,
             "description": "Levelaufstieg; Freundschaft mindestens 220",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -16343,9 +16352,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "gender": "männlich",
@@ -16354,7 +16363,8 @@
               "identifier": "meowstic-male"
             },
             "description": "Levelaufstieg; ab Level 25; männlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -16363,9 +16373,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
             "gender": "weiblich",
@@ -16374,7 +16384,8 @@
               "identifier": "meowstic-female"
             },
             "description": "Levelaufstieg; ab Level 25; weiblich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -16561,14 +16572,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "turn_upside_down": true,
             "description": "Levelaufstieg; ab Level 30; Konsole umdrehen",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -17649,14 +17661,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 20,
             "time_of_day": "day",
             "description": "Levelaufstieg; ab Level 20; tags",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -18097,14 +18110,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 34,
             "time_of_day": "day",
             "description": "Levelaufstieg; ab Level 34; tags",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -18178,14 +18192,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 33,
             "gender": "weiblich",
             "description": "Levelaufstieg; ab Level 33; weiblich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -18284,16 +18299,17 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sun-moon",
-            "version_group_id": 17,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "known_move": {
               "id": 23,
               "name_de": "Stampfer"
             },
             "description": "Levelaufstieg; kennt Stampfer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -19983,9 +19999,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "evolved_form": {
@@ -19994,7 +20010,8 @@
             },
             "nature_bitmask": "10473025",
             "description": "Levelaufstieg; ab Level 30; Natur-Bitmaske 10473025",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -20003,9 +20020,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "evolved_form": {
@@ -20014,7 +20031,8 @@
             },
             "nature_bitmask": "23081406",
             "description": "Levelaufstieg; ab Level 30; Natur-Bitmaske 23081406",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21972,14 +21990,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "time_of_day": "night",
             "minimum_happiness": 160,
             "description": "Levelaufstieg; nachts; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -25483,11 +25502,12 @@
       "Zorua → Zoroark: Form-Entwicklung in Karmesin/Purpur bestätigt",
       "Viscargot → Viscogon: Form-Entwicklung in Karmesin/Purpur bestätigt",
       "In Karmesin/Purpur vorhandene Form-Entwicklungen zusätzlich abgeglichen und bestätigt: Alola-Sandan, Alola-Vulpix, Alola-Mauzi, Alola-Kleinstein, Alola-Sleima, Galar-Mauzi, Schalellos, Sesokitz, Purmel/Puponcho (Vivillon-Muster), Flabébé/Floette, Wuffels (inkl. Tempomacher-Form) und Fatalitee (beide Kannenformen).",
-      "Hokumil → Pokusan: alle 63 Zucker-/Dreh- und Formbedingungen für Karmesin/Purpur bestätigt; die Formvarianten bleiben einzeln erhalten."
+      "Hokumil → Pokusan: alle 63 Zucker-/Dreh- und Formbedingungen für Karmesin/Purpur bestätigt; die Formvarianten bleiben einzeln erhalten.",
+      "Weitere in Karmesin/Purpur verfügbare Sonderbedingungen bestätigt: Pichu/Cleffa/Igglybuff/Chaneira/Mampfaxo/Azurill (Freundschaft), Wadribie (weiblich, Level 21), Folikon (Freundschaft), Psiau (Geschlecht), Iscalar (Konsole umdrehen), Mangunior (tags), Imantis (tags), Molunk (weiblich), Frubaila (Stampfer), Toxel (Natur) und Snomnom (Freundschaft nachts); außerdem Alola-Digda."
     ],
-    "remaining_unverified_edges": 173,
+    "remaining_unverified_edges": 154,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; mehrere fehlende Standard-Entwicklungswege neben Regionalformen ergänzt und eine falsche Hisui-Sniebel-Bedingung korrigiert.",
-    "last_audit_batch": "PokémonDB-Übersicht: Hokumil/Pokusan mit allen Zucker- und Drehbedingungen abgeglichen; übrige nicht verfügbare Sonderreihen getrennt."
+    "last_audit_batch": "PokémonDB-Übersicht: Freundschafts-, Geschlechts-, Tageszeit-, Attacken-, Natur- und Konsolenlage-Sonderbedingungen für in Karmesin/Purpur enthaltene Pokémon geprüft."
   }
 }
