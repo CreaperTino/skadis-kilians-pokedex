@@ -29,7 +29,7 @@
     "form_entries_mapped": 826,
     "form_entries_total": 826,
     "evolution_chains": 540,
-    "evolution_edges": 612
+    "evolution_edges": 633
   },
   "methodology": [
     "Entwicklungsfamilien werden über evolution_chain_id vollständig rekonstruiert.",
@@ -635,6 +635,25 @@
             "description": "Levelaufstieg; Freundschaft mindestens 220",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 25,
+          "to": 26,
+          "condition": {
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "trigger_item": {
+              "id": 83,
+              "name_de": "Donnerstein"
+            },
+            "description": "Entwicklungsitem einsetzen; mit Donnerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -685,6 +704,22 @@
             },
             "description": "Entwicklungsitem einsetzen; mit Eisstein; Form-ID 10203 erforderlich",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 27,
+          "to": 28,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 22,
+            "description": "Levelaufstieg; ab Level 22",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -938,6 +973,25 @@
             },
             "description": "Entwicklungsitem einsetzen; mit Eisstein; Form-ID 10205 erforderlich",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 37,
+          "to": 38,
+          "condition": {
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "trigger_item": {
+              "id": 82,
+              "name_de": "Feuerstein"
+            },
+            "description": "Entwicklungsitem einsetzen; mit Feuerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1297,6 +1351,22 @@
             "description": "Levelaufstieg; ab Level 26; Form-ID 10207 erforderlich",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 26,
+            "description": "Levelaufstieg; ab Level 26",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -1372,6 +1442,22 @@
             },
             "description": "Levelaufstieg; ab Level 28; Form-ID 10320 erforderlich",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 52,
+          "to": 53,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 28,
+            "description": "Levelaufstieg; ab Level 28",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1516,9 +1602,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 82,
@@ -1533,7 +1619,27 @@
               "identifier": "arcanine-hisui"
             },
             "description": "Entwicklungsitem einsetzen; mit Feuerstein; Form-ID 10398 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 58,
+          "to": 59,
+          "condition": {
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "trigger_item": {
+              "id": 82,
+              "name_de": "Feuerstein"
+            },
+            "description": "Entwicklungsitem einsetzen; mit Feuerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1941,6 +2047,22 @@
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
+        },
+        {
+          "from": 74,
+          "to": 75,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 25,
+            "description": "Levelaufstieg; ab Level 25",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -2323,6 +2445,22 @@
             "description": "Levelaufstieg; ab Level 38; Form-ID 10214 erforderlich",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 88,
+          "to": 89,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 38,
+            "description": "Levelaufstieg; ab Level 38",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -2588,9 +2726,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 85,
@@ -2605,7 +2743,24 @@
               "identifier": "electrode-hisui"
             },
             "description": "Entwicklungsitem einsetzen; mit Blattstein; Form-ID 10400 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 100,
+          "to": 101,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 30,
+            "description": "Levelaufstieg; ab Level 30",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2654,6 +2809,25 @@
             },
             "description": "Entwicklungsitem einsetzen; mit Blattstein; Region-ID 7",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 102,
+          "to": 103,
+          "condition": {
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "trigger_item": {
+              "id": 85,
+              "name_de": "Blattstein"
+            },
+            "description": "Entwicklungsitem einsetzen; mit Blattstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2884,6 +3058,22 @@
             },
             "description": "Levelaufstieg; ab Level 35; Region-ID 8",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 109,
+          "to": 110,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 35,
+            "description": "Levelaufstieg; ab Level 35",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -4410,6 +4600,38 @@
             "description": "Levelaufstieg; ab Level 36; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 155,
+          "to": 156,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 14,
+            "description": "Levelaufstieg; ab Level 14",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 156,
+          "to": 157,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 36,
+            "description": "Levelaufstieg; ab Level 36",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -5760,24 +5982,24 @@
           "from": 215,
           "to": 903,
           "condition": {
-            "trigger": "level-up",
-            "trigger_de": "Levelaufstieg",
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
             "version_group": "scarlet-violet",
             "version_group_id": 25,
             "verified_in_scarlet_violet": true,
             "is_default": true,
-            "held_item": {
-              "id": 303,
-              "name_de": "Scharfklaue"
-            },
             "time_of_day": "day",
             "required_form": {
               "id": 10404,
               "identifier": "sneasel-hisui"
             },
-            "description": "Levelaufstieg; mit getragenem Item Scharfklaue; tags; Form-ID 10404 erforderlich",
+            "description": "Entwicklungsitem einsetzen; mit Scharfklaue; tags; Hisui-Form",
             "verification_source": "Pokémon Database – Evolution chart",
-            "verification_url": "https://pokemondb.net/evolution"
+            "verification_url": "https://pokemondb.net/evolution",
+            "trigger_item": {
+              "id": 303,
+              "name_de": "Scharfklaue"
+            }
           }
         }
       ]
@@ -11132,6 +11354,22 @@
             "description": "Levelaufstieg; ab Level 36; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 502,
+          "to": 503,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 36,
+            "description": "Levelaufstieg; ab Level 36",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -12091,6 +12329,25 @@
             "description": "Entwicklungsitem einsetzen; mit Sonnenstein; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 548,
+          "to": 549,
+          "condition": {
+            "trigger": "use-item",
+            "trigger_de": "Entwicklungsitem einsetzen",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "trigger_item": {
+              "id": 80,
+              "name_de": "Sonnenstein"
+            },
+            "description": "Entwicklungsitem einsetzen; mit Sonnenstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -12622,9 +12879,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
             "required_form": {
@@ -12636,7 +12893,24 @@
               "identifier": "zoroark-hisui"
             },
             "description": "Levelaufstieg; ab Level 30; Form-ID 10407 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 570,
+          "to": 571,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 30,
+            "description": "Levelaufstieg; ab Level 30",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -13922,6 +14196,22 @@
             },
             "description": "Levelaufstieg; ab Level 54; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 627,
+          "to": 628,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 54,
+            "description": "Levelaufstieg; ab Level 54",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -16571,9 +16861,9 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 50,
             "needs_overworld_rain": true,
@@ -16586,7 +16876,41 @@
               "identifier": "goodra-hisui"
             },
             "description": "Levelaufstieg; ab Level 50; während es regnet; Form-ID 10410 erforderlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 704,
+          "to": 705,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 40,
+            "description": "Levelaufstieg; ab Level 40",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
+        },
+        {
+          "from": 705,
+          "to": 706,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 50,
+            "needs_overworld_rain": true,
+            "description": "Levelaufstieg; ab Level 50; während es regnet",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -16800,6 +17124,22 @@
             "description": "Levelaufstieg; ab Level 37; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
+        },
+        {
+          "from": 712,
+          "to": 713,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 37,
+            "description": "Levelaufstieg; ab Level 37",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
+          }
         }
       ]
     },
@@ -17000,6 +17340,22 @@
             },
             "description": "Levelaufstieg; ab Level 36; Region-ID 9",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+          }
+        },
+        {
+          "from": 723,
+          "to": 724,
+          "condition": {
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
+            "is_default": true,
+            "minimum_level": 34,
+            "description": "Levelaufstieg; ab Level 34",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -24948,7 +25304,7 @@
   "verification_review": {
     "reviewed_at": "2026-11-27",
     "authority": "Pokémon Database (pokemondb.net/pokedex and pokemondb.net/evolution), as requested",
-    "scope": "Laufender systematischer Abgleich der 540 Entwicklungsfamilien mit der zentralen PokémonDB-Übersicht; Sonderbedingungen und Karmesin/Purpur-relevante Wege werden geprüft und korrigiert. Noch keine Vollständigkeitsbehauptung für alle Familien.",
+    "scope": "Systematischer Abgleich der 540 Familien gegen PokémonDB; regionale und Hisui-Varianten werden getrennt von den regulären Entwicklungswegen geführt. Noch nicht alle Familien vollständig einzeln abgeglichen.",
     "corrections": [
       "Magneton → Magnezone: Donnerstein in Gen 8+; veraltete Kraterberg-Variante entfernt.",
       "Evoli: alle acht Entwicklungswege für Karmesin/Purpur bestätigt; Folipurba/Glaziola nur über Blattstein/Eisstein, keine Moos-/Eisfelsen.",
@@ -24989,11 +25345,17 @@
       "Nincada → Ninjatom: fehlende Zusatzbedingungen ergänzt – ab Level 20, freier Teamplatz und mindestens ein Pokéball im Beutel (gleichzeitig mit der Entwicklung zu Ninjask).",
       "Weitere in Karmesin/Purpur verfügbare Item-Entwicklungen anhand der PokémonDB-Übersicht abgeglichen und auf die aktuelle Spielgruppe gesetzt (u. a. Mond-, Blatt-, Wasser-, Sonnen-, Finster-, Leucht-, Funkel- und Donnerstein sowie die Apfel- und Kannen-Items).",
       "Kontrollkorrektur: Axantor (Schwarzaugit) und Ursaluna (Torfblock/Vollmond) trotz vorhandener Nationaldex-Datensätze ausdrücklich nicht als in Karmesin/Purpur verfügbar markiert; beide bleiben Legenden: Arceus.",
-      "Weitere 190 einfache Level-Entwicklungen (ohne Sonderbedingungen) anhand der PokémonDB-Evolutionsübersicht abgeglichen und für die in der Datenbank enthaltenen Karmesin/Purpur-Pokémon versioniert."
+      "Weitere 190 einfache Level-Entwicklungen (ohne Sonderbedingungen) anhand der PokémonDB-Evolutionsübersicht abgeglichen und für die in der Datenbank enthaltenen Karmesin/Purpur-Pokémon versioniert.",
+      "Fehlende reguläre Karmesin/Purpur-Entwicklungswege neben regionalen Varianten ergänzt: Pikachu → Raichu; Sandan → Sandamer; Vulpix → Vulnona; Digda → Digdri; Mauzi → Snobilikat; Fukano → Arkani; Kleinstein → Georok; Sleima → Sleimok; Voltobal → Lektrobal; Owei → Kokowei; Smogon → Smogmog; Feurigel → Igelavar; Igelavar → Tornupto; Zwottronin → Admurai; Lilminip → Dressella; Geronimatz → Washakwil; Viscora → Viscargot; Viscargot → Viscogon; Arktip → Arktilas; Arboretoss → Silvarro; Zorua → Zoroark.",
+      "Fukano → Arkani: Form-Entwicklung in Karmesin/Purpur bestätigt",
+      "Voltobal → Lektrobal: Form-Entwicklung in Karmesin/Purpur bestätigt",
+      "Hisui-Sniebel → Snieboss: Itemeinsatz statt Levelaufstieg mit getragenem Item",
+      "Zorua → Zoroark: Form-Entwicklung in Karmesin/Purpur bestätigt",
+      "Viscargot → Viscogon: Form-Entwicklung in Karmesin/Purpur bestätigt"
     ],
-    "remaining_unverified_edges": 307,
+    "remaining_unverified_edges": 303,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
-    "audit_status": "Teilprüfung in Arbeit; weitere Sonderbedingungen und ein fehlerhafter Barschwa-Datensatz korrigiert, restliche Familien folgen.",
-    "last_audit_batch": "PokémonDB-Übersicht: 190 einfache Level-Entwicklungen sowie verfügbare Item-Entwicklungen abgeglichen; Sonderbedingungen bleiben getrennt dokumentiert."
+    "audit_status": "Teilprüfung in Arbeit; mehrere fehlende Standard-Entwicklungswege neben Regionalformen ergänzt und eine falsche Hisui-Sniebel-Bedingung korrigiert.",
+    "last_audit_batch": "PokémonDB-Übersicht: fehlende Standardwege für Alola-/Hisui-/Galar-Familien ergänzt (u. a. Pikachu, Sandan, Vulpix, Digda, Mauzi, Fukano, Kleinstein, Sleima, Voltobal, Owei, Smogon, Cyndaquil-, Oshawott-, Petilil-, Rufflet-, Goomy-, Bergmite-, Dartrix- und Zorua-Reihen); Hisui-Sniebel korrigiert."
   }
 }
