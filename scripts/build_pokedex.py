@@ -20,6 +20,8 @@ from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.platypus import (
     BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, PageBreak,
     Table, TableStyle, KeepTogether, NextPageTemplate
@@ -99,6 +101,8 @@ def page_chrome(canvas, doc):
         canvas.drawRightString(w-12*mm, 9*mm, str(doc.page))
     canvas.restoreState()
 
+pdfmetrics.registerFont(UnicodeCIDFont('HeiseiKakuGo-W5'))
+
 styles = getSampleStyleSheet()
 styles.add(ParagraphStyle(name="CoverTitle", parent=styles["Title"], fontName="Helvetica-Bold",
                           fontSize=28, leading=34, textColor=colors.white, alignment=TA_CENTER))
@@ -161,12 +165,15 @@ def main():
     # Name IDs are species IDs in PokeAPI.
     english_species = {}
     german_species = {}
+    japanese_species = {}
     for r in species_rows:
         sid = int(r["pokemon_species_id"])
         if r["local_language_id"] == "9":
             english_species[sid] = r["name"]
         elif r["local_language_id"] == "6":
             german_species[sid] = r["name"]
+        elif r["local_language_id"] == "1":
+            japanese_species[sid] = r["name"]
 
     story = []
     story.append(Spacer(1, 12*mm))
@@ -200,6 +207,7 @@ def main():
     for index, sid in enumerate(ordered, 1):
         de = german_species.get(sid, f"Pokémon #{sid}")
         en = english_species.get(sid, "English name unavailable")
+        ja = japanese_species.get(sid, "日本語名未登録")
         dex_numbers = []
         for did, label in [(31, "Paldea"), (32, "Kitakami"), (33, "Blaubeer-Akademie")]:
             if did in dex_map[sid]:
@@ -208,7 +216,10 @@ def main():
         # Pokemon form ID in PokeAPI.
         pokemon_id = default_pokemon_id.get(sid)
         types = [german_types.get(t, f"Typ {t}") for t in pokemon_type_rows.get(pokemon_id, [])]
-        story.append(Paragraph(f"{index:03d} · {de} / {en}", styles["DexTitle"]))
+        story.append(Paragraph(f"{index:03d} · {de}", styles["DexTitle"]))
+        story.append(Paragraph(
+            f"Deutsch: {de}　|　日本語: <font name='HeiseiKakuGo-W5'>{ja}</font>　|　English: {en}",
+            styles["Small"]))
         story.append(Paragraph("Pokédex: " + " · ".join(dex_numbers), styles["Small"]))
         story.append(Paragraph("Typ: " + (" / ".join(types) if types else "nicht verfügbar"), styles["Small"]))
 
