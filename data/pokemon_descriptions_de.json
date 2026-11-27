@@ -2173,6 +2173,291 @@
       879,
       "Patinaraja",
       "Patinaraja kam vor langer Zeit aus einer anderen Region und arbeitete mit den Menschen zusammen. Seine grüne Haut ist wasserabweisend."
+    ],
+    [
+      884,
+      "Duraludon",
+      "Duraludons Körper glänzt wie poliertes Metall. Er ist zugleich leicht und sehr stabil. Allerdings rostet dieses Pokémon leicht."
+    ],
+    [
+      885,
+      "Grolldra",
+      "Nachdem Grolldra als Geist-Pokémon wiedergeboren wurde, streift es durch die Gebiete, in denen es einst als Lebewesen der urzeitlichen Meere lebte."
+    ],
+    [
+      886,
+      "Phandra",
+      "Phandra kann schneller als 190 Kilometer pro Stunde fliegen. Es kämpft gemeinsam mit Grolldra und kümmert sich liebevoll um sie, bis sie sich weiterentwickeln."
+    ],
+    [
+      887,
+      "Katapuldra",
+      "Wenn Katapuldra nicht kämpft, versteckt es Grolldra in den Öffnungen seiner Hörner. Beginnt ein Kampf, schießt es sie wie Überschallraketen auf den Gegner."
+    ],
+    [
+      888,
+      "Zacian",
+      "Zacian gilt als legendärer Held. Es nimmt Metallpartikel in seinen Körper auf und verwandelt sie in eine Waffe, mit der es kämpft."
+    ],
+    [
+      889,
+      "Zamazenta",
+      "Vor langer Zeit kämpfte Zamazenta gemeinsam mit einem menschlichen König, um die Galar-Region zu retten. Es nimmt Metall in seinen Körper auf und verwendet es im Kampf."
+    ],
+    [
+      890,
+      "Endynalos",
+      "Der Kern auf Endynalos' Brust nimmt Energie auf, die aus dem Boden der Galar-Region strömt. Diese Energie hält das Pokémon am Leben."
+    ],
+    [
+      891,
+      "Dakuma",
+      "Dakuma trainiert hart, um seine Attacken zu perfektionieren. Welche Techniken es dabei meistert, entscheidet darüber, welche Form es bei seiner Entwicklung annimmt."
+    ],
+    [
+      892,
+      "Wulaosu",
+      "Diese Form von Wulaosu setzt auf den entscheidenden Treffer. Es springt dicht an seine Gegner heran und versetzt ihnen mit seiner gehärteten Faust einen verheerenden Schlag."
+    ],
+    [
+      893,
+      "Zarude",
+      "Zarude lebt in dichten Wäldern gemeinsam mit Artgenossen in Rudeln. Es ist äußerst aggressiv und wird von den anderen Pokémon des Waldes gefürchtet."
+    ],
+    [
+      894,
+      "Regieleki",
+      "Regieleki besteht aus gebündelter elektrischer Energie. Angeblich würde seine verborgene Kraft freigesetzt, wenn man die Ringe an seinem Körper entfernte."
+    ],
+    [
+      895,
+      "Regidrago",
+      "Einer wissenschaftlichen Theorie zufolge waren Regidragos Arme einst der Kopf eines uralten Drachen-Pokémon. Bewiesen ist diese Vermutung jedoch nicht."
+    ],
+    [
+      896,
+      "Polaross",
+      "Aus Polaross' Hufen strömt eisige Kälte. Es ist außerdem äußerst grob und nimmt sich mit Gewalt, was immer es haben möchte."
+    ],
+    [
+      897,
+      "Phantoross",
+      "Phantoross nimmt seine Umgebung mit allen Sinnen außer dem Sehsinn wahr. Seine Tritte sollen angeblich die Seele vom Körper trennen können."
+    ],
+    [
+      898,
+      "Coronospa",
+      "Coronospa ist ein barmherziges Pokémon, das Wunden heilen und Segen spenden kann. In längst vergangenen Zeiten herrschte es über die Galar-Region."
+    ],
+    [
+      899,
+      "Damythir",
+      "Wenn Damythir unsichtbare Barrieren errichtet, leuchten die schwarzen Kugeln an seinem Geweih unheimlich. Die Haare aus seinem Bart halten besonders warm und eignen sich gut für Winterkleidung."
+    ],
+    [
+      900,
+      "Axantor",
+      "Axantor ist ein grobes, wildes und gewalttätiges Pokémon. Mit seinen großen, schweren Steinäxten schlägt es auf seine Beute ein."
+    ],
+    [
+      901,
+      "Ursaluna",
+      "Vermutlich haben die sumpfigen Gebiete Hisuis Ursaluna seinen kräftigen Körperbau verliehen. Dort entwickelte es auch die Fähigkeit, Torf nach Belieben zu formen."
+    ],
+    [
+      902,
+      "Salmagnis",
+      "Salmagnis kann unglaublich hoch springen. Teile seines Körpers sind rot gefärbt – ein Zeichen für die Wut seiner gefallenen Artgenossen."
+    ],
+    [
+      903,
+      "Snieboss",
+      "Wegen seines äußerst giftigen Giftes und seiner beeindruckenden Körperkraft kann Snieboss im verschneiten Hochland kein anderes Pokémon das Wasser reichen. Es lebt am liebsten allein und bildet keine Rudel."
+    ],
+    [
+      904,
+      "Myriador",
+      "Myriador ist äußerst wild und schnell reizbar. Die Spitzen seiner Stacheln sind mit Widerhaken versehen, die sich nur schwer entfernen lassen, wenn sie sich einmal festgesetzt haben."
+    ],
+    [
+      905,
+      "Cupidos",
+      "Wenn Cupidos über das Meer in dieses Land fliegt, endet der bittere Winter. Der Legende nach lässt seine Liebe überall neues Leben erblühen."
+    ],
+    [
+      906,
+      "Felori",
+      "Der süße Duft, den Feloris Körper verströmt, betört alle in seiner Umgebung. Wenn es in der Sonne liegt, wird der Duft noch stärker."
+    ],
+    [
+      907,
+      "Feliospa",
+      "Wie hart Feliospas Fell ist, hängt von seiner Stimmung ab. Wenn es kampfbereit ist, wird sein Fell spitz und scharf wie Nadeln."
+    ],
+    [
+      908,
+      "Maskagato",
+      "Mit geschickten Täuschungsmanövern heftet Maskagato mit Pollen gefüllte Blumenbomben an seine Gegner. Es lässt sie explodieren, bevor diese überhaupt merken, was geschieht."
+    ],
+    [
+      909,
+      "Krokel",
+      "Krokels Feuerbeutel ist klein, sodass ständig Energie entweicht. Sie tritt aus der Delle auf seinem Kopf aus und flackert dort hin und her."
+    ],
+    [
+      910,
+      "Lokroko",
+      "Das Ventil in Lokrokos Feuerbeutel ist eng mit seinen Stimmbändern verbunden. Wenn es Flammen in alle Richtungen speit, stößt es einen tiefen, rauen Schrei aus."
+    ],
+    [
+      911,
+      "Skelokrok",
+      "Skelokroks sanfter Gesang beruhigt die Seelen aller, die ihn hören. Seine Gegner verbrennt es mit Flammen, die über 3.000 Grad Celsius heiß werden."
+    ],
+    [
+      912,
+      "Kwaks",
+      "Dank seiner kräftigen Beine kann Kwaks selbst in schnell fließenden Flüssen mühelos schwimmen. Es mag Ordnung und neigt dazu, über alles zu viel nachzudenken."
+    ],
+    [
+      913,
+      "Fuentente",
+      "Fuentente beobachtet fleißig Menschen und Pokémon aus verschiedenen Regionen und baut deren Bewegungen in seine eigenen Tanzschritte ein."
+    ],
+    [
+      914,
+      "Bailonda",
+      "Bailonda tanzt auf eine Weise, die an weit entfernte Länder erinnert, und zieht damit alle in seinen Bann. Mit seinen kunstvollen Wasserfedern schneidet es seine Gegner."
+    ],
+    [
+      915,
+      "Ferkuli",
+      "Ferkuli verschmäht alles außer besonders hochwertigem Futter. Sein Körper verströmt einen kräuterartigen Geruch, den Käfer-Pokémon nicht mögen."
+    ],
+    [
+      916,
+      "Fragrunz",
+      "Fragrunz betört weibliche Pokémon mit dem süßen, verführerischen Duft, der von seinem ganzen Körper ausgeht."
+    ],
+    [
+      917,
+      "Tarundel",
+      "Der Faden, den Tarundel an seinem Hinterleib absondert, ist so stark wie Draht. Forschende untersuchen noch immer, worin das Geheimnis seiner Festigkeit liegt."
+    ],
+    [
+      918,
+      "Spinsidias",
+      "Spinsidias spannt in seinem Revier zähe, klebrige Fäden, um Fallen für Eindringlinge vorzubereiten."
+    ],
+    [
+      919,
+      "Micrick",
+      "Micrick beherrscht einen besonderen Kampfstil: Mit weiten Sprüngen weicht es gegnerischen Attacken aus und fügt seinen Gegnern gleichzeitig Schaden zu."
+    ],
+    [
+      920,
+      "Lextremo",
+      "Im Showdown-Modus setzt Lextremo sein normalerweise angeklapptes drittes Beinpaar ein. Das belastet seinen Körper stark, weshalb es diesen Zustand nicht lange aufrechterhalten kann."
+    ],
+    [
+      921,
+      "Pamo",
+      "Die Ballen an Pam os Pfoten sind Organe, mit denen es Elektrizität abgeben kann. Es richtet sich unsicher auf seine Hinterbeine auf und feuert Strom aus den Vorderpfoten."
+    ],
+    [
+      922,
+      "Pamamo",
+      "Pamamo verwendet eine besondere Kampftechnik: Es schlägt mit seinen Vorderpfoten zu und versetzt Gegnern gleichzeitig Stromstöße mit den elektrischen Ballen."
+    ],
+    [
+      923,
+      "Pamomamo",
+      "Das flauschige Fell von Pamomamo funktioniert wie eine Batterie. Es kann darin so viel Strom speichern wie ein Elektroauto."
+    ],
+    [
+      924,
+      "Zwieps",
+      "Dieses Zwieps-Paar hält immer zusammen. Jede Nahrung, die es findet, teilt es genau in zwei Hälften und frisst sie gemeinsam."
+    ],
+    [
+      925,
+      "Famieps",
+      "Das größere Paar beschützt die Kleinen während eines Kampfes. Wenn ein starker Gegner auftaucht, beteiligt sich die ganze Gruppe am Kampf."
+    ],
+    [
+      926,
+      "Hefel",
+      "Die Hefe in Hefels Atem eignet sich gut zum Kochen. Deshalb wird dieses Pokémon schon seit langer Zeit von Menschen beschützt."
+    ],
+    [
+      927,
+      "Backel",
+      "Wenn Backels Haut großer Hitze ausgesetzt ist, wird ihre Oberfläche hart. Außerdem verströmt sein Körper einen appetitlichen Duft."
+    ],
+    [
+      928,
+      "Olini",
+      "Olini wandelt Nährstoffe in Öl um und speichert es in der Frucht auf seinem Kopf. Es kann problemlos eine ganze Woche ohne Nahrung und Wasser auskommen."
+    ],
+    [
+      929,
+      "Olivinio",
+      "Olivinio genießt die Sonne, bis die Früchte auf seinem Kopf reif sind. Danach verlässt es menschliche Siedlungen und begibt sich auf eine Reise."
+    ],
+    [
+      930,
+      "Olithena",
+      "Olithena vertreibt Gegner, indem es sein reichhaltiges, aromatisches Öl mit solcher Wucht auf sie schleudert, dass es sogar Felsen zerschmettern kann."
+    ],
+    [
+      931,
+      "Krawalloro",
+      "Schwärme mit grünem Gefieder haben den größten Einfluss. Wenn sie morgens und abends nach Nahrung suchen, wird es besonders laut."
+    ],
+    [
+      932,
+      "Geosali",
+      "Während Geosali umherwandert, reibt sein Körper über den Boden und hinterlässt Salz. In seinem Inneren wird ständig neues Salz gebildet."
+    ],
+    [
+      933,
+      "Sedisal",
+      "Sedisal presst Steinsalz in seinem Körper zusammen und schießt gehärtete Salzkugeln mit solcher Wucht ab, dass sie sogar Eisenbleche durchlöchern können."
+    ],
+    [
+      934,
+      "Saltigant",
+      "Viele Pokémon versammeln sich um Saltigant, weil sie hoffen, von seinem mineralreichen Salz lecken zu können."
+    ],
+    [
+      935,
+      "Knarbon",
+      "Wenn Knarbon kämpft, steigt seine Feuerkraft auf über 1.000 Grad Celsius. Besonders gern frisst es Beeren mit hohem Fettgehalt."
+    ],
+    [
+      936,
+      "Crimanzo",
+      "Crimanzo trägt eine Rüstung, die durch Psycho- und Feuerenergie verstärkt wurde. Damit kann es glühende Feuerbälle abfeuern."
+    ],
+    [
+      937,
+      "Azugladis",
+      "Azugladis entwickelte sich aus einer alten Rüstung, in der sich tiefer Groll angesammelt hatte. Es zerteilt seine Gegner ohne jede Gnade."
+    ],
+    [
+      938,
+      "Blipp",
+      "Blipp schwebt mithilfe der Elektrizität, die es in seinem Körper speichert. Wenn Gewitterwolken aufziehen, steigt es noch höher in die Luft."
+    ],
+    [
+      939,
+      "Wampitz",
+      "Was bei Wampitz wie Augen aussieht, sind in Wirklichkeit Organe, mit denen es die Elektrizität aus seinem Bauchnabel-Generator abgibt."
+    ],
+    [
+      940,
+      "Voltrel",
+      "Voltrel baut seine Nester an steilen Küstenklippen. Sie haben eine ungewöhnliche, knisternde Oberfläche und gelten als besondere Delikatesse."
     ]
   ],
   "schema_version": "1.1",
