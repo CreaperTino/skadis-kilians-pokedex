@@ -2142,7 +2142,7 @@
     [
       873,
       "Mottineva",
-      "Wenn Mottineva über Felder und Berge fliegt, rieseln eisige Schuppen wie Schnee von seinen Flügeln. Diese sind kälter als minus 140 Grad Celsius."
+      "Wenn Mottineva über Felder und Berge fliegt, rieseln eisige Schuppen wie Schnee von seinen Flügeln. Diese sind kälter als minus 179 Grad Celsius."
     ],
     [
       874,
@@ -2458,6 +2458,306 @@
       940,
       "Voltrel",
       "Voltrel baut seine Nester an steilen Küstenklippen. Sie haben eine ungewöhnliche, knisternde Oberfläche und gelten als besondere Delikatesse."
+    ],
+    [
+      941,
+      "Voltrean",
+      "Voltrean speichert die Elektrizität, die seine Flügel erzeugen, in einem Kehlsack. Da seine Federn kaum Öl enthalten, kann es nur schlecht schwimmen."
+    ],
+    [
+      942,
+      "Mobtiff",
+      "Mobtiffs kräftiger Kiefer und seine Fangzähne sind stark genug, um Felsbrocken zu zerbeißen. Sein dickes Fettpolster bietet ihm zusätzlichen Schutz."
+    ],
+    [
+      943,
+      "Mastifioso",
+      "Mastifioso spielt gern mit Kindern. Normalerweise ist es sanftmütig, doch wenn es seine Familie beschützt, kann es einen furchteinflößenden Eindruck machen."
+    ],
+    [
+      944,
+      "Sproxi",
+      "Um Feinde von seinem Revier fernzuhalten, markiert Sproxi die Umgebung seines Nests mit einer giftigen Flüssigkeit, die stechend riecht."
+    ],
+    [
+      945,
+      "Affiti",
+      "Jedes Affiti malt ein eigenes Muster. Dieses eine Muster wiederholt es sein ganzes Leben lang immer wieder."
+    ],
+    [
+      946,
+      "Weherba",
+      "Weherba weiß selbst nicht, wohin es unterwegs ist, während es vom Wind durch die Wildnis geweht wird. Nass zu werden kann es überhaupt nicht leiden."
+    ],
+    [
+      947,
+      "Horrerba",
+      "Horrerba streift durch trockene Gebiete. Nur selten kommt es zu einem massenhaften Auftreten, bei dem ganze Ortschaften unter diesen Pokémon begraben werden."
+    ],
+    [
+      948,
+      "Tentagra",
+      "Tentagra sieht zwar aus wie Tentacha, gehört aber zu einer völlig anderen Pokémon-Art. Seine Beine sind dünn, dennoch kann es mit etwa 48 Kilometern pro Stunde laufen."
+    ],
+    [
+      949,
+      "Tenterra",
+      "Tenterra wickelt seine zehn Tentakel um Beute und saugt ihr die Nährstoffe aus, was ihr große Schmerzen bereitet. Die Falten am Rand seines Kopfes gelten als Delikatesse."
+    ],
+    [
+      950,
+      "Klibbe",
+      "Klibbe lebt an steilen Felswänden. Es weicht den Angriffen seiner Gegner seitlich aus und stürzt sich dann mit seinen Scheren auf ihre Schwachstellen."
+    ],
+    [
+      951,
+      "Chilingel",
+      "Traditionelle Gerichte aus Paldea können extrem scharf sein, weil man als Zutat die ausgefallenen Vorderzähne von Chilingel verwendet."
+    ],
+    [
+      952,
+      "Halupenjo",
+      "Die scharfen Stoffe im grünen Kopf von Halupenjo reizen sein Gehirn und machen es aggressiv. Wenn es einmal in Rage gerät, ist es kaum noch aufzuhalten."
+    ],
+    [
+      953,
+      "Relluk",
+      "Relluk rollt seine Schlammkugel umher, während die Energie heranreift, die es für seine Entwicklung benötigt. Irgendwann ist der Zeitpunkt für die Entwicklung gekommen."
+    ],
+    [
+      954,
+      "Skarabaks",
+      "In der Kugel schläft ein Junges. Skarabaks rollt sie sanft mit seinen Beinen hin und her, damit das Kleine bequem weiterschlafen kann."
+    ],
+    [
+      955,
+      "Flattutu",
+      "Flattutu streift durch Ödland. Wenn jemand ihm seine geliebten Beeren stiehlt, verfolgt es den Dieb und nimmt Rache."
+    ],
+    [
+      956,
+      "Psiopatra",
+      "Psiopatra stößt Psycho-Kräfte aus den Zwischenräumen seiner bunten Halsfedern aus und sprintet mit mehr als 190 Kilometern pro Stunde davon."
+    ],
+    [
+      957,
+      "Forgita",
+      "Forgita hämmert Eisenschrott zusammen, um daraus einen Hammer herzustellen. Es baut ihn immer wieder neu, bis es mit dem Ergebnis zufrieden ist."
+    ],
+    [
+      958,
+      "Tafforgita",
+      "Tafforgita lebt in Haufen aus Metallschrott. Die Pokémon testen die Stärke ihrer Hämmer, indem sie damit gegeneinanderschlagen."
+    ],
+    [
+      959,
+      "Granforgita",
+      "Granf or gitas Hammer wiegt mehr als hundert Kilogramm. Trotzdem schwingt es ihn mühelos, während es alles stiehlt, was ihm gefällt, und seine Beute nach Hause trägt."
+    ],
+    [
+      960,
+      "Schligda",
+      "Schligda sieht zwar aus wie Digda, gehört aber zu einer völlig anderen Pokémon-Art. Die Ähnlichkeit entstand offenbar zufällig durch die Anpassung an ähnliche Lebensräume."
+    ],
+    [
+      961,
+      "Schligdri",
+      "Schligdri ist eine Fisch-Pokémon-Art. Früher hielt man es für eine Regionalform von Digdri."
+    ],
+    [
+      962,
+      "Adebom",
+      "Adebom verwendet die Hautfalte auf seiner Brust wie eine Schürze, um Nahrung darin einzuwickeln und zum Nest zu tragen. Es lässt gern Gegenstände fallen, die laute Geräusche machen."
+    ],
+    [
+      963,
+      "Normifin",
+      "Der Wasserring um Normifin besteht aus Meerwasser und einer klebrigen Flüssigkeit, die es aus seinem Blasloch absondert."
+    ],
+    [
+      964,
+      "Delfinator",
+      "Körperlich unterscheidet sich Delfinator kaum von Normifin. Gerät jedoch ein Freund in Gefahr, verwandelt es sich und entfesselt seine wahre Kraft."
+    ],
+    [
+      965,
+      "Knattox",
+      "Der Stahlteil von Knattox ist sein eigentlicher Körper. Es klammert sich an Felsen und wandelt die darin enthaltenen Mineralien in Energie um."
+    ],
+    [
+      966,
+      "Knattatox",
+      "Knattatox bedroht andere mit dem lauten Geräusch seines Auspuffs. Aus seinem zylindrischen Maul streckt es die Zunge heraus und verspritzt giftige Flüssigkeiten."
+    ],
+    [
+      967,
+      "Mopex",
+      "Mopex kann mit einem Menschen auf dem Rücken mehr als 110 Kilometer pro Stunde erreichen. Die Körperwärme des Reiters wärmt seinen Rücken und muntert es auf."
+    ],
+    [
+      968,
+      "Schlurm",
+      "Schlurm lebt in trockenen Wüsten. Es hält seinen Metallkörper instand, indem es Eisen aus dem Boden aufnimmt."
+    ],
+    [
+      969,
+      "Lumispross",
+      "Die giftigen Mineralkristalle von Lumispross sehen aus wie Blütenblätter. Um sich zu schützen, verstreut es giftigen Staub wie Blütenpollen."
+    ],
+    [
+      970,
+      "Lumiflora",
+      "Die Blütenblätter von Lumiflora bestehen aus kristallisierter Giftenergie. Erst vor Kurzem wurde entdeckt, dass sie Tera-Kristallen ähneln."
+    ],
+    [
+      971,
+      "Gruff",
+      "Gruff ist freundlich und mag es nicht, allein zu sein. Schon ein wenig Aufmerksamkeit reicht aus, damit es einem für immer folgt."
+    ],
+    [
+      972,
+      "Friedwuff",
+      "Friedwuff entstand, als ein Pokémon, um das liebevoll getrauert wurde, wiedergeboren wurde. Es mag es nicht, wenn jemand den Fortsatz auf seinem Kopf berührt."
+    ],
+    [
+      973,
+      "Flaminkno",
+      "Flaminkno kann seine Bewegungen mit denen seiner Artgenossen synchronisieren. So kann ein ganzer Schwarm vollkommen gleichzeitig und im Einklang angreifen."
+    ],
+    [
+      974,
+      "Flaniwal",
+      "Flaniwal lebt in kalten Regionen in Gruppen von etwa fünf Exemplaren. Es liebt die Mineralien, die in Schnee und Eis enthalten sind."
+    ],
+    [
+      975,
+      "Kolowal",
+      "Im Horn an Kolowals Oberkiefer sammelt sich Eisenergie. Dadurch wird es so kalt, dass die Umgebung gefriert."
+    ],
+    [
+      976,
+      "Agiluza",
+      "Agiluza besitzt erstaunliche Regenerationsfähigkeiten. Es wirft überschüssiges Fleisch ab, um beweglicher zu werden, und stürzt sich dann auf seine Beute."
+    ],
+    [
+      977,
+      "Heerashai",
+      "Heerashai behandelt Nigiragi wie seinen Boss und folgt ihm treu. Obwohl es sehr stark ist, gilt es offenbar nicht als besonders klug."
+    ],
+    [
+      978,
+      "Nigiragi",
+      "Nigiragi ist äußerst gerissen. Es stellt sich schwach, um Beute anzulocken, und gibt dann seinem Partner den Befehl zum Angriff."
+    ],
+    [
+      979,
+      "Epitaff",
+      "Epitaff verleiht seinen Fäusten die Kraft der Wut, die es tief in seinem Herzen verborgen hielt. Gegner, die von diesen Fäusten getroffen werden, werden bis ins Innerste erschüttert."
+    ],
+    [
+      980,
+      "Suelord",
+      "Suelord lebt am Grund von Teichen und Sümpfen. Es nimmt Schligda auf seinem Rücken mit und bringt es von einem Ufer zum anderen."
+    ],
+    [
+      981,
+      "Farigiraf",
+      "Der verhärtete Kopf an Farigirafs Schweif schützt den Kopf seines eigentlichen Körpers. Mit seinem langen Hals holt es aus und rammt Gegner mit einem Kopfstoß."
+    ],
+    [
+      982,
+      "Dummimisel",
+      "Dummimisel vertreibt Feinde aus seinem Nest, indem es seine langen, schmalen Lungen mit Luft füllt und diese anschließend mit einem gewaltigen Stoß wieder ausstößt."
+    ],
+    [
+      983,
+      "Gladimperio",
+      "Gladimperio befehligt im Kampf eine riesige Armee, ist aber nicht besonders gut darin, komplizierte Strategien zu entwickeln. Stattdessen setzt es auf rohe Gewalt."
+    ],
+    [
+      984,
+      "Riesenzahn",
+      "Dieses Wesen ähnelt einem geheimnisvollen Pokémon, das laut einem Magazin über paranormale Phänomene bereits seit Urzeiten existieren soll."
+    ],
+    [
+      985,
+      "Brüllschweif",
+      "Es ähnelt einem geheimnisvollen Pokémon, das in einem Magazin über paranormale Phänomene als ein vor einer Milliarde Jahren lebendes Pummeluff beschrieben wurde."
+    ],
+    [
+      986,
+      "Wutpilz",
+      "Es weist eine gewisse Ähnlichkeit mit einem Pokémon auf, das in einem zweifelhaften Magazin als Mischung aus Dinosaurier und Pilz beschrieben wurde."
+    ],
+    [
+      987,
+      "Flatterhaar",
+      "Es ähnelt einem geisterhaften Flugsaurier, über den in einem Magazin über paranormale Phänomene berichtet wurde. Abgesehen davon haben die beiden jedoch kaum etwas gemeinsam."
+    ],
+    [
+      988,
+      "Kriechflügel",
+      "Dieses Pokémon ähnelt ein wenig einer urzeitlichen Form von Ramoth, die in einem zweifelhaften Magazin vorgestellt wurde."
+    ],
+    [
+      989,
+      "Sandfell",
+      "Es ähnelt entfernt einem Magneton, das vor 10.000 Jahren gelebt haben soll und in einem Artikel eines Magazins über paranormale Phänomene beschrieben wurde."
+    ],
+    [
+      990,
+      "Eisenrad",
+      "In den vergangenen Jahren wurde dieses Pokémon mehrfach gesichtet. Es ähnelt einem geheimnisvollen Objekt, das in einem alten Expeditionsbericht beschrieben wird."
+    ],
+    [
+      991,
+      "Eisenbündel",
+      "Es ähnelt einem geheimnisvollen Objekt, das in einem alten Buch erwähnt wird. Bisher gibt es nur zwei Berichte über Sichtungen dieses Pokémon."
+    ],
+    [
+      992,
+      "Eisenhand",
+      "Dieses Pokémon weist viele Gemeinsamkeiten mit Eisenhand auf, einem Objekt, das in einem bestimmten Expeditionsbericht erwähnt wird."
+    ],
+    [
+      993,
+      "Eisenhals",
+      "Möglicherweise handelt es sich bei Eisenhals, einem Objekt aus einem alten Buch, tatsächlich um dieses Pokémon."
+    ],
+    [
+      994,
+      "Eisenfalter",
+      "Es gibt keine Aufzeichnungen darüber, dass diese Art jemals gefangen wurde. Die Datenlage ist dünn, doch ihre Merkmale stimmen mit einem Objekt aus einem alten Buch überein."
+    ],
+    [
+      995,
+      "Eisendorn",
+      "Einige auffällige Merkmale dieses Pokémon stimmen mit der Beschreibung eines Objekts namens Eisendorn in einem bestimmten Expeditionsbericht überein."
+    ],
+    [
+      996,
+      "Frospino",
+      "Frospino lebt in Wäldern und felsigen Gebieten. Mit der Kraft seiner Rückenflosse kühlt es das Innere seines Nests wie einen Kühlschrank."
+    ],
+    [
+      997,
+      "Cryospino",
+      "Cryospino greift mit der Klinge seiner gefrorenen Rückenflosse an, indem es einen Salto schlägt. Sein kräftiger Rücken und seine starken Beine ermöglichen ihm diese Technik."
+    ],
+    [
+      998,
+      "Espinodon",
+      "Espinodon stürzt sich kopfüber in den Kampf und stößt dabei eiskalte Luft aus seinem Maul aus. Mit seiner Rückenflosse versetzt es Gegnern den entscheidenden Schlag."
+    ],
+    [
+      999,
+      "Gierspenst",
+      "Gierspenst lebt in einer alten Schatztruhe. Manchmal bleibt es unbeachtet in einer Ladenecke stehen, weil niemand erkennt, dass sich darin ein Pokémon versteckt."
+    ],
+    [
+      1000,
+      "Monetigo",
+      "Monetigos robuster Körper besteht aus übereinandergestapelten Münzen. Es überwältigt seine Gegner, indem es in schneller Folge Münze um Münze auf sie schießt."
     ]
   ],
   "schema_version": "1.1",
