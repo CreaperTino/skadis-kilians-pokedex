@@ -118,11 +118,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -132,11 +131,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -146,11 +144,10 @@
           "move_id": 22,
           "name": {
             "de": "Rankenhieb",
-            "en": "Vine Whip"
+            "ja": "つるのムチ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 45,
           "pp": 25
@@ -160,11 +157,10 @@
           "move_id": 74,
           "name": {
             "de": "Wachstum",
-            "en": "Growth"
+            "ja": "せいちょう"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -174,11 +170,10 @@
           "move_id": 73,
           "name": {
             "de": "Egelsamen",
-            "en": "Leech Seed"
+            "ja": "やどりぎのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -188,11 +183,10 @@
           "move_id": 75,
           "name": {
             "de": "Rasierblatt",
-            "en": "Razor Leaf"
+            "ja": "はっぱカッター"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 55,
           "pp": 25
@@ -202,11 +196,10 @@
           "move_id": 77,
           "name": {
             "de": "Giftpuder",
-            "en": "Poison Powder"
+            "ja": "どくのこな"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": null,
           "pp": 35
@@ -216,11 +209,10 @@
           "move_id": 79,
           "name": {
             "de": "Schlafpuder",
-            "en": "Sleep Powder"
+            "ja": "ねむりごな"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 15
@@ -230,11 +222,10 @@
           "move_id": 402,
           "name": {
             "de": "Samenbomben",
-            "en": "Seed Bomb"
+            "ja": "タネばくだん"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 80,
           "pp": 15
@@ -244,11 +235,10 @@
           "move_id": 36,
           "name": {
             "de": "Bodycheck",
-            "en": "Take Down"
+            "ja": "とっしん"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 90,
           "pp": 20
@@ -258,11 +248,10 @@
           "move_id": 230,
           "name": {
             "de": "Lockduft",
-            "en": "Sweet Scent"
+            "ja": "あまいかおり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -272,11 +261,10 @@
           "move_id": 235,
           "name": {
             "de": "Synthese",
-            "en": "Synthesis"
+            "ja": "こうごうせい"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 5
@@ -286,11 +274,10 @@
           "move_id": 388,
           "name": {
             "de": "Sorgensamen",
-            "en": "Worry Seed"
+            "ja": "なやみのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -300,11 +287,10 @@
           "move_id": 438,
           "name": {
             "de": "Blattgeißel",
-            "en": "Power Whip"
+            "ja": "パワーウィップ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -314,11 +300,10 @@
           "move_id": 76,
           "name": {
             "de": "Solarstrahl",
-            "en": "Solar Beam"
+            "ja": "ソーラービーム"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -375,11 +360,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -389,11 +373,10 @@
           "move_id": 22,
           "name": {
             "de": "Rankenhieb",
-            "en": "Vine Whip"
+            "ja": "つるのムチ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 45,
           "pp": 25
@@ -403,11 +386,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -417,11 +399,10 @@
           "move_id": 74,
           "name": {
             "de": "Wachstum",
-            "en": "Growth"
+            "ja": "せいちょう"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -431,11 +412,10 @@
           "move_id": 73,
           "name": {
             "de": "Egelsamen",
-            "en": "Leech Seed"
+            "ja": "やどりぎのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -445,11 +425,10 @@
           "move_id": 75,
           "name": {
             "de": "Rasierblatt",
-            "en": "Razor Leaf"
+            "ja": "はっぱカッター"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 55,
           "pp": 25
@@ -459,11 +438,10 @@
           "move_id": 77,
           "name": {
             "de": "Giftpuder",
-            "en": "Poison Powder"
+            "ja": "どくのこな"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": null,
           "pp": 35
@@ -473,11 +451,10 @@
           "move_id": 79,
           "name": {
             "de": "Schlafpuder",
-            "en": "Sleep Powder"
+            "ja": "ねむりごな"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 15
@@ -487,11 +464,10 @@
           "move_id": 402,
           "name": {
             "de": "Samenbomben",
-            "en": "Seed Bomb"
+            "ja": "タネばくだん"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 80,
           "pp": 15
@@ -501,11 +477,10 @@
           "move_id": 36,
           "name": {
             "de": "Bodycheck",
-            "en": "Take Down"
+            "ja": "とっしん"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 90,
           "pp": 20
@@ -515,11 +490,10 @@
           "move_id": 230,
           "name": {
             "de": "Lockduft",
-            "en": "Sweet Scent"
+            "ja": "あまいかおり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -529,11 +503,10 @@
           "move_id": 235,
           "name": {
             "de": "Synthese",
-            "en": "Synthesis"
+            "ja": "こうごうせい"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 5
@@ -543,11 +516,10 @@
           "move_id": 388,
           "name": {
             "de": "Sorgensamen",
-            "en": "Worry Seed"
+            "ja": "なやみのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -557,11 +529,10 @@
           "move_id": 438,
           "name": {
             "de": "Blattgeißel",
-            "en": "Power Whip"
+            "ja": "パワーウィップ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -571,11 +542,10 @@
           "move_id": 76,
           "name": {
             "de": "Solarstrahl",
-            "en": "Solar Beam"
+            "ja": "ソーラービーム"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -632,11 +602,10 @@
           "move_id": 80,
           "name": {
             "de": "Blättertanz",
-            "en": "Petal Dance"
+            "ja": "はなびらのまい"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -646,11 +615,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -660,11 +628,10 @@
           "move_id": 22,
           "name": {
             "de": "Rankenhieb",
-            "en": "Vine Whip"
+            "ja": "つるのムチ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 45,
           "pp": 25
@@ -674,11 +641,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -688,11 +654,10 @@
           "move_id": 74,
           "name": {
             "de": "Wachstum",
-            "en": "Growth"
+            "ja": "せいちょう"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -702,11 +667,10 @@
           "move_id": 73,
           "name": {
             "de": "Egelsamen",
-            "en": "Leech Seed"
+            "ja": "やどりぎのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -716,11 +680,10 @@
           "move_id": 75,
           "name": {
             "de": "Rasierblatt",
-            "en": "Razor Leaf"
+            "ja": "はっぱカッター"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 55,
           "pp": 25
@@ -730,11 +693,10 @@
           "move_id": 77,
           "name": {
             "de": "Giftpuder",
-            "en": "Poison Powder"
+            "ja": "どくのこな"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": null,
           "pp": 35
@@ -744,11 +706,10 @@
           "move_id": 79,
           "name": {
             "de": "Schlafpuder",
-            "en": "Sleep Powder"
+            "ja": "ねむりごな"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 15
@@ -758,11 +719,10 @@
           "move_id": 402,
           "name": {
             "de": "Samenbomben",
-            "en": "Seed Bomb"
+            "ja": "タネばくだん"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 80,
           "pp": 15
@@ -772,11 +732,10 @@
           "move_id": 36,
           "name": {
             "de": "Bodycheck",
-            "en": "Take Down"
+            "ja": "とっしん"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 90,
           "pp": 20
@@ -786,11 +745,10 @@
           "move_id": 230,
           "name": {
             "de": "Lockduft",
-            "en": "Sweet Scent"
+            "ja": "あまいかおり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -800,11 +758,10 @@
           "move_id": 235,
           "name": {
             "de": "Synthese",
-            "en": "Synthesis"
+            "ja": "こうごうせい"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 5
@@ -814,11 +771,10 @@
           "move_id": 388,
           "name": {
             "de": "Sorgensamen",
-            "en": "Worry Seed"
+            "ja": "なやみのタネ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": null,
           "pp": 10
@@ -828,11 +784,10 @@
           "move_id": 438,
           "name": {
             "de": "Blattgeißel",
-            "en": "Power Whip"
+            "ja": "パワーウィップ"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -842,11 +797,10 @@
           "move_id": 76,
           "name": {
             "de": "Solarstrahl",
-            "en": "Solar Beam"
+            "ja": "ソーラービーム"
           },
           "type": {
-            "de": "Pflanze",
-            "en": "Grass"
+            "de": "Pflanze"
           },
           "power": 120,
           "pp": 10
@@ -903,11 +857,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -917,11 +870,10 @@
           "move_id": 10,
           "name": {
             "de": "Kratzer",
-            "en": "Scratch"
+            "ja": "ひっかく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -931,11 +883,10 @@
           "move_id": 52,
           "name": {
             "de": "Glut",
-            "en": "Ember"
+            "ja": "ひのこ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 40,
           "pp": 25
@@ -945,11 +896,10 @@
           "move_id": 108,
           "name": {
             "de": "Rauchwolke",
-            "en": "Smokescreen"
+            "ja": "えんまく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -959,11 +909,10 @@
           "move_id": 225,
           "name": {
             "de": "Feuerodem",
-            "en": "Dragon Breath"
+            "ja": "りゅうのいぶき"
           },
           "type": {
-            "de": "Drache",
-            "en": "Dragon"
+            "de": "Drache"
           },
           "power": 60,
           "pp": 20
@@ -973,11 +922,10 @@
           "move_id": 424,
           "name": {
             "de": "Feuerzahn",
-            "en": "Fire Fang"
+            "ja": "ほのおのキバ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 65,
           "pp": 15
@@ -987,11 +935,10 @@
           "move_id": 163,
           "name": {
             "de": "Schlitzer",
-            "en": "Slash"
+            "ja": "きりさく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 70,
           "pp": 20
@@ -1001,11 +948,10 @@
           "move_id": 53,
           "name": {
             "de": "Flammenwurf",
-            "en": "Flamethrower"
+            "ja": "かえんほうしゃ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 90,
           "pp": 15
@@ -1015,11 +961,10 @@
           "move_id": 184,
           "name": {
             "de": "Grimasse",
-            "en": "Scary Face"
+            "ja": "こわいかお"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -1029,11 +974,10 @@
           "move_id": 83,
           "name": {
             "de": "Feuerwirbel",
-            "en": "Fire Spin"
+            "ja": "ほのおのうず"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 35,
           "pp": 15
@@ -1043,11 +987,10 @@
           "move_id": 517,
           "name": {
             "de": "Inferno",
-            "en": "Inferno"
+            "ja": "れんごく"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 100,
           "pp": 5
@@ -1057,11 +1000,10 @@
           "move_id": 394,
           "name": {
             "de": "Flammenblitz",
-            "en": "Flare Blitz"
+            "ja": "フレアドライブ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 120,
           "pp": 15
@@ -1118,11 +1060,10 @@
           "move_id": 52,
           "name": {
             "de": "Glut",
-            "en": "Ember"
+            "ja": "ひのこ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 40,
           "pp": 25
@@ -1132,11 +1073,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -1146,11 +1086,10 @@
           "move_id": 10,
           "name": {
             "de": "Kratzer",
-            "en": "Scratch"
+            "ja": "ひっかく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -1160,11 +1099,10 @@
           "move_id": 108,
           "name": {
             "de": "Rauchwolke",
-            "en": "Smokescreen"
+            "ja": "えんまく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -1174,11 +1112,10 @@
           "move_id": 225,
           "name": {
             "de": "Feuerodem",
-            "en": "Dragon Breath"
+            "ja": "りゅうのいぶき"
           },
           "type": {
-            "de": "Drache",
-            "en": "Dragon"
+            "de": "Drache"
           },
           "power": 60,
           "pp": 20
@@ -1188,11 +1125,10 @@
           "move_id": 424,
           "name": {
             "de": "Feuerzahn",
-            "en": "Fire Fang"
+            "ja": "ほのおのキバ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 65,
           "pp": 15
@@ -1202,11 +1138,10 @@
           "move_id": 163,
           "name": {
             "de": "Schlitzer",
-            "en": "Slash"
+            "ja": "きりさく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 70,
           "pp": 20
@@ -1216,11 +1151,10 @@
           "move_id": 53,
           "name": {
             "de": "Flammenwurf",
-            "en": "Flamethrower"
+            "ja": "かえんほうしゃ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 90,
           "pp": 15
@@ -1230,11 +1164,10 @@
           "move_id": 184,
           "name": {
             "de": "Grimasse",
-            "en": "Scary Face"
+            "ja": "こわいかお"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -1244,11 +1177,10 @@
           "move_id": 517,
           "name": {
             "de": "Inferno",
-            "en": "Inferno"
+            "ja": "れんごく"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 100,
           "pp": 5
@@ -1258,11 +1190,10 @@
           "move_id": 394,
           "name": {
             "de": "Flammenblitz",
-            "en": "Flare Blitz"
+            "ja": "フレアドライブ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 120,
           "pp": 15
@@ -1319,11 +1250,10 @@
           "move_id": 337,
           "name": {
             "de": "Drachenklaue",
-            "en": "Dragon Claw"
+            "ja": "ドラゴンクロー"
           },
           "type": {
-            "de": "Drache",
-            "en": "Dragon"
+            "de": "Drache"
           },
           "power": 80,
           "pp": 15
@@ -1333,11 +1263,10 @@
           "move_id": 52,
           "name": {
             "de": "Glut",
-            "en": "Ember"
+            "ja": "ひのこ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 40,
           "pp": 25
@@ -1347,11 +1276,10 @@
           "move_id": 45,
           "name": {
             "de": "Heuler",
-            "en": "Growl"
+            "ja": "なきごえ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -1361,11 +1289,10 @@
           "move_id": 257,
           "name": {
             "de": "Hitzewelle",
-            "en": "Heat Wave"
+            "ja": "ねっぷう"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 95,
           "pp": 10
@@ -1375,11 +1302,10 @@
           "move_id": 10,
           "name": {
             "de": "Kratzer",
-            "en": "Scratch"
+            "ja": "ひっかく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -1389,11 +1315,10 @@
           "move_id": 108,
           "name": {
             "de": "Rauchwolke",
-            "en": "Smokescreen"
+            "ja": "えんまく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -1403,11 +1328,10 @@
           "move_id": 225,
           "name": {
             "de": "Feuerodem",
-            "en": "Dragon Breath"
+            "ja": "りゅうのいぶき"
           },
           "type": {
-            "de": "Drache",
-            "en": "Dragon"
+            "de": "Drache"
           },
           "power": 60,
           "pp": 20
@@ -1417,11 +1341,10 @@
           "move_id": 424,
           "name": {
             "de": "Feuerzahn",
-            "en": "Fire Fang"
+            "ja": "ほのおのキバ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 65,
           "pp": 15
@@ -1431,11 +1354,10 @@
           "move_id": 163,
           "name": {
             "de": "Schlitzer",
-            "en": "Slash"
+            "ja": "きりさく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 70,
           "pp": 20
@@ -1445,11 +1367,10 @@
           "move_id": 53,
           "name": {
             "de": "Flammenwurf",
-            "en": "Flamethrower"
+            "ja": "かえんほうしゃ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 90,
           "pp": 15
@@ -1459,11 +1380,10 @@
           "move_id": 184,
           "name": {
             "de": "Grimasse",
-            "en": "Scary Face"
+            "ja": "こわいかお"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -1473,11 +1393,10 @@
           "move_id": 83,
           "name": {
             "de": "Feuerwirbel",
-            "en": "Fire Spin"
+            "ja": "ほのおのうず"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 35,
           "pp": 15
@@ -1487,11 +1406,10 @@
           "move_id": 517,
           "name": {
             "de": "Inferno",
-            "en": "Inferno"
+            "ja": "れんごく"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 100,
           "pp": 5
@@ -1501,11 +1419,10 @@
           "move_id": 394,
           "name": {
             "de": "Flammenblitz",
-            "en": "Flare Blitz"
+            "ja": "フレアドライブ"
           },
           "type": {
-            "de": "Feuer",
-            "en": "Fire"
+            "de": "Feuer"
           },
           "power": 120,
           "pp": 15
@@ -1562,11 +1479,10 @@
           "move_id": 39,
           "name": {
             "de": "Rutenschlag",
-            "en": "Tail Whip"
+            "ja": "しっぽをふる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 30
@@ -1576,11 +1492,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -1590,11 +1505,10 @@
           "move_id": 55,
           "name": {
             "de": "Aquaknarre",
-            "en": "Water Gun"
+            "ja": "みずでっぽう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 40,
           "pp": 25
@@ -1604,11 +1518,10 @@
           "move_id": 110,
           "name": {
             "de": "Panzerschutz",
-            "en": "Withdraw"
+            "ja": "からにこもる"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 40
@@ -1618,11 +1531,10 @@
           "move_id": 229,
           "name": {
             "de": "Turbodreher",
-            "en": "Rapid Spin"
+            "ja": "こうそくスピン"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 50,
           "pp": 40
@@ -1632,11 +1544,10 @@
           "move_id": 44,
           "name": {
             "de": "Biss",
-            "en": "Bite"
+            "ja": "かみつく"
           },
           "type": {
-            "de": "Unlicht",
-            "en": "Dark"
+            "de": "Unlicht"
           },
           "power": 60,
           "pp": 25
@@ -1646,11 +1557,10 @@
           "move_id": 352,
           "name": {
             "de": "Aquawelle",
-            "en": "Water Pulse"
+            "ja": "みずのはどう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 60,
           "pp": 20
@@ -1660,11 +1570,10 @@
           "move_id": 182,
           "name": {
             "de": "Schutzschild",
-            "en": "Protect"
+            "ja": "まもる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -1674,11 +1583,10 @@
           "move_id": 240,
           "name": {
             "de": "Regentanz",
-            "en": "Rain Dance"
+            "ja": "あまごい"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 5
@@ -1688,11 +1596,10 @@
           "move_id": 401,
           "name": {
             "de": "Nassschweif",
-            "en": "Aqua Tail"
+            "ja": "アクアテール"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 90,
           "pp": 10
@@ -1702,11 +1609,10 @@
           "move_id": 504,
           "name": {
             "de": "Hausbruch",
-            "en": "Shell Smash"
+            "ja": "からをやぶる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 15
@@ -1716,11 +1622,10 @@
           "move_id": 334,
           "name": {
             "de": "Eisenabwehr",
-            "en": "Iron Defense"
+            "ja": "てっぺき"
           },
           "type": {
-            "de": "Stahl",
-            "en": "Steel"
+            "de": "Stahl"
           },
           "power": null,
           "pp": 15
@@ -1730,11 +1635,10 @@
           "move_id": 56,
           "name": {
             "de": "Hydropumpe",
-            "en": "Hydro Pump"
+            "ja": "ハイドロポンプ"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 110,
           "pp": 5
@@ -1744,11 +1648,10 @@
           "move_id": 834,
           "name": {
             "de": "Wellentackle",
-            "en": "Wave Crash"
+            "ja": "ウェーブタックル"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 120,
           "pp": 10
@@ -1805,11 +1708,10 @@
           "move_id": 55,
           "name": {
             "de": "Aquaknarre",
-            "en": "Water Gun"
+            "ja": "みずでっぽう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 40,
           "pp": 25
@@ -1819,11 +1721,10 @@
           "move_id": 110,
           "name": {
             "de": "Panzerschutz",
-            "en": "Withdraw"
+            "ja": "からにこもる"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 40
@@ -1833,11 +1734,10 @@
           "move_id": 39,
           "name": {
             "de": "Rutenschlag",
-            "en": "Tail Whip"
+            "ja": "しっぽをふる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 30
@@ -1847,11 +1747,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -1861,11 +1760,10 @@
           "move_id": 229,
           "name": {
             "de": "Turbodreher",
-            "en": "Rapid Spin"
+            "ja": "こうそくスピン"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 50,
           "pp": 40
@@ -1875,11 +1773,10 @@
           "move_id": 44,
           "name": {
             "de": "Biss",
-            "en": "Bite"
+            "ja": "かみつく"
           },
           "type": {
-            "de": "Unlicht",
-            "en": "Dark"
+            "de": "Unlicht"
           },
           "power": 60,
           "pp": 25
@@ -1889,11 +1786,10 @@
           "move_id": 352,
           "name": {
             "de": "Aquawelle",
-            "en": "Water Pulse"
+            "ja": "みずのはどう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 60,
           "pp": 20
@@ -1903,11 +1799,10 @@
           "move_id": 182,
           "name": {
             "de": "Schutzschild",
-            "en": "Protect"
+            "ja": "まもる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -1917,11 +1812,10 @@
           "move_id": 240,
           "name": {
             "de": "Regentanz",
-            "en": "Rain Dance"
+            "ja": "あまごい"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 5
@@ -1931,11 +1825,10 @@
           "move_id": 401,
           "name": {
             "de": "Nassschweif",
-            "en": "Aqua Tail"
+            "ja": "アクアテール"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 90,
           "pp": 10
@@ -1945,11 +1838,10 @@
           "move_id": 504,
           "name": {
             "de": "Hausbruch",
-            "en": "Shell Smash"
+            "ja": "からをやぶる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 15
@@ -1959,11 +1851,10 @@
           "move_id": 334,
           "name": {
             "de": "Eisenabwehr",
-            "en": "Iron Defense"
+            "ja": "てっぺき"
           },
           "type": {
-            "de": "Stahl",
-            "en": "Steel"
+            "de": "Stahl"
           },
           "power": null,
           "pp": 15
@@ -1973,11 +1864,10 @@
           "move_id": 56,
           "name": {
             "de": "Hydropumpe",
-            "en": "Hydro Pump"
+            "ja": "ハイドロポンプ"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 110,
           "pp": 5
@@ -1987,11 +1877,10 @@
           "move_id": 834,
           "name": {
             "de": "Wellentackle",
-            "en": "Wave Crash"
+            "ja": "ウェーブタックル"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 120,
           "pp": 10
@@ -2048,11 +1937,10 @@
           "move_id": 55,
           "name": {
             "de": "Aquaknarre",
-            "en": "Water Gun"
+            "ja": "みずでっぽう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 40,
           "pp": 25
@@ -2062,11 +1950,10 @@
           "move_id": 110,
           "name": {
             "de": "Panzerschutz",
-            "en": "Withdraw"
+            "ja": "からにこもる"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 40
@@ -2076,11 +1963,10 @@
           "move_id": 39,
           "name": {
             "de": "Rutenschlag",
-            "en": "Tail Whip"
+            "ja": "しっぽをふる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 30
@@ -2090,11 +1976,10 @@
           "move_id": 33,
           "name": {
             "de": "Tackle",
-            "en": "Tackle"
+            "ja": "たいあたり"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 40,
           "pp": 35
@@ -2104,11 +1989,10 @@
           "move_id": 229,
           "name": {
             "de": "Turbodreher",
-            "en": "Rapid Spin"
+            "ja": "こうそくスピン"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 50,
           "pp": 40
@@ -2118,11 +2002,10 @@
           "move_id": 44,
           "name": {
             "de": "Biss",
-            "en": "Bite"
+            "ja": "かみつく"
           },
           "type": {
-            "de": "Unlicht",
-            "en": "Dark"
+            "de": "Unlicht"
           },
           "power": 60,
           "pp": 25
@@ -2132,11 +2015,10 @@
           "move_id": 352,
           "name": {
             "de": "Aquawelle",
-            "en": "Water Pulse"
+            "ja": "みずのはどう"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 60,
           "pp": 20
@@ -2146,11 +2028,10 @@
           "move_id": 182,
           "name": {
             "de": "Schutzschild",
-            "en": "Protect"
+            "ja": "まもる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -2160,11 +2041,10 @@
           "move_id": 240,
           "name": {
             "de": "Regentanz",
-            "en": "Rain Dance"
+            "ja": "あまごい"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": null,
           "pp": 5
@@ -2174,11 +2054,10 @@
           "move_id": 401,
           "name": {
             "de": "Nassschweif",
-            "en": "Aqua Tail"
+            "ja": "アクアテール"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 90,
           "pp": 10
@@ -2188,11 +2067,10 @@
           "move_id": 504,
           "name": {
             "de": "Hausbruch",
-            "en": "Shell Smash"
+            "ja": "からをやぶる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 15
@@ -2202,11 +2080,10 @@
           "move_id": 334,
           "name": {
             "de": "Eisenabwehr",
-            "en": "Iron Defense"
+            "ja": "てっぺき"
           },
           "type": {
-            "de": "Stahl",
-            "en": "Steel"
+            "de": "Stahl"
           },
           "power": null,
           "pp": 15
@@ -2216,11 +2093,10 @@
           "move_id": 56,
           "name": {
             "de": "Hydropumpe",
-            "en": "Hydro Pump"
+            "ja": "ハイドロポンプ"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 110,
           "pp": 5
@@ -2230,11 +2106,10 @@
           "move_id": 834,
           "name": {
             "de": "Wellentackle",
-            "en": "Wave Crash"
+            "ja": "ウェーブタックル"
           },
           "type": {
-            "de": "Wasser",
-            "en": "Water"
+            "de": "Wasser"
           },
           "power": 120,
           "pp": 10
@@ -2291,11 +2166,10 @@
           "move_id": 43,
           "name": {
             "de": "Silberblick",
-            "en": "Leer"
+            "ja": "にらみつける"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 30
@@ -2305,11 +2179,10 @@
           "move_id": 35,
           "name": {
             "de": "Wickel",
-            "en": "Wrap"
+            "ja": "まきつく"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": 15,
           "pp": 20
@@ -2319,11 +2192,10 @@
           "move_id": 40,
           "name": {
             "de": "Giftstachel",
-            "en": "Poison Sting"
+            "ja": "どくばり"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 15,
           "pp": 35
@@ -2333,11 +2205,10 @@
           "move_id": 44,
           "name": {
             "de": "Biss",
-            "en": "Bite"
+            "ja": "かみつく"
           },
           "type": {
-            "de": "Unlicht",
-            "en": "Dark"
+            "de": "Unlicht"
           },
           "power": 60,
           "pp": 25
@@ -2347,11 +2218,10 @@
           "move_id": 137,
           "name": {
             "de": "Schlangenblick",
-            "en": "Glare"
+            "ja": "へびにらみ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 30
@@ -2361,11 +2231,10 @@
           "move_id": 103,
           "name": {
             "de": "Kreideschrei",
-            "en": "Screech"
+            "ja": "いやなおと"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 40
@@ -2375,11 +2244,10 @@
           "move_id": 51,
           "name": {
             "de": "Säure",
-            "en": "Acid"
+            "ja": "ようかいえき"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 40,
           "pp": 30
@@ -2389,11 +2257,10 @@
           "move_id": 255,
           "name": {
             "de": "Entfessler",
-            "en": "Spit Up"
+            "ja": "はきだす"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -2403,11 +2270,10 @@
           "move_id": 254,
           "name": {
             "de": "Horter",
-            "en": "Stockpile"
+            "ja": "たくわえる"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 20
@@ -2417,11 +2283,10 @@
           "move_id": 256,
           "name": {
             "de": "Verzehrer",
-            "en": "Swallow"
+            "ja": "のみこむ"
           },
           "type": {
-            "de": "Normal",
-            "en": "Normal"
+            "de": "Normal"
           },
           "power": null,
           "pp": 10
@@ -2431,11 +2296,10 @@
           "move_id": 491,
           "name": {
             "de": "Säurespeier",
-            "en": "Acid Spray"
+            "ja": "アシッドボム"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 40,
           "pp": 20
@@ -2445,11 +2309,10 @@
           "move_id": 188,
           "name": {
             "de": "Matschbombe",
-            "en": "Sludge Bomb"
+            "ja": "ヘドロばくだん"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 90,
           "pp": 10
@@ -2459,11 +2322,10 @@
           "move_id": 380,
           "name": {
             "de": "Magensäfte",
-            "en": "Gastro Acid"
+            "ja": "いえき"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": null,
           "pp": 10
@@ -2473,11 +2335,10 @@
           "move_id": 562,
           "name": {
             "de": "Rülpser",
-            "en": "Belch"
+            "ja": "ゲップ"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 120,
           "pp": 10
@@ -2487,11 +2348,10 @@
           "move_id": 114,
           "name": {
             "de": "Dunkelnebel",
-            "en": "Haze"
+            "ja": "くろいきり"
           },
           "type": {
-            "de": "Eis",
-            "en": "Ice"
+            "de": "Eis"
           },
           "power": null,
           "pp": 30
@@ -2501,11 +2361,10 @@
           "move_id": 489,
           "name": {
             "de": "Einrollen",
-            "en": "Coil"
+            "ja": "とぐろをまく"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": null,
           "pp": 20
@@ -2515,11 +2374,10 @@
           "move_id": 441,
           "name": {
             "de": "Mülltreffer",
-            "en": "Gunk Shot"
+            "ja": "ダストシュート"
           },
           "type": {
-            "de": "Gift",
-            "en": "Poison"
+            "de": "Gift"
           },
           "power": 120,
           "pp": 5
@@ -39339,7 +39197,7 @@
     }
   },
   "level_up_moves_metadata": {
-    "status": "Pilotumfang – erste 10 Datenbankeinträge vollständig ergänzt",
+    "status": "Pilotumfang – erste 10 Datenbankeinträge vollständig ergänzt; Anzeige Deutsch/Japanisch",
     "game": "Pokémon Karmesin und Purpur, Generation IX (einschließlich DLC-Lernsets)",
     "coverage": {
       "species_completed": 10,
@@ -39361,10 +39219,10 @@
     "fields": {
       "level": "Level, auf dem die Attacke erlernt wird",
       "move_id": "Stabile PokéAPI-Attacken-ID",
-      "name": "Offizieller deutscher und englischer Attackenname",
-      "type": "Attackentyp auf Deutsch und Englisch",
+      "name": "Offizieller deutscher und japanischer Attackenname (Japanisch als Zweitbeschriftung)",
+      "type": "Attackentyp ausschließlich auf Deutsch",
       "power": "Stärke; null bei Status-Attacken ohne Basisstärke",
-      "pp": "AP (Power Points)"
+      "pp": "AP"
     },
     "sources": [
       {
@@ -39398,10 +39256,10 @@
         ]
       },
       {
-        "name": "PokéAPI – move_names.csv, moves.csv, type_names.csv und types.csv",
+        "name": "PokéAPI – move_names.csv (deutsche und japanische Attackennamen; Japanisch language_id 1, Deutsch language_id 6)",
         "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
       }
     ],
-    "verification": "Level, Typ und Stärke anhand der Karmesin/Purpur-Lernsets geprüft; deutsche Namen, Attacken-IDs und AP anhand der PokéAPI-Daten abgeglichen."
+    "verification": "Level, Typ, Stärke und AP anhand der Karmesin/Purpur-Lernsets geprüft; deutsche und japanische Attackennamen sowie Attacken-IDs anhand der PokéAPI-Daten abgeglichen. Alle 58 verwendeten Attacken-IDs besitzen einen japanischen Namen."
   }
 }
