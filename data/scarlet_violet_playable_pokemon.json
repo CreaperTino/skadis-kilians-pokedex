@@ -39368,12 +39368,34 @@
     },
     "sources": [
       {
-        "name": "Bulbapedia – Scarlet/Violet Generation IX Level-up Learnsets",
-        "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_level-up_learnset"
+        "name": "Bulbapedia – Level-up-Lernsets Generation IX (Karmesin/Purpur)",
+        "species_pages": [
+          "https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Ivysaur_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Charmander_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Charmeleon_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Squirtle_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Wartortle_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Blastoise_(Pok%C3%A9mon)",
+          "https://bulbapedia.bulbagarden.net/wiki/Arbo"
+        ]
       },
       {
-        "name": "Pokémon Database – Scarlet & Violet Pokédex Learnsets",
-        "url": "https://pokemondb.net/pokedex/all"
+        "name": "Pokémon Database – Scarlet & Violet Pokédex-Lernsets",
+        "species_pages": [
+          "https://pokemondb.net/pokedex/bulbasaur",
+          "https://pokemondb.net/pokedex/ivysaur",
+          "https://pokemondb.net/pokedex/venusaur",
+          "https://pokemondb.net/pokedex/charmander",
+          "https://pokemondb.net/pokedex/charmeleon",
+          "https://pokemondb.net/pokedex/charizard",
+          "https://pokemondb.net/pokedex/squirtle",
+          "https://pokemondb.net/pokedex/wartortle",
+          "https://pokemondb.net/pokedex/blastoise",
+          "https://pokemondb.net/pokedex/ekans"
+        ]
       },
       {
         "name": "PokéAPI – move_names.csv, moves.csv, type_names.csv und types.csv",
