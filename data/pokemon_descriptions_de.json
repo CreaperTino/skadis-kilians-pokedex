@@ -2103,6 +2103,306 @@
       640,
       "Viridium",
       "Einer Legende zufolge arbeitete Viridium mit Kobalium und Terrakium zusammen, um die Pokémon der Einall-Region zu beschützen."
+    ],
+    [
+      641,
+      "Boreos",
+      "Die untere Hälfte von Boreos' Körper ist von einer Energiewolke umgeben. Damit rast es mit hoher Geschwindigkeit über den Himmel."
+    ],
+    [
+      642,
+      "Voltolos",
+      "Die Stacheln an Voltolos' Schweif entladen gewaltige Blitze. Es fliegt durch die Einall-Region und lässt überall Blitze niedergehen."
+    ],
+    [
+      643,
+      "Reshiram",
+      "Dieses Legendäre Pokémon kann die Welt mit Feuer versengen. Es unterstützt Menschen, die eine Welt voller Wahrheit erschaffen wollen."
+    ],
+    [
+      644,
+      "Zekrom",
+      "Dieses Legendäre Pokémon kann die Welt mit Blitzen versengen. Es unterstützt Menschen, die eine ideale Welt erschaffen wollen."
+    ],
+    [
+      645,
+      "Demeteros",
+      "Auf Feldern, die Demeteros besucht, fallen die Ernten besonders reich aus. Deshalb wird es auch „Schutzpatron der Felder“ genannt."
+    ],
+    [
+      646,
+      "Kyurem",
+      "Dieses Legendäre Eis-Pokémon wartet auf einen Helden, der die fehlenden Teile seines Körpers mit Wahrheit oder Idealen ergänzt."
+    ],
+    [
+      647,
+      "Keldeo",
+      "Keldeo durchquert die Welt, indem es über die Oberfläche von Meeren und Flüssen läuft. Besonders gern hält es sich an schönen Uferlandschaften auf."
+    ],
+    [
+      648,
+      "Meloetta",
+      "Die Melodien, die Meloetta singt, können Pokémon, die sie hören, glücklich oder traurig stimmen."
+    ],
+    [
+      649,
+      "Genesect",
+      "Dieses urzeitliche Käfer-Pokémon wurde von Team Plasma verändert. Dabei wurde vor allem die Kanone auf seinem Rücken verbessert."
+    ],
+    [
+      650,
+      "Igamaro",
+      "Die Stacheln auf Igamaros Kopf sind normalerweise weich. Spannt es sie jedoch an, werden ihre Spitzen so hart und scharf, dass sie sogar Felsen durchbohren können."
+    ],
+    [
+      651,
+      "Igastarnish",
+      "Igastarnish verlässt sich auf seinen robusten Panzer, um Angriffe von Fressfeinden abzuwehren. Anschließend schlägt es mit seinen scharfen Stacheln zurück."
+    ],
+    [
+      652,
+      "Brigaron",
+      "Brigarons Rammattacke ist so kraftvoll, dass es damit sogar einen 50 Tonnen schweren Panzer umwerfen kann. Seine Freunde schützt es mit dem eigenen Körper."
+    ],
+    [
+      653,
+      "Fynx",
+      "Wenn Fynx einen Zweig frisst, erhält es neue Energie. Aus seinen großen Ohren strömt Luft, die heißer als 200 Grad Celsius werden kann."
+    ],
+    [
+      654,
+      "Rutena",
+      "Rutena trägt einen Zweig in seinem Schweif. Durch Reibung an seinem Fell entzündet es ihn und stürzt sich anschließend in den Kampf."
+    ],
+    [
+      655,
+      "Fennexis",
+      "Fennexis konzentriert sich auf die Flamme an der Spitze seines Zweigs. Dadurch kann es angeblich sogar einen Blick in die Zukunft werfen."
+    ],
+    [
+      656,
+      "Froxy",
+      "Froxy sondert an Brust und Rücken elastische Bläschen ab. Diese schützen seinen Körper und dämpfen die Wucht gegnerischer Angriffe."
+    ],
+    [
+      657,
+      "Amphizel",
+      "Amphizel kann mit Bläschen bedeckte Kieselsteine äußerst präzise werfen. Damit trifft es sogar leere Dosen aus großer Entfernung."
+    ],
+    [
+      658,
+      "Quajutsu",
+      "Quajutsu formt aus verdichtetem Wasser Wurfsterne. Wirbelt es sie herum und schleudert sie mit hoher Geschwindigkeit, können sie sogar Metall zerteilen."
+    ],
+    [
+      659,
+      "Scoppel",
+      "Scoppel ist ein hervorragender Gräber. Mit seinen Ohren kann es innerhalb einer Nacht einen Bau graben, der etwa zehn Meter tief ist."
+    ],
+    [
+      660,
+      "Grebbit",
+      "Grebbit gräbt mit einer Kraft, die der eines Baggers gleicht, sogar durch hartes Gestein. Beim Bau von Tunneln ist es deshalb eine große Hilfe."
+    ],
+    [
+      661,
+      "Dartiri",
+      "Die melodischen Rufe von Dartiri sind in Wirklichkeit Warnsignale. Dringt jemand in sein Revier ein, pickt es unerbittlich auf den Eindringling ein."
+    ],
+    [
+      662,
+      "Dartignis",
+      "Dartignis schleudert Glut in das Nest seiner Beute. Sobald diese erschrocken herausspringt, greift es mit seinen scharfen Krallen an."
+    ],
+    [
+      663,
+      "Fiaro",
+      "Fiaro jagt hauptsächlich andere Vogel-Pokémon. Um Gegner einzuschüchtern, lässt es Glut zwischen seinen Federn hervorsprühen."
+    ],
+    [
+      664,
+      "Purmel",
+      "Wird Purmel von Vogel-Pokémon angegriffen, versprüht es ein schwarzes Giftpulver. Bei Berührung kann dieses Pulver lähmen."
+    ],
+    [
+      665,
+      "Puponcho",
+      "Puponcho versteckt sich im Schatten dichter Büsche. Greifen Fressfeinde an, sträubt es blitzschnell die Haare auf seinem Körper, um sie abzuschrecken."
+    ],
+    [
+      666,
+      "Vivillon",
+      "Vivillon mit ganz unterschiedlichen Flügelmustern kommen überall auf der Welt vor. Wie die Muster aussehen, hängt vom Klima ihres Lebensraums ab."
+    ],
+    [
+      667,
+      "Leufeo",
+      "Junge Leufeo leben in einem Rudel. Sobald sie selbstständig jagen können, müssen sie das Rudel verlassen und ihren eigenen Weg finden."
+    ],
+    [
+      668,
+      "Pyroleo",
+      "Männliche Pyroleo wirken meistens faul. Wird das Rudel jedoch von einem starken Gegner angegriffen, beschützen sie ihre Freunde ohne Rücksicht auf sich selbst."
+    ],
+    [
+      669,
+      "Flabébé",
+      "Ohne die Kraft einer Blume ist Flabébé schutzlos. Deshalb wandert es so lange umher, bis es eine Blume mit der passenden Farbe und Form gefunden hat."
+    ],
+    [
+      670,
+      "Floette",
+      "Floette pflegt Blumen und setzt sie im Kampf als Waffen ein. Je prächtiger die Blüte ist, desto mehr Kraft steckt in ihr."
+    ],
+    [
+      671,
+      "Florges",
+      "Florges kann die Blumen kontrollieren, die es selbst heranzieht. Die Blütenstürme, die es entfesselt, sind wunderschön und zugleich überwältigend stark."
+    ],
+    [
+      672,
+      "Mähikel",
+      "Mähikel gilt als eines der ersten Pokémon, die friedlich mit Menschen zusammenlebten. Es besitzt ein besonders ruhiges und sanftes Wesen."
+    ],
+    [
+      673,
+      "Chevrumm",
+      "An der Art, wie sein Trainer seine Hörner hält, erkennt Chevrumm dessen Gefühle. Dank dieser besonderen Verbindung können beide laufen, als wären sie eins."
+    ],
+    [
+      674,
+      "Pam-Pam",
+      "Pam-Pam sucht sich ein Pandagro als Vorbild und ahmt dessen Verhalten nach. Auf diese Weise lernt es, zu kämpfen und Beute zu jagen."
+    ],
+    [
+      675,
+      "Pandagro",
+      "Pandagro wird schnell wütend und setzt seine enorme Kraft ohne zu zögern ein, um seinen Willen durchzusetzen. Besonders gern misst es sich mit Barrakiefa."
+    ],
+    [
+      676,
+      "Coiffwaff",
+      "Früher wetteiferten Adelige darum, wer seinem Coiffwaff die kunstvollste und prächtigste Frisur verpassen konnte."
+    ],
+    [
+      677,
+      "Psiau",
+      "Psiaus Gesichtsausdruck verändert sich kaum. Hinter seinem scheinbar leeren Blick verbirgt sich jedoch ein gewaltiger Kampf, mit dem es seine zerstörerischen Psycho-Kräfte unter Kontrolle hält."
+    ],
+    [
+      678,
+      "Psiaugon",
+      "Wenn Psiaugon die augenähnlichen Muster auf der Innenseite seiner Ohren zeigt, entfesselt es seine Psycho-Kräfte. Normalerweise hält es diese Muster verborgen."
+    ],
+    [
+      679,
+      "Gramokles",
+      "Die Seele, die in Gramokles wohnt, gehörte einst einem Menschen, der vor langer Zeit durch das Schwert getötet wurde, aus dem dieses Pokémon entstand."
+    ],
+    [
+      680,
+      "Duokles",
+      "Aus Gramokles entwickeln sich zwei miteinander verbundene Klingen. Reiben sie aneinander, entsteht ein metallisches Geräusch, das Gegner verunsichert."
+    ],
+    [
+      681,
+      "Durengard",
+      "In seiner Schildform nutzt Durengard seinen Stahlkörper und ein Schutzfeld aus Geisterkraft, um die Wucht gegnerischer Attacken zu verringern."
+    ],
+    [
+      682,
+      "Parfi",
+      "Ein Duftbeutel im Körper von Parfi ermöglicht es ihm, verschiedene Gerüche zu erzeugen. Was es frisst, beeinflusst dabei den Duft, den es verströmt."
+    ],
+    [
+      683,
+      "Parfinesse",
+      "Der Duft, den Parfinesse ständig aus seinem Fell verströmt, ist so intensiv, dass andere Pokémon in seiner Nähe mit der Zeit ihren Geruchssinn verlieren."
+    ],
+    [
+      684,
+      "Flauschling",
+      "Flauschling frisst jeden Tag eine Zuckermenge, die seinem eigenen Körpergewicht entspricht. Bekommt es nicht genug Zucker, wird es ausgesprochen mürrisch."
+    ],
+    [
+      685,
+      "Sabbaione",
+      "Sabbaione kann am Geruch eines Menschen erkennen, wie es ihm körperlich und seelisch geht. Diese Fähigkeit könnte eines Tages auch in der Medizin nützlich sein."
+    ],
+    [
+      686,
+      "Iscalar",
+      "Iscalar dreht sich im Kreis und lässt dabei die leuchtenden Punkte an seinem Körper aufblinken. Mit unterschiedlichen Lichtmustern verständigt es sich mit anderen."
+    ],
+    [
+      687,
+      "Calamanero",
+      "Wer in Calamaneros leuchtende Punkte blickt, gerät schnell in einen hypnotischen Zustand und lässt sich von ihm kontrollieren."
+    ],
+    [
+      688,
+      "Bithora",
+      "Finden zwei Bithora einen passenden Felsen, heften sie sich daran und leben gemeinsam auf ihm. Bei Flut arbeiten sie zusammen, um Nahrung zu sammeln."
+    ],
+    [
+      689,
+      "Thanathora",
+      "Sieben Bithora schließen sich zu einem Thanathora zusammen. Das Bithora, das den Kopf bildet, gibt den anderen, die Arme und Beine darstellen, Befehle."
+    ],
+    [
+      690,
+      "Algitt",
+      "Algitt treibt im Meer und tarnt sich zwischen schwimmendem Seetang. Kommen andere Pokémon, um den Tang zu fressen, macht Algitt stattdessen Jagd auf sie."
+    ],
+    [
+      691,
+      "Tandrak",
+      "Tandrak nutzt eine giftige Flüssigkeit, die sogar Metall zersetzen kann. Damit versenkt es Tanker, die in sein Revier eindringen."
+    ],
+    [
+      692,
+      "Scampisto",
+      "Scampistos Scheren können im Kampf abbrechen, wachsen aber wieder nach. Das Fleisch im Inneren der Scheren gilt in Galar als besondere Delikatesse."
+    ],
+    [
+      693,
+      "Wummer",
+      "Mit den Fühlern an seiner übergroßen Schere ortet Wummer seine Beute. Anschließend schießt es einen Wasserstrahl wie eine Kanonenkugel auf sie ab."
+    ],
+    [
+      694,
+      "Eguana",
+      "Wenn Eguana die Hautlappen an seinem Kopf ausbreitet, funktionieren sie wie Solarzellen. Damit erzeugt es die Energie für seine Elektro-Attacken."
+    ],
+    [
+      695,
+      "Elezard",
+      "Eine längst verschwundene Wüstenkultur verehrte diese Pokémon. Als Elezard in die Galar-Region kam, soll es deshalb auch einen Schatz mitgebracht haben."
+    ],
+    [
+      696,
+      "Balgoras",
+      "Balgoras ist ein urzeitliches Pokémon, das aus einem Fossil wiederbelebt wurde. Es ist sehr wild und zerreißt alles, was zwischen seine kräftigen Kiefer gerät."
+    ],
+    [
+      697,
+      "Monargoras",
+      "Monargoras lebte vor etwa 100 Millionen Jahren. Es besitzt die Ausstrahlung eines Königs: majestätisch, aber auch äußerst gefährlich."
+    ],
+    [
+      698,
+      "Amarino",
+      "Amarino wurde erfolgreich aus einem Fossil wiederbelebt. Früher lebte es mit Artgenossen in kalten Gebieten, in denen es nur wenige Fressfeinde gab."
+    ],
+    [
+      699,
+      "Amagarga",
+      "Amagarga wurde aus einem Fossil wiederbelebt. Angeblich erscheinen Polarlichter am Nachthimmel, wenn es seinen Ruf ausstößt."
+    ],
+    [
+      700,
+      "Feelinara",
+      "Feelinara sendet über seine bandartigen Fühler Wellen aus, die Feindseligkeit auflösen. So kann es Streit und Kämpfe verhindern."
     ]
   ],
   "schema_version": "1.1",
