@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 273,
-    "description_de_species": 239
+    "description_de_entries": 317,
+    "description_de_species": 280
   },
   "sources": [
     {
@@ -12456,7 +12456,9 @@
       "evolution_ref": {
         "species_id": 341,
         "evolution_chain_id": 174
-      }
+      },
+      "description_de": "Krebscorps kommt selbst mit stark verschmutztem Flusswasser zurecht und kann sich daran anpassen. Es besitzt einen ausgeprägten Überlebenswillen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Crawdaunt",
@@ -12499,7 +12501,9 @@
       "evolution_ref": {
         "species_id": 342,
         "evolution_chain_id": 174
-      }
+      },
+      "description_de": "Krebutack ist ein rauer Geselle, der wild mit seinen riesigen Scheren um sich schlägt. Es soll äußerst schwierig sein, es aufzuziehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Feebas",
@@ -12542,7 +12546,9 @@
       "evolution_ref": {
         "species_id": 349,
         "evolution_chain_id": 178
-      }
+      },
+      "description_de": "Obwohl Barschwa wenig attraktiv wirkt und kaum beliebt ist, besitzt es eine erstaunliche Lebenskraft. Deshalb ist es auch Gegenstand wissenschaftlicher Untersuchungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Milotic",
@@ -12585,7 +12591,9 @@
       "evolution_ref": {
         "species_id": 350,
         "evolution_chain_id": 178
-      }
+      },
+      "description_de": "Milotic hat viele Künstler zu ihren Werken inspiriert. Manche halten es sogar für das schönste aller Pokémon.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Shuppet",
@@ -12628,7 +12636,9 @@
       "evolution_ref": {
         "species_id": 353,
         "evolution_chain_id": 181
-      }
+      },
+      "description_de": "Shuppet ernährt sich von Gefühlen wie Boshaftigkeit, Eifersucht und Groll. Deshalb sind manche Menschen sogar froh, wenn es in ihrer Nähe auftaucht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Banette",
@@ -12671,7 +12681,9 @@
       "evolution_ref": {
         "species_id": 354,
         "evolution_chain_id": 181
-      }
+      },
+      "description_de": "Banette war ursprünglich ein weggeworfenes Stofftier, das von einem Geist besessen wurde. Seitdem sucht es nach der Person, die es fortgeworfen hat, um sich zu rächen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Duskull",
@@ -12714,7 +12726,9 @@
       "evolution_ref": {
         "species_id": 355,
         "evolution_chain_id": 182
-      }
+      },
+      "description_de": "Der Legende nach entführt Zwirrlicht unartige Kinder, die nicht auf ihre Eltern hören.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dusclops",
@@ -12757,7 +12771,9 @@
       "evolution_ref": {
         "species_id": 356,
         "evolution_chain_id": 182
-      }
+      },
+      "description_de": "Zwirrklops Körper ist vollständig hohl. Öffnet es sein Maul, saugt es alles in seiner Nähe ein, als wäre es ein schwarzes Loch.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tropius",
@@ -12800,7 +12816,9 @@
       "evolution_ref": {
         "species_id": 357,
         "evolution_chain_id": 183
-      }
+      },
+      "description_de": "Die Fruchtbüschel am Hals von Tropius aus Alola sind besonders süß. Sie schmecken süßer als die Früchte von Tropius aus anderen Regionen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Chimecho",
@@ -12843,7 +12861,9 @@
       "evolution_ref": {
         "species_id": 358,
         "evolution_chain_id": 184
-      }
+      },
+      "description_de": "Palimpalim lässt seinen Ruf in seinem hohlen Körper widerhallen. Wird es wütend, erzeugt sein Ruf Ultraschallwellen, die Gegner weit fortschleudern können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Snorunt",
@@ -12890,7 +12910,9 @@
       "evolution_ref": {
         "species_id": 361,
         "evolution_chain_id": 186
-      }
+      },
+      "description_de": "Man sagt, dass Schneppke starken Schneefall auslösen, wenn man sie um Mitternacht sieht. Sie ernähren sich von Schnee und Eis.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Glalie",
@@ -12937,7 +12959,9 @@
       "evolution_ref": {
         "species_id": 362,
         "evolution_chain_id": 186
-      }
+      },
+      "description_de": "Firnontors Körper besteht aus Eis, das selbst durch Feuer nicht schmilzt. Es kann die Feuchtigkeit in der Luft augenblicklich gefrieren lassen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Luvdisc",
@@ -12984,7 +13008,9 @@
       "evolution_ref": {
         "species_id": 370,
         "evolution_chain_id": 190
-      }
+      },
+      "description_de": "Früher wurde Liebiskus stark gejagt. Es hieß, wer eine seiner herzförmigen Schuppen besitze, werde seine große Liebe finden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Bagon",
@@ -13027,7 +13053,9 @@
       "evolution_ref": {
         "species_id": 371,
         "evolution_chain_id": 191
-      }
+      },
+      "description_de": "Kindwurm springt jeden Tag von Klippen, um stärker zu werden. Es hofft, eines Tages endlich fliegen zu können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Shelgon",
@@ -13070,7 +13098,9 @@
       "evolution_ref": {
         "species_id": 372,
         "evolution_chain_id": 191
-      }
+      },
+      "description_de": "Draschel schützt seinen Körper mit einer harten Schale, deren Material dem von Knochen ähnelt. Darin sammelt es Energie für seine Entwicklung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Salamence",
@@ -13113,7 +13143,9 @@
       "evolution_ref": {
         "species_id": 373,
         "evolution_chain_id": 191
-      }
+      },
+      "description_de": "Brutalanda ist ein ungewöhnliches Pokémon: Allein durch seinen unermüdlichen Wunsch zu fliegen hat es schließlich einen Körper mit Flügeln entwickelt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Beldum",
@@ -13156,7 +13188,9 @@
       "evolution_ref": {
         "species_id": 374,
         "evolution_chain_id": 192
-      }
+      },
+      "description_de": "Tanhel erzeugt an seinem Hinterteil eine magnetische Kraft, mit der es Gegner blitzschnell heranzieht. Diese werden dann von seinen scharfen Klauen aufgespießt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Metang",
@@ -13199,7 +13233,9 @@
       "evolution_ref": {
         "species_id": 375,
         "evolution_chain_id": 192
-      }
+      },
+      "description_de": "Metang entsteht, wenn sich zwei Tanhel durch ihre magnetischen Kräfte miteinander verbinden. Da es nun zwei Gehirne besitzt, ist auch seine Psycho-Kraft doppelt so stark.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Metagross",
@@ -13242,7 +13278,9 @@
       "evolution_ref": {
         "species_id": 376,
         "evolution_chain_id": 192
-      }
+      },
+      "description_de": "Bei eisigen Temperaturen werden Metagross' magnetische Kräfte noch stärker. Deshalb sind Metagross, die in verschneiten Bergen leben, besonders energiegeladen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Regirock",
@@ -13280,7 +13318,9 @@
       "evolution_ref": {
         "species_id": 377,
         "evolution_chain_id": 193
-      }
+      },
+      "description_de": "Regirocks Körper besteht vollständig aus Stein. Wenn Teile davon verwittern, setzt es neue Steine ein, um die beschädigten Stellen zu ersetzen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Regice",
@@ -13318,7 +13358,9 @@
       "evolution_ref": {
         "species_id": 378,
         "evolution_chain_id": 194
-      }
+      },
+      "description_de": "Regice kann die Luft auf bis zu minus 200 Grad Celsius abkühlen. Jedes Lebewesen, das sich ihm nähert, kann dadurch augenblicklich gefrieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Registeel",
@@ -13356,7 +13398,9 @@
       "evolution_ref": {
         "species_id": 379,
         "evolution_chain_id": 195
-      }
+      },
+      "description_de": "Registeels Körper besteht aus einem geheimnisvollen Material. Es lässt sich dehnen und zusammenziehen und ist zugleich widerstandsfähiger als jedes bekannte Metall.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Latias",
@@ -13395,7 +13439,9 @@
       "evolution_ref": {
         "species_id": 380,
         "evolution_chain_id": 196
-      }
+      },
+      "description_de": "Latias nimmt die Gefühle von Menschen sehr fein wahr. Spürt es Feindseligkeit, sträubt es sein ganzes Gefieder und stößt einen schrillen Schrei aus, um den Gegner einzuschüchtern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Latios",
@@ -13434,7 +13480,9 @@
       "evolution_ref": {
         "species_id": 381,
         "evolution_chain_id": 197
-      }
+      },
+      "description_de": "Latios kann anderen ein Bild zeigen, das es selbst gesehen oder sich vorgestellt hat. Es ist sehr intelligent und versteht die menschliche Sprache.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kyogre",
@@ -13473,7 +13521,9 @@
       "evolution_ref": {
         "species_id": 382,
         "evolution_chain_id": 198
-      }
+      },
+      "description_de": "Durch die Protomorphose entfesselt Kyogre die volle Kraft der Natur und nimmt seine ursprüngliche Gestalt an. Es kann gewaltige Stürme heraufbeschwören, durch die der Meeresspiegel steigt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Groudon",
@@ -13512,7 +13562,9 @@
       "evolution_ref": {
         "species_id": 383,
         "evolution_chain_id": 199
-      }
+      },
+      "description_de": "Groudon gilt als Verkörperung des Festlands. Legenden erzählen von seinen zahlreichen Kämpfen gegen Kyogre, bei denen beide die Kräfte der Natur für sich gewinnen wollten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Rayquaza",
@@ -13551,7 +13603,9 @@
       "evolution_ref": {
         "species_id": 384,
         "evolution_chain_id": 200
-      }
+      },
+      "description_de": "Rayquaza soll seit Hunderten Millionen Jahren leben. Einer Legende zufolge beendete es einst den gewaltigen Kampf zwischen Kyogre und Groudon.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Jirachi",
@@ -13589,7 +13643,9 @@
       "evolution_ref": {
         "species_id": 385,
         "evolution_chain_id": 201
-      }
+      },
+      "description_de": "Der Legende nach erfüllt Jirachi jeden Wunsch, der auf Zettel geschrieben wird, die an seinem Kopf befestigt sind – allerdings nur, wenn es erwacht. Spürt es Gefahr, kämpft es, ohne aufzuwachen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Deoxys",
@@ -13627,7 +13683,9 @@
       "evolution_ref": {
         "species_id": 386,
         "evolution_chain_id": 202
-      }
+      },
+      "description_de": "Deoxys entstand, als sich die DNA eines Weltraumvirus durch einen Laserstrahl plötzlich veränderte. Das kristallartige Organ auf seiner Brust scheint sein Gehirn zu sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Deoxys (Attack)",
@@ -13666,7 +13724,9 @@
       "evolution_ref": {
         "species_id": 386,
         "evolution_chain_id": 202
-      }
+      },
+      "description_de": "Deoxys entstand, als sich die DNA eines Weltraumvirus durch einen Laserstrahl plötzlich veränderte. Das kristallartige Organ auf seiner Brust scheint sein Gehirn zu sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Deoxys (Defense)",
@@ -13705,7 +13765,9 @@
       "evolution_ref": {
         "species_id": 386,
         "evolution_chain_id": 202
-      }
+      },
+      "description_de": "Deoxys entstand, als sich die DNA eines Weltraumvirus durch einen Laserstrahl plötzlich veränderte. Das kristallartige Organ auf seiner Brust scheint sein Gehirn zu sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Deoxys (Speed)",
@@ -13744,7 +13806,9 @@
       "evolution_ref": {
         "species_id": 386,
         "evolution_chain_id": 202
-      }
+      },
+      "description_de": "Deoxys entstand, als sich die DNA eines Weltraumvirus durch einen Laserstrahl plötzlich veränderte. Das kristallartige Organ auf seiner Brust scheint sein Gehirn zu sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Turtwig",
@@ -13787,7 +13851,9 @@
       "evolution_ref": {
         "species_id": 387,
         "evolution_chain_id": 203
-      }
+      },
+      "description_de": "Im Sonnenlicht findet auf Chelasts gesamtem Körper Fotosynthese statt. Der Panzer auf seinem Rücken besteht in Wirklichkeit aus verhärteter Erde.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Grotle",
@@ -13830,7 +13896,9 @@
       "evolution_ref": {
         "species_id": 388,
         "evolution_chain_id": 203
-      }
+      },
+      "description_de": "Chelcarain lebt in Wäldern in der Nähe von Gewässern. Tagsüber verlässt es den Wald, um seinen baumbewachsenen Panzer in der Sonne aufzuwärmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Torterra",
@@ -13873,7 +13941,9 @@
       "evolution_ref": {
         "species_id": 389,
         "evolution_chain_id": 203
-      }
+      },
+      "description_de": "Die Menschen der Antike glaubten, dass tief unter der Erde ein riesiges Chelterrar lebte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Chimchar",
@@ -13916,7 +13986,9 @@
       "evolution_ref": {
         "species_id": 390,
         "evolution_chain_id": 204
-      }
+      },
+      "description_de": "Das Feuer an Panflams Hinterteil wird durch Gas aus seinem Bauch genährt. Selbst Regen kann diese Flamme nicht löschen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Monferno",
@@ -13959,7 +14031,9 @@
       "evolution_ref": {
         "species_id": 391,
         "evolution_chain_id": 204
-      }
+      },
+      "description_de": "Panpyro kann die Stärke des Feuers an seinem Schweif geschickt regulieren. So hält es seine Gegner stets auf dem für es passenden Abstand.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Infernape",
@@ -14002,7 +14076,9 @@
       "evolution_ref": {
         "species_id": 392,
         "evolution_chain_id": 204
-      }
+      },
+      "description_de": "Die Flammenkrone auf Panfernos Kopf zeigt sein feuriges Wesen. In Sachen Schnelligkeit kann ihm kein Gegner das Wasser reichen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Piplup",
@@ -14045,7 +14121,9 @@
       "evolution_ref": {
         "species_id": 393,
         "evolution_chain_id": 205
-      }
+      },
+      "description_de": "Plinfa lässt sich nicht gern umsorgen. Es ist schwierig, eine enge Bindung zu ihm aufzubauen, da es nur ungern auf die Befehle seines Trainers hört.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Prinplup",
@@ -14088,7 +14166,9 @@
       "evolution_ref": {
         "species_id": 394,
         "evolution_chain_id": 205
-      }
+      },
+      "description_de": "Pliprin lebt lieber allein und hält sich von anderen fern. Offenbar glaubt jedes einzelne Pliprin, es sei das wichtigste Pokémon überhaupt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Empoleon",
@@ -14131,7 +14211,9 @@
       "evolution_ref": {
         "species_id": 395,
         "evolution_chain_id": 205
-      }
+      },
+      "description_de": "Impoleon schwimmt so schnell wie ein Düsenboot. Die Kanten seiner Flügel sind scharf genug, um treibende Eisschollen zu zerschneiden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Starly",
@@ -14178,7 +14260,9 @@
       "evolution_ref": {
         "species_id": 396,
         "evolution_chain_id": 206
-      }
+      },
+      "description_de": "Staralili treten in großen Schwärmen auf. Obwohl sie klein sind, schlagen sie mit erstaunlich kräftigen Flügeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Staravia",
@@ -14225,7 +14309,9 @@
       "evolution_ref": {
         "species_id": 397,
         "evolution_chain_id": 206
-      }
+      },
+      "description_de": "Staravia leben in riesigen Schwärmen. Zwischen den verschiedenen Gruppen kommt es allerdings häufig zu heftigen Auseinandersetzungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Staraptor",
@@ -14272,7 +14358,9 @@
       "evolution_ref": {
         "species_id": 398,
         "evolution_chain_id": 206
-      }
+      },
+      "description_de": "Die Muskeln in Staraptors Flügeln und Beinen sind sehr kräftig. Es kann problemlos fliegen, während es ein kleines Pokémon mit seinen Krallen festhält.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kricketot",
@@ -36219,9 +36307,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 120,
-      "integrated_species": 82,
-      "integrated_entries_added": 82
+      "sidecar_entries": 180,
+      "integrated_species": 123,
+      "integrated_entries_added": 317
     }
   }
 }
