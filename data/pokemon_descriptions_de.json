@@ -2,7 +2,7 @@
   "title": "Deutsche Pokédex-Beschreibungen",
   "language": "de",
   "source": "pokemon(2).csv – englische Beschreibungsspalte",
-  "method": "Sinngemäß ins Deutsche übertragen und sprachlich angepasst; keine wortwörtliche Übersetzung.",
+  "method": "Sinngemäß ins Deutsche übertragen, idiomatisch und grammatikalisch angepasst; keine wortwörtliche Übersetzung und keine unbelegten Zusatzinformationen.",
   "entries": [
     [
       221,
@@ -303,6 +303,308 @@
       280,
       "Trasla",
       "Trasla nimmt die Gefühle von Menschen und Pokémon sehr fein wahr. Spürt es Feindseligkeit, versteckt es sich sofort."
+    ],
+    [
+      281,
+      "Kirlia",
+      "Wenn sein Trainer glücklich ist, sprüht Kirlia vor Energie. Dann tanzt es ausgelassen und dreht sich dabei immer wieder im Kreis."
+    ],
+    [
+      282,
+      "Guardevoir",
+      "Guardevoir kann die Zukunft vorhersehen. Seine Kräfte erreichen ihren Höhepunkt, wenn es seinen Trainer beschützt."
+    ],
+    [
+      283,
+      "Gehweiher",
+      "Wenn es in Gefahr gerät, sondert Gehweiher eine süße Flüssigkeit aus der Spitze seines Kopfes ab. Der daraus gewonnene Sirup schmeckt besonders gut auf Brot."
+    ],
+    [
+      284,
+      "Maskeregen",
+      "Mit den augenähnlichen Mustern auf seinen Flügeln schüchtert Maskeregen Gegner ein. Schreckt es sie damit nicht ab, flieht es geschickt mit seinen vier Flügeln."
+    ],
+    [
+      285,
+      "Knilz",
+      "Knilz lebt in feuchter Erde tief im dunklen Wald. Oft verharrt es regungslos unter abgefallenem Laub. Es ernährt sich von Kompost aus verrotteten Blättern."
+    ],
+    [
+      286,
+      "Kapilz",
+      "Kapilz nähert sich seinem Gegner mit flinken, federnden Schritten und schlägt dann mit seinen dehnbaren Armen zu. Seine Kampftechnik kann es sogar mit der von Boxern aufnehmen."
+    ],
+    [
+      287,
+      "Bummelz",
+      "Bummelz liegt täglich mehr als 20 Stunden faul herum. Weil es sich so wenig bewegt, braucht es kaum Nahrung. Seine einzige Mahlzeit am Tag besteht aus gerade einmal drei Blättern."
+    ],
+    [
+      288,
+      "Muntier",
+      "Muntier ist ständig unruhig und möchte am liebsten wild umher toben. Keine Minute stillzusitzen fällt ihm schwer. Wenn es sich nicht bewegen kann, steigt sein Stresslevel."
+    ],
+    [
+      289,
+      "Letarking",
+      "Letarking liegt den ganzen Tag herum und faulenzt. Es frisst das Gras, das es erreichen kann. Ist alles abgegrast, bewegt es sich widerwillig an eine andere Stelle."
+    ],
+    [
+      290,
+      "Nincada",
+      "Da Nincada fast sein ganzes Leben unter der Erde verbringt, ist es beinahe blind. Stattdessen orientiert es sich mit seinen Fühlern."
+    ],
+    [
+      291,
+      "Ninjask",
+      "Sein Ruf kann Kopfschmerzen verursachen, wenn man ihn zu lange hört. Ninjask bewegt sich so schnell, dass es beinahe unsichtbar wird."
+    ],
+    [
+      292,
+      "Ninjatom",
+      "Ninjatom ist ein äußerst rätselhaftes Pokémon: Auf unerklärliche Weise erscheint es in einem Pokéball, sobald sich Nincada entwickelt."
+    ],
+    [
+      293,
+      "Flurmel",
+      "Der Ruf von Flurmel erreicht eine Lautstärke von über 100 Dezibel. Wer direkt danebensteht, wenn es losschreit, hat möglicherweise den ganzen Tag Kopfschmerzen."
+    ],
+    [
+      294,
+      "Krakeelo",
+      "Krakeelos Ohren funktionieren wie Lautsprecher. Mit den Schallwellen, die es damit erzeugt, kann es sogar ein ganzes Haus wegblasen."
+    ],
+    [
+      295,
+      "Krawumms",
+      "Früher nutzten Menschen die lauten Stimmen von Krawumms, um Nachrichten zwischen weit voneinander entfernten Städten zu übermitteln."
+    ],
+    [
+      296,
+      "Makuhita",
+      "Makuhita trainiert seine Schlagtechnik, indem es immer wieder gegen Baumstämme haut. Einmal soll es sogar einen Kokowei geschlagen haben – und wurde daraufhin weit weggeschleudert."
+    ],
+    [
+      297,
+      "Hariyama",
+      "Hariyama misst sich gern mit anderen im Kräftemessen, ist dabei aber freundlich und höflich. Nach einem Kampf lobt es sogar seine Gegner für ihre Leistung."
+    ],
+    [
+      298,
+      "Azurill",
+      "Der Ball an Azurills Schweif springt wie ein Gummiball. Er enthält außerdem viele Nährstoffe, die das Pokémon zum Wachsen braucht."
+    ],
+    [
+      299,
+      "Nasgnet",
+      "Nasgnet bewegt sich pro Jahr weniger als drei Zentimeter. Gerät es jedoch in Schwierigkeiten, dreht es sich blitzschnell und bohrt sich in den Boden."
+    ],
+    [
+      300,
+      "Eneco",
+      "Eneco lässt sich leicht von allem faszinieren, was sich bewegt, und jagt solchen Dingen gern hinterher. Es verfolgt sogar seinen eigenen Schweif, bis ihm schwindelig wird."
+    ],
+    [
+      301,
+      "Enekoro",
+      "Enekoro liebt ein unabhängiges Leben und tut am liebsten, was es möchte – in seinem eigenen Tempo. Da es frisst und schläft, wann immer ihm danach ist, hat es keinen festen Tagesablauf."
+    ],
+    [
+      302,
+      "Zobiris",
+      "Zobiris ist gefürchtet. Wenn seine Edelsteinaugen unheimlich zu leuchten beginnen, heißt es, dass es Menschen die Seele stehlen könne."
+    ],
+    [
+      303,
+      "Flunkifer",
+      "Mit seinem harmlos wirkenden Gesicht wiegt Flunkifer Gegner in Sicherheit. Dann schnappt es mit seinem riesigen, unerbittlichen Kiefer zu."
+    ],
+    [
+      304,
+      "Stollunior",
+      "Stollunior frisst Eisenerz und manchmal sogar Eisenbahnschienen. Daraus bildet es die Stahlrüstung, die seinen Körper schützt."
+    ],
+    [
+      305,
+      "Stollrak",
+      "Stollrak lebt in Bergen, in denen es reichlich Quellwasser und Eisenerz gibt. Früher kam es deshalb häufig zu Konflikten zwischen diesen Pokémon und den Menschen."
+    ],
+    [
+      306,
+      "Stolloss",
+      "Stolloss besitzt ein Horn, das dicke Eisenplatten durchbohren kann. Es rammt seine Gegner mit dem Horn voran und bringt sie so zu Fall."
+    ],
+    [
+      307,
+      "Meditie",
+      "Meditie trainiert seinen Geist intensiv hoch oben in den Bergen. Doch sobald es meditiert, verliert es immer wieder die Konzentration. Deshalb scheint sein Training niemals zu enden."
+    ],
+    [
+      308,
+      "Meditalis",
+      "Durch Meditation soll Meditalis die Energie in seinem Körper steigern und seinen sechsten Sinn schärfen können. Es verbirgt seine Anwesenheit, indem es mit Feldern und Bergen zu verschmelzen scheint."
+    ],
+    [
+      309,
+      "Frizelbliz",
+      "Frizelbliz speichert statische Elektrizität in seinem Fell, um sie später abzugeben. Nähert sich ein Gewitter, sprühen Funken aus seinem Körper."
+    ],
+    [
+      310,
+      "Voltenso",
+      "Voltenso stimuliert seine Muskeln mit Elektrizität und kann sich dadurch besonders schnell bewegen. Auch Muskelkater lindert es mit Strom, sodass es sich rasch erholt."
+    ],
+    [
+      311,
+      "Plusle",
+      "Plusle feuert seine Partner stets an. Wenn ein Teammitglied im Kampf besonders gut abschneidet, erzeugt es durch elektrische Entladungen knisternde Funken, um seine Freude zu zeigen."
+    ],
+    [
+      312,
+      "Minun",
+      "Minun ist es wichtiger, seine Partner anzufeuern, als auf die eigene Sicherheit zu achten. Es entlädt die Elektrizität in seinem Körper und lässt dabei einen prächtigen Funkenregen entstehen."
+    ],
+    [
+      313,
+      "Volbeat",
+      "Sobald es dunkel wird, leuchtet Volbeat mit seinem Schweif. Durch unterschiedlich starke Lichtsignale kommuniziert es mit anderen. Vom süßen Duft von Illumise fühlt es sich besonders angezogen."
+    ],
+    [
+      314,
+      "Illumise",
+      "Illumise lockt mit einem süßen Duft ganze Schwärme von Volbeat an. Sind alle versammelt, führt es sie an und lässt sie leuchtende geometrische Muster an den Nachthimmel zeichnen."
+    ],
+    [
+      315,
+      "Roselia",
+      "Die Blüten von Roselia verströmen einen entspannenden Duft. Je kräftiger das Aroma ist, desto gesünder ist Roselia."
+    ],
+    [
+      316,
+      "Schluppuck",
+      "Fast Schluppucks gesamter Körper besteht aus seinem Magen. Deshalb kann es sogar Dinge verschlucken, die genauso groß sind wie es selbst. Eine besondere Flüssigkeit in seinem Magen verdaut nahezu alles."
+    ],
+    [
+      317,
+      "Schlukwech",
+      "Entdeckt Schlukwech Beute, verspritzt es aus seinen Poren eine äußerst giftige Flüssigkeit. Ist die Beute dadurch geschwächt, verschlingt es sie mit seinem riesigen Maul im Ganzen."
+    ],
+    [
+      318,
+      "Kanivanha",
+      "Allein greift Kanivanha nicht an – selbst dann nicht, wenn es Beute entdeckt. Es wartet, bis weitere Kanivanha dazukommen. Erst dann greifen sie gemeinsam an."
+    ],
+    [
+      319,
+      "Tohaido",
+      "Sobald Tohaido die Witterung seiner Beute aufnimmt, stößt es Wasser aus seiner hinteren Körperöffnung aus und schießt mit bis zu 120 Kilometern pro Stunde auf sein Ziel zu."
+    ],
+    [
+      320,
+      "Wailmer",
+      "Wailmer spritzt gern Wasserfontänen aus den Nasenlöchern oberhalb seiner Augen, um andere zu beeindrucken. Jeden Tag frisst es eine ganze Tonne an Lusardin."
+    ],
+    [
+      321,
+      "Wailord",
+      "Wenn Wailord aus dem Wasser springt und mit seinem gewaltigen Körper wieder auf die Wasseroberfläche kracht, kann die entstehende Druckwelle Gegner außer Gefecht setzen."
+    ],
+    [
+      322,
+      "Camaub",
+      "Camaub ist nicht besonders schlau und bemerkt oft nicht einmal, wenn es getroffen wird. Hunger hingegen erträgt es keine Sekunde. In seinem Körper brodelt Magma wie in einem Kessel."
+    ],
+    [
+      323,
+      "Camerupt",
+      "Im Körper von Camerupt befindet sich ein Vulkan. Durch ihn fließt Magma, das etwa 1.000 Grad Celsius heiß ist. Gelegentlich brechen die Höcker auf seinem Rücken aus und schleudern glühendes Magma heraus."
+    ],
+    [
+      324,
+      "Qurtel",
+      "Qurtel verbrennt Kohle in seinem Panzer, um Energie zu gewinnen. Fühlt es sich bedroht, stößt es schwarzen Ruß aus."
+    ],
+    [
+      325,
+      "Spoink",
+      "Spoink hüpft auf seinem Schweif auf und ab. Die Erschütterungen halten sein Herz am Schlagen. Deshalb darf es nicht aufhören zu springen – sonst würde sein Herz stillstehen."
+    ],
+    [
+      326,
+      "Groink",
+      "Groink verstärkt mit den schwarzen Perlen an seinem Körper seine Psycho-Kräfte, um Gegner vollständig zu kontrollieren. Wenn es diese Kräfte einsetzt, wird sein Atem schwer und schnaufend."
+    ],
+    [
+      327,
+      "Pandir",
+      "Pandir macht wackelige, unsichere Schritte und stolpert häufig. Wenn es lange läuft, wird ihm schlecht."
+    ],
+    [
+      328,
+      "Knacklion",
+      "Knacklion gräbt sich im Wüstensand eine schüsselförmige Grube mit schrägen Wänden. Fällt etwas hinein, gibt es kein Entkommen."
+    ],
+    [
+      329,
+      "Vibrava",
+      "Vibrava erzeugt Ultraschallwellen, indem es seine beiden Flügel aneinanderreibt. Diese Schallwellen können starke Kopfschmerzen verursachen."
+    ],
+    [
+      330,
+      "Libelldra",
+      "Libelldra versteckt sich im Herzen der Sandstürme, die es selbst erzeugt. Deshalb bekommen Menschen dieses Pokémon nur selten zu Gesicht."
+    ],
+    [
+      331,
+      "Tuska",
+      "Tuska lebt an trockenen Orten wie Wüsten. Mit dem starken Duft seiner Blüte lockt es Beute an. Kommt diese näher, schießt es scharfe Dornen aus seinem Körper und bringt sie damit zu Fall."
+    ],
+    [
+      332,
+      "Noktuska",
+      "Tagsüber bleibt Noktuska regungslos, damit es in der heißen Wüstensonne möglichst wenig Wasser verliert. Erst nachts, wenn die Temperaturen sinken, wird es aktiv."
+    ],
+    [
+      333,
+      "Wablu",
+      "Die watteartigen Flügel von Wablu sind voller Luft und fühlen sich deshalb besonders leicht und weich an. Wablu pflegt seine Flügel sehr sorgfältig."
+    ],
+    [
+      334,
+      "Altaria",
+      "Altaria gleitet ruhig und anmutig durch die Luft und singt dabei eine sanfte Melodie, die jeden Zuhörer verzaubern kann."
+    ],
+    [
+      335,
+      "Sengo",
+      "Die Erinnerungen an seine Kämpfe mit seinem Erzrivalen Vipitis sind in jeder Zelle von Sengos Körper verankert. Mit unglaublicher Wendigkeit weicht es Angriffen aus."
+    ],
+    [
+      336,
+      "Vipitis",
+      "Vipitis und Sengo sind seit Generationen erbitterte Rivalen. Die Narben auf seinem Körper zeugen von ihren heftigen Kämpfen. Im Kampf setzt Vipitis seinen schwertscharfen Schweif ein."
+    ],
+    [
+      337,
+      "Lunastein",
+      "Die Mondphasen scheinen Einfluss auf Lunasteins Kräfte zu haben. Besonders aktiv ist es in Nächten mit Vollmond."
+    ],
+    [
+      338,
+      "Sonnfel",
+      "Wenn Sonnfel sich um die eigene Achse dreht, strahlt es Licht aus, das dem der Sonne ähnelt und seine Gegner blendet."
+    ],
+    [
+      339,
+      "Barschwa",
+      "Barschwas schleimiger Körper ist nur schwer zu greifen. In einer bestimmten Region erzählt man sich, dass es aus hart gewordenem Schlamm entstanden sei."
+    ],
+    [
+      340,
+      "Schmerbe",
+      "Schmerbe baut sein Nest am Grund von Sümpfen. Es frisst alles, was ihm begegnet – solange es lebt, kommt es als Nahrung infrage."
     ]
-  ]
+  ],
+  "schema_version": "1.1",
+  "entry_format": "[Nationaldex-Nummer, deutscher Pokémon-Name, kindgerechte deutsche Beschreibung]"
 }
