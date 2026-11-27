@@ -1601,15 +1601,14 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "held_item": {
               "name_de": "King-Stein"
             },
             "description": "Tausch; mit getragenem Item King-Stein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -1669,12 +1668,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -1734,12 +1732,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -1914,12 +1911,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -2401,12 +2397,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -2442,12 +2437,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Metallmantel",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Metallmantel"
             },
@@ -2916,12 +2910,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Schützer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Schützer"
             },
@@ -3117,15 +3110,14 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "held_item": {
               "name_de": "Drachenschuppe"
             },
             "description": "Tausch; mit getragenem Item Drachenschuppe",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -3443,12 +3435,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Stromisierer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Stromisierer"
             },
@@ -3511,12 +3502,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Magmaisierer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Magmaisierer"
             },
@@ -3948,12 +3938,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Upgrade",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Upgrade"
             },
@@ -3967,12 +3956,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Dubiosdisc",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Dubiosdisc"
             },
@@ -8644,12 +8632,11 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "description": "Tausch; mit getragenem Item Düsterumhang",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Düsterumhang"
             },
@@ -8902,15 +8889,14 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "ruby-sapphire",
-            "version_group_id": 5,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "held_item": {
               "name_de": "Abysszahn"
             },
             "description": "Tausch; mit getragenem Item Abysszahn",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -8921,15 +8907,14 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "ruby-sapphire",
-            "version_group_id": 5,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "held_item": {
               "name_de": "Abyssschuppe"
             },
             "description": "Tausch; mit getragenem Item Abyssschuppe",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -24697,9 +24682,10 @@
       "193→469: Levelaufstieg; kennt Antik-Kraft",
       "108→463: Levelaufstieg; kennt Walzer",
       "438→185: Levelaufstieg; kennt Mimikry",
-      "349→350: Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit"
+      "349→350: Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit",
+      "Weitere Tauschreihen mit PokémonDB abgeglichen und für Karmesin/Purpur als Tauschbedingungen erfasst: Kadabra, Maschock, Georok, Alpollo, Onix, Quaputzi, Rizeros, Seemon, Elektek, Magmar, Porygon, Porygon2, Zwirrklop und Perlu."
     ],
-    "remaining_unverified_edges": 545,
+    "remaining_unverified_edges": 530,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen.",
     "last_audit_batch": "Abgleich der ersten Generationen und zahlreicher Sonderbedingungen anhand der vollständigen PokémonDB-Evolutionsübersicht."
