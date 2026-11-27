@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 409,
-    "description_de_species": 362
+    "description_de_entries": 445,
+    "description_de_species": 393
   },
   "sources": [
     {
@@ -18528,7 +18528,9 @@
       "evolution_ref": {
         "species_id": 522,
         "evolution_chain_id": 267
-      }
+      },
+      "description_de": "Wenn Gewitterwolken den Himmel verdunkeln, taucht Elezeba auf. Mit seiner Mähne fängt es Blitze ein und speichert die elektrische Energie.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zebstrika",
@@ -18571,7 +18573,9 @@
       "evolution_ref": {
         "species_id": 523,
         "evolution_chain_id": 267
-      }
+      },
+      "description_de": "Dieses temperamentvolle Pokémon schießt Blitze aus seiner Mähne in alle Richtungen, wenn es ungestüm umherläuft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Drilbur",
@@ -18614,7 +18618,9 @@
       "evolution_ref": {
         "species_id": 529,
         "evolution_chain_id": 270
-      }
+      },
+      "description_de": "Rotomurf legt seine Krallen aneinander und dreht sich blitzschnell um die eigene Achse. So wirbelt es auf seine Beute zu.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Excadrill",
@@ -18657,7 +18663,9 @@
       "evolution_ref": {
         "species_id": 530,
         "evolution_chain_id": 270
-      }
+      },
+      "description_de": "Manche Tunnel, die wie natürliche Höhlen aussehen, wurden in Wirklichkeit von Stalobor gegraben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Timburr",
@@ -18700,7 +18708,9 @@
       "evolution_ref": {
         "species_id": 532,
         "evolution_chain_id": 272
-      }
+      },
+      "description_de": "Praktibalk hilft liebend gern bei Bauarbeiten. Muss die Arbeit wegen Regen pausieren, wird es so ungeduldig, dass es wütend mit seinem Balken herumwirft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Gurdurr",
@@ -18743,7 +18753,9 @@
       "evolution_ref": {
         "species_id": 533,
         "evolution_chain_id": 272
-      }
+      },
+      "description_de": "Strepoli zeigt gern seine Muskeln und misst sich mit Machomei und anderen Strepoli. Kann es mit ihnen nicht mithalten, zieht es sich eine Weile zurück.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Conkeldurr",
@@ -18786,7 +18798,9 @@
       "evolution_ref": {
         "species_id": 534,
         "evolution_chain_id": 272
-      }
+      },
+      "description_de": "Der Beton, den Meistagrif mischt, ist deutlich widerstandsfähiger als gewöhnlicher Beton – obwohl beide aus denselben Bestandteilen bestehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sewaddle",
@@ -18829,7 +18843,9 @@
       "evolution_ref": {
         "species_id": 540,
         "evolution_chain_id": 276
-      }
+      },
+      "description_de": "Waumboll fertigt seine Kleidung selbst: Es zerkaut Blätter und näht sie mit klebrigen Fäden zusammen, die es aus seinem Mund spinnt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Swadloon",
@@ -18872,7 +18888,9 @@
       "evolution_ref": {
         "species_id": 541,
         "evolution_chain_id": 276
-      }
+      },
+      "description_de": "Folikon ernährt sich von den Nährstoffen, die aus herabgefallenem Laub entstehen. Deshalb gedeihen Pflanzen in Wäldern, in denen es lebt, besonders gut.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Leavanny",
@@ -18915,7 +18933,9 @@
       "evolution_ref": {
         "species_id": 542,
         "evolution_chain_id": 276
-      }
+      },
+      "description_de": "Findet Matrifol ein kleines Pokémon, fertigt es ihm aus Blättern ein Kleidungsstück. Dafür verwendet es klebrige Seide, die es aus seinem Mund spinnt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cottonee",
@@ -18958,7 +18978,9 @@
       "evolution_ref": {
         "species_id": 546,
         "evolution_chain_id": 278
-      }
+      },
+      "description_de": "Wattzapf schießt Baumwolle aus seinem Körper, um sich zu schützen. Wird es von einem Orkan erfasst, kann es bis ans andere Ende der Welt geweht werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Whimsicott",
@@ -19001,7 +19023,9 @@
       "evolution_ref": {
         "species_id": 547,
         "evolution_chain_id": 278
-      }
+      },
+      "description_de": "Elfun verteilt aus Spaß überall Baumwolle. Wird es nass, wird die Baumwolle so schwer, dass es sich nicht mehr bewegen kann und sich seinen Streichen stellen muss.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Petilil",
@@ -19048,7 +19072,9 @@
       "evolution_ref": {
         "species_id": 548,
         "evolution_chain_id": 279
-      }
+      },
+      "description_de": "Lilminip hält sich bevorzugt in der Nähe von sauberem Wasser auf. Kocht man die Blätter auf seinem Kopf aus, entsteht eine Flüssigkeit, die manchmal als Insektenmittel verwendet wird.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hisuian Lilligant",
@@ -19086,7 +19112,9 @@
       "evolution_ref": {
         "species_id": 549,
         "evolution_chain_id": 279
-      }
+      },
+      "description_de": "Selbst erfahrene Gärtnerinnen und Gärtner haben angeblich Schwierigkeiten, die Blüte auf Dressellas Kopf zum Erblühen zu bringen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Lilligant",
@@ -19133,7 +19161,9 @@
       "evolution_ref": {
         "species_id": 549,
         "evolution_chain_id": 279
-      }
+      },
+      "description_de": "Selbst erfahrene Gärtnerinnen und Gärtner haben angeblich Schwierigkeiten, die Blüte auf Dressellas Kopf zum Erblühen zu bringen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Basculin",
@@ -19180,7 +19210,9 @@
       "evolution_ref": {
         "species_id": 550,
         "evolution_chain_id": 280
-      }
+      },
+      "description_de": "Angler schätzen den kräftigen Widerstand, den Barschuft an der Angel leistet. Es gibt immer reichlich Nachschub – manche Menschen setzen die gefangenen Pokémon sogar unerlaubt in Seen aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Basculin (Blue Striped)",
@@ -19219,7 +19251,9 @@
       "evolution_ref": {
         "species_id": 550,
         "evolution_chain_id": 280
-      }
+      },
+      "description_de": "Angler schätzen den kräftigen Widerstand, den Barschuft an der Angel leistet. Es gibt immer reichlich Nachschub – manche Menschen setzen die gefangenen Pokémon sogar unerlaubt in Seen aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Basculin (White Striped)",
@@ -19258,7 +19292,9 @@
       "evolution_ref": {
         "species_id": 550,
         "evolution_chain_id": 280
-      }
+      },
+      "description_de": "Angler schätzen den kräftigen Widerstand, den Barschuft an der Angel leistet. Es gibt immer reichlich Nachschub – manche Menschen setzen die gefangenen Pokémon sogar unerlaubt in Seen aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sandile",
@@ -19305,7 +19341,9 @@
       "evolution_ref": {
         "species_id": 551,
         "evolution_chain_id": 281
-      }
+      },
+      "description_de": "In der Wüste wird es nachts kalt. Sobald die Sonne untergeht, gräbt sich Ganovil deshalb tief in den Sand ein und schläft dort bis zum Sonnenaufgang.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Krokorok",
@@ -19352,7 +19390,9 @@
       "evolution_ref": {
         "species_id": 552,
         "evolution_chain_id": 281
-      }
+      },
+      "description_de": "Rokkaiman besitzt besondere Augen, mit denen es selbst im Dunkeln gut sehen kann. So findet es sich auch bei nächtlichen Jagden problemlos zurecht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Krookodile",
@@ -19399,7 +19439,9 @@
       "evolution_ref": {
         "species_id": 553,
         "evolution_chain_id": 281
-      }
+      },
+      "description_de": "Rabigator wird auch „Tyrann der Wüste“ genannt. Mit seinem gewaltigen Kiefer kann es selbst dicke Eisenplatten mühelos durchbeißen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Scraggy",
@@ -19442,7 +19484,9 @@
       "evolution_ref": {
         "species_id": 559,
         "evolution_chain_id": 285
-      }
+      },
+      "description_de": "Wenn Zurrokex dir direkt in die Augen sieht, solltest du aufpassen: Dieses freche Pokémon teilt ohne Vorwarnung kräftige Kopfstöße aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Scrafty",
@@ -19485,7 +19529,9 @@
       "evolution_ref": {
         "species_id": 560,
         "evolution_chain_id": 285
-      }
+      },
+      "description_de": "Irokex' Tritte wirken manchmal lustlos, besitzen aber genug Kraft, um sogar die Betonpfeiler von Meistagrif zu zertrümmern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hisuian Zorua",
@@ -19523,7 +19569,9 @@
       "evolution_ref": {
         "species_id": 570,
         "evolution_chain_id": 291
-      }
+      },
+      "description_de": "Zorua ist sehr scheu. Vermutlich hat gerade diese Eigenschaft dazu geführt, dass es die Gestalt anderer Lebewesen annehmen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zorua",
@@ -19566,7 +19614,9 @@
       "evolution_ref": {
         "species_id": 570,
         "evolution_chain_id": 291
-      }
+      },
+      "description_de": "Zorua ist sehr scheu. Vermutlich hat gerade diese Eigenschaft dazu geführt, dass es die Gestalt anderer Lebewesen annehmen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hisuian Zoroark",
@@ -19604,7 +19654,9 @@
       "evolution_ref": {
         "species_id": 571,
         "evolution_chain_id": 291
-      }
+      },
+      "description_de": "Zoroark kümmert sich sehr um andere seiner Art. Um sein Versteck und sein Rudel zu schützen, erschafft es schreckliche Illusionen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zoroark",
@@ -19647,7 +19699,9 @@
       "evolution_ref": {
         "species_id": 571,
         "evolution_chain_id": 291
-      }
+      },
+      "description_de": "Zoroark kümmert sich sehr um andere seiner Art. Um sein Versteck und sein Rudel zu schützen, erschafft es schreckliche Illusionen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Minccino",
@@ -19690,7 +19744,9 @@
       "evolution_ref": {
         "species_id": 572,
         "evolution_chain_id": 292
-      }
+      },
+      "description_de": "Minccino wischt Schmutz mit seinem Schweif weg und kann dadurch sogar beim Putzen helfen. Sein übertriebener Ordnungssinn macht das Saubermachen manchmal allerdings komplizierter.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cinccino",
@@ -19733,7 +19789,9 @@
       "evolution_ref": {
         "species_id": 573,
         "evolution_chain_id": 292
-      }
+      },
+      "description_de": "Chillabells Körper sondert ein Öl ab, mit dem es sein Nest überzieht. Die Schicht schützt vor Staub – und Chillabell duldet nicht einmal ein einziges Staubkorn.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Gothita",
@@ -19780,7 +19838,9 @@
       "evolution_ref": {
         "species_id": 574,
         "evolution_chain_id": 293
-      }
+      },
+      "description_de": "Obwohl Mollimorba noch sehr jung ist, steckt in seinen bandartigen Fühlern bereits Psycho-Kraft. Manchmal setzt es sie sogar im Kampf ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Gothorita",
@@ -19827,7 +19887,9 @@
       "evolution_ref": {
         "species_id": 575,
         "evolution_chain_id": 293
-      }
+      },
+      "description_de": "Man erzählt sich, dass Hypnomorba Kinder entführt, die unter dem Sternenhimmel schlafen. Deshalb wird es auch „Hexe der Bestrafung“ genannt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Gothitelle",
@@ -19874,7 +19936,9 @@
       "evolution_ref": {
         "species_id": 576,
         "evolution_chain_id": 293
-      }
+      },
+      "description_de": "Morbitesse besitzt gewaltige Psycho-Kräfte, meidet aber Streit. Anhand der Bewegungen der Sterne kann es angeblich sogar die Zukunft vorhersagen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Solosis",
@@ -19917,7 +19981,9 @@
       "evolution_ref": {
         "species_id": 577,
         "evolution_chain_id": 294
-      }
+      },
+      "description_de": "Monozyto verständigt sich mit anderen durch Gedankenübertragung. Sein Körper ist von einer Flüssigkeit umgeben, die bei einem heftigen Schlag auslaufen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Duosion",
@@ -19960,7 +20026,9 @@
       "evolution_ref": {
         "species_id": 578,
         "evolution_chain_id": 294
-      }
+      },
+      "description_de": "Mitodos' Psycho-Kräfte sollen eine Reichweite von mehr als einem Kilometer haben. Dafür müssen sich seine beiden Gehirne allerdings einig sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Reuniclus",
@@ -20003,7 +20071,9 @@
       "evolution_ref": {
         "species_id": 579,
         "evolution_chain_id": 294
-      }
+      },
+      "description_de": "Obwohl Zytomega seine Psycho-Kräfte im Kampf einsetzen könnte, schwingt es lieber seine kräftigen Arme und schlägt Gegner damit in die Flucht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Ducklett",
@@ -20046,7 +20116,9 @@
       "evolution_ref": {
         "species_id": 580,
         "evolution_chain_id": 295
-      }
+      },
+      "description_de": "Wird Piccolente angegriffen, schlägt es mit seinen Federn Wasser auf und nutzt die entstehende Gischt, um unbemerkt zu entkommen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Swanna",
@@ -36491,9 +36563,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 300,
-      "integrated_species": 205,
-      "integrated_entries_added": 409
+      "sidecar_entries": 360,
+      "integrated_species": 236,
+      "integrated_entries_added": 445
     }
   }
 }
