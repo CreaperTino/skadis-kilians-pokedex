@@ -124,6 +124,12 @@ def main():
     pokemon_type_rows = defaultdict(list)
     for r in csv_rows("pokemon_types.csv"):
         pokemon_type_rows[int(r["pokemon_id"])].append(int(r["type_id"]))
+    # pokemon_types.csv uses pokemon_id, not species_id. Resolve the
+    # default (ordinary) form explicitly before looking up a species' type.
+    default_pokemon_id = {
+        int(r["species_id"]): int(r["id"])
+        for r in csv_rows("pokemon.csv") if r["is_default"] == "1"
+    }
 
     # Fortelle's Scarlet/Violet 3.0.0 game-specific learnsets.
     levelup = parse_learnset(fetch(FORT + "levelup.txt"))
@@ -198,8 +204,10 @@ def main():
         for did, label in [(31, "Paldea"), (32, "Kitakami"), (33, "Blaubeer-Akademie")]:
             if did in dex_map[sid]:
                 dex_numbers.append(f"{label} #{dex_map[sid][did]:03d}")
-        # PokeAPI default species/pokemon id mapping is adequate for base species.
-        types = [german_types.get(t, f"Typ {t}") for t in pokemon_type_rows.get(sid, [])]
+        # Regional dex entries refer to species; types belong to the default
+        # Pokemon form ID in PokeAPI.
+        pokemon_id = default_pokemon_id.get(sid)
+        types = [german_types.get(t, f"Typ {t}") for t in pokemon_type_rows.get(pokemon_id, [])]
         story.append(Paragraph(f"{index:03d} · {de} / {en}", styles["DexTitle"]))
         story.append(Paragraph("Pokédex: " + " · ".join(dex_numbers), styles["Small"]))
         story.append(Paragraph("Typ: " + (" / ".join(types) if types else "nicht verfügbar"), styles["Small"]))
