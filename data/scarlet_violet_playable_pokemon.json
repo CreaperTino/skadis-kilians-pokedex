@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 626,
-    "description_de_species": 552
+    "description_de_entries": 668,
+    "description_de_species": 591
   },
   "sources": [
     {
@@ -28301,7 +28301,9 @@
       "evolution_ref": {
         "species_id": 821,
         "evolution_chain_id": 434
-      }
+      },
+      "description_de": "Meikro stellt sich mutig jedem Gegner, ganz gleich, wie stark dieser ist. Jeder Kampf macht es ein wenig stärker – sogar eine Niederlage bringt ihm Erfahrung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Corvisquire",
@@ -28344,7 +28346,9 @@
       "evolution_ref": {
         "species_id": 822,
         "evolution_chain_id": 434
-      }
+      },
+      "description_de": "Kranoviz ist klug genug, im Kampf Werkzeuge einzusetzen. Es wurde schon dabei beobachtet, wie es Steine auf Gegner schleudert oder sie mit Seilen fesselt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Corviknight",
@@ -28387,7 +28391,9 @@
       "evolution_ref": {
         "species_id": 823,
         "evolution_chain_id": 434
-      }
+      },
+      "description_de": "Krarmor beherrscht den Himmel über Galar. Der schwarze Glanz seines stählernen Körpers kann jedem Gegner Angst einjagen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Chewtle",
@@ -28434,7 +28440,9 @@
       "evolution_ref": {
         "species_id": 833,
         "evolution_chain_id": 439
-      }
+      },
+      "description_de": "Offenbar juckt Kamehaps das Zahnfleisch beim Zahnen so sehr, dass es mit seinen Kiefern nach allem schnappt, was vor ihm auftaucht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Drednaw",
@@ -28481,7 +28489,9 @@
       "evolution_ref": {
         "species_id": 834,
         "evolution_chain_id": 439
-      }
+      },
+      "description_de": "Kamalm ist äußerst aggressiv. Mit seinen Kiefern kann es sogar Stahlstangen durchtrennen und damit unglückliche Beutetiere packen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Rolycoly",
@@ -28524,7 +28534,9 @@
       "evolution_ref": {
         "species_id": 837,
         "evolution_chain_id": 441
-      }
+      },
+      "description_de": "Der Körper von Klonkett besteht größtenteils aus demselben Material wie Kohle. Dieses Pokémon wurde vor etwa 400 Jahren erstmals in einem Kohlebergwerk entdeckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Carkol",
@@ -28567,7 +28579,9 @@
       "evolution_ref": {
         "species_id": 838,
         "evolution_chain_id": 441
-      }
+      },
+      "description_de": "Wagong bildet Kohle in seinem Körper. Früher half die Kohle, die es verlor, den Menschen in Galar beim Heizen und Leben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Coalossal",
@@ -28610,7 +28624,9 @@
       "evolution_ref": {
         "species_id": 839,
         "evolution_chain_id": 441
-      }
+      },
+      "description_de": "Normalerweise ist Montecarbo friedlich. Werden jedoch Bergwerke verwüstet, gerät es in Wut und verbrennt die Schuldigen mit Flammen, die bis zu 1.500 Grad Celsius heiß werden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Applin",
@@ -28657,7 +28673,9 @@
       "evolution_ref": {
         "species_id": 840,
         "evolution_chain_id": 442
-      }
+      },
+      "description_de": "Knapfel verbringt sein ganzes Leben in einem Apfel. Vor seinen natürlichen Feinden, den Vogel-Pokémon, versteckt es sich, indem es sich als gewöhnlicher Apfel tarnt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Flapple",
@@ -28704,7 +28722,9 @@
       "evolution_ref": {
         "species_id": 841,
         "evolution_chain_id": 442
-      }
+      },
+      "description_de": "Drapfel entwickelt sich, nachdem es einen sauren Apfel gefressen hat. In seinen Wangen speichert es eine Säure, die sogar Verätzungen verursachen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Appletun",
@@ -28751,7 +28771,9 @@
       "evolution_ref": {
         "species_id": 842,
         "evolution_chain_id": 442
-      }
+      },
+      "description_de": "Schlapfel entwickelt sich, nachdem es einen süßen Apfel gefressen hat. Sein Körper verströmt einen süßlichen Duft, der die Käfer-Pokémon anlockt, von denen es sich ernährt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Silicobra",
@@ -28794,7 +28816,9 @@
       "evolution_ref": {
         "species_id": 843,
         "evolution_chain_id": 443
-      }
+      },
+      "description_de": "Beim Graben verschluckt Salanga Sand und speichert ihn in einem Beutel an seinem Hals. Darin kann es mehr als acht Kilogramm Sand aufbewahren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sandaconda",
@@ -28837,7 +28861,9 @@
       "evolution_ref": {
         "species_id": 844,
         "evolution_chain_id": 443
-      }
+      },
+      "description_de": "Wenn Sanaconda seinen Körper zusammenzieht, schießt es mehr als hundert Kilogramm Sand aus seinen Nasenlöchern. Geht ihm der Sand aus, wird es niedergeschlagen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cramorant",
@@ -28880,7 +28906,9 @@
       "evolution_ref": {
         "species_id": 845,
         "evolution_chain_id": 444
-      }
+      },
+      "description_de": "Urgl ist so stark, dass es manche Gegner mit einem einzigen Treffer besiegen kann. Mitten im Kampf vergisst es allerdings manchmal, gegen wen es gerade kämpft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Arrokuda",
@@ -28927,7 +28955,9 @@
       "evolution_ref": {
         "species_id": 846,
         "evolution_chain_id": 445
-      }
+      },
+      "description_de": "Sobald Pikuda eine Bewegung in seiner Umgebung bemerkt, schießt es sofort darauf zu und greift mit seinem spitz zulaufenden Kiefer an. Auf diesen ist es besonders stolz.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Barraskewda",
@@ -28974,7 +29004,9 @@
       "evolution_ref": {
         "species_id": 847,
         "evolution_chain_id": 445
-      }
+      },
+      "description_de": "Barrakiefas Kiefer ist spitz wie ein Speer und hart wie Stahl. Angeblich soll sein Fleisch außerdem überraschend gut schmecken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Toxel",
@@ -29017,7 +29049,9 @@
       "evolution_ref": {
         "species_id": 848,
         "evolution_chain_id": 446
-      }
+      },
+      "description_de": "Toxel speichert Gift in einer Giftdrüse und gibt es über seine Haut ab. Wer es berührt, spürt anschließend ein Kribbeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Toxtricity",
@@ -29060,7 +29094,9 @@
       "evolution_ref": {
         "species_id": 849,
         "evolution_chain_id": 446
-      }
+      },
+      "description_de": "Riffex kann Strom mit einer Spannung von 15.000 Volt erzeugen. Es blickt auf alle herab, die es herausfordern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Toxtricity (Low Key)",
@@ -29099,7 +29135,9 @@
       "evolution_ref": {
         "species_id": 849,
         "evolution_chain_id": 446
-      }
+      },
+      "description_de": "Riffex kann Strom mit einer Spannung von 15.000 Volt erzeugen. Es blickt auf alle herab, die es herausfordern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sinistea",
@@ -29146,7 +29184,9 @@
       "evolution_ref": {
         "species_id": 854,
         "evolution_chain_id": 449
-      }
+      },
+      "description_de": "Der Legende nach entstand Fatalitee, als ein einsamer Geist von einer Tasse mit kaltem, übrig gebliebenem Tee Besitz ergriff.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Polteageist",
@@ -29193,7 +29233,9 @@
       "evolution_ref": {
         "species_id": 855,
         "evolution_chain_id": 449
-      }
+      },
+      "description_de": "Mortipot lebt in antiken Teekannen. Die meisten davon sind Fälschungen, doch nur selten findet man ein echtes, wertvolles Stück.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hatenna",
@@ -29240,7 +29282,9 @@
       "evolution_ref": {
         "species_id": 856,
         "evolution_chain_id": 450
-      }
+      },
+      "description_de": "Mit dem Fortsatz auf seinem Kopf nimmt Brimova die Gefühle anderer Lebewesen wahr. Wer selbst nicht ruhig ist, wird niemals sein Vertrauen gewinnen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hattrem",
@@ -29287,7 +29331,9 @@
       "evolution_ref": {
         "species_id": 857,
         "evolution_chain_id": 450
-      }
+      },
+      "description_de": "Ganz gleich, wer sich ihm nähert: Wenn jemand starke Gefühle zeigt, bringt Brimano ihn mit heftigen Schlägen zum Schweigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hatterene",
@@ -29334,7 +29380,9 @@
       "evolution_ref": {
         "species_id": 858,
         "evolution_chain_id": 450
-      }
+      },
+      "description_de": "Silembrim sendet so starke Psycho-Kräfte aus, dass andere davon Kopfschmerzen bekommen. Damit hält es neugierige Lebewesen auf Abstand.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Impidimp",
@@ -29381,7 +29429,9 @@
       "evolution_ref": {
         "species_id": 859,
         "evolution_chain_id": 451
-      }
+      },
+      "description_de": "Bähmon saugt durch seine Nase die Ausdünstungen auf, die Menschen und Pokémon bei Ärger abgeben. Von dieser negativen Energie lebt es.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Morgrem",
@@ -29428,7 +29478,9 @@
       "evolution_ref": {
         "species_id": 860,
         "evolution_chain_id": 451
-      }
+      },
+      "description_de": "Wenn Pelzebub sich auf alle viere begibt, als wolle es um Verzeihung bitten, lockt es seine Gegner in eine Falle. Dann sticht es mit seinen speerartigen Haaren zu.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Grimmsnarl",
@@ -29475,7 +29527,9 @@
       "evolution_ref": {
         "species_id": 861,
         "evolution_chain_id": 451
-      }
+      },
+      "description_de": "Olangaar wickelt seine Haare um den Körper und verstärkt damit seine Muskeln. So kann es sogar ein Machomei überwältigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Perrserker",
@@ -29513,7 +29567,9 @@
       "evolution_ref": {
         "species_id": 863,
         "evolution_chain_id": 22
-      }
+      },
+      "description_de": "Was wie ein eiserner Helm aussieht, ist in Wirklichkeit verhärtetes Fell. Mauzinger liebt den Nervenkitzel des Kampfes.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Milcery",
@@ -29556,7 +29612,9 @@
       "evolution_ref": {
         "species_id": 868,
         "evolution_chain_id": 452
-      }
+      },
+      "description_de": "Hokumil entstand aus süß duftenden Teilchen in der Luft. Sein Körper besteht vollständig aus Sahne.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Alcremie",
@@ -29599,7 +29657,9 @@
       "evolution_ref": {
         "species_id": 869,
         "evolution_chain_id": 452
-      }
+      },
+      "description_de": "Wenn Pokusan seinem Trainer vertraut, verwöhnt es ihn mit Beeren, die es mit Sahne verziert hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Falinks",
@@ -29642,7 +29702,9 @@
       "evolution_ref": {
         "species_id": 870,
         "evolution_chain_id": 453
-      }
+      },
+      "description_de": "Fünf Legios bilden die Soldaten, das sechste ist der Anführer. Seine Befehle werden ausnahmslos befolgt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Pincurchin",
@@ -29685,7 +29747,9 @@
       "evolution_ref": {
         "species_id": 871,
         "evolution_chain_id": 454
-      }
+      },
+      "description_de": "Britzigel ernährt sich von Seetang, den es mit seinen Zähnen von Felsen abkratzt. Aus den Spitzen seiner Stacheln fließt elektrischer Strom.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Snom",
@@ -29728,7 +29792,9 @@
       "evolution_ref": {
         "species_id": 872,
         "evolution_chain_id": 455
-      }
+      },
+      "description_de": "Snomnom speit Fäden aus, die von eisiger Energie durchdrungen sind. Damit befestigt es sich an Ästen und tarnt sich beim Schlafen als Eiszapfen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Frosmoth",
@@ -29771,7 +29837,9 @@
       "evolution_ref": {
         "species_id": 873,
         "evolution_chain_id": 455
-      }
+      },
+      "description_de": "Wenn Mottineva über Felder und Berge fliegt, rieseln eisige Schuppen wie Schnee von seinen Flügeln. Diese sind kälter als minus 140 Grad Celsius.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Stonjourner",
@@ -29814,7 +29882,9 @@
       "evolution_ref": {
         "species_id": 874,
         "evolution_chain_id": 456
-      }
+      },
+      "description_de": "Humanolith steht auf Wiesen und beobachtet, wie die Sonne vom höchsten Punkt des Himmels bis zum Horizont wandert. Es kann besonders kraftvolle Tritte ausführen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Eiscue",
@@ -29857,7 +29927,9 @@
       "evolution_ref": {
         "species_id": 875,
         "evolution_chain_id": 457
-      }
+      },
+      "description_de": "Kubuin wurde von Meeresströmungen aus einer eisigen Gegend hierhergetragen. Damit sein Kopf schön kalt bleibt, hält es ihn ständig von einer Eisschicht bedeckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Eiscue (Noice)",
@@ -29896,7 +29968,9 @@
       "evolution_ref": {
         "species_id": 875,
         "evolution_chain_id": 457
-      }
+      },
+      "description_de": "Kubuin wurde von Meeresströmungen aus einer eisigen Gegend hierhergetragen. Damit sein Kopf schön kalt bleibt, hält es ihn ständig von einer Eisschicht bedeckt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Indeedee",
@@ -29943,7 +30017,9 @@
       "evolution_ref": {
         "species_id": 876,
         "evolution_chain_id": 458
-      }
+      },
+      "description_de": "Servol nimmt mit den Hörnern auf seinem Kopf die Gefühle anderer wahr. Männliche Exemplare dienen ihren Bezugspersonen als Butler und kümmern sich um all ihre Bedürfnisse.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Indeedee (Female)",
@@ -29982,7 +30058,9 @@
       "evolution_ref": {
         "species_id": 876,
         "evolution_chain_id": 458
-      }
+      },
+      "description_de": "Servol nimmt mit den Hörnern auf seinem Kopf die Gefühle anderer wahr. Männliche Exemplare dienen ihren Bezugspersonen als Butler und kümmern sich um all ihre Bedürfnisse.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Morpeko",
@@ -30025,7 +30103,9 @@
       "evolution_ref": {
         "species_id": 877,
         "evolution_chain_id": 459
-      }
+      },
+      "description_de": "Morpeko knabbert ständig an den Samen, die es in seinen taschenartigen Backentaschen aufbewahrt. Damit stillt es nicht nur seinen Hunger, sondern erzeugt auch Elektrizität.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Cufant",
@@ -30068,7 +30148,9 @@
       "evolution_ref": {
         "species_id": 878,
         "evolution_chain_id": 460
-      }
+      },
+      "description_de": "Kupfanti gräbt mit seinem Rüssel im Boden. Es ist außerdem sehr stark und kann problemlos Lasten von mehr als fünf Tonnen tragen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Copperajah",
@@ -30111,7 +30193,9 @@
       "evolution_ref": {
         "species_id": 879,
         "evolution_chain_id": 460
-      }
+      },
+      "description_de": "Patinaraja kam vor langer Zeit aus einer anderen Region und arbeitete mit den Menschen zusammen. Seine grüne Haut ist wasserabweisend.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Duraludon",
@@ -36925,9 +37009,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 395,
-      "integrated_species": 552,
-      "integrated_entries_added": 626
+      "sidecar_entries": 434,
+      "integrated_species": 591,
+      "integrated_entries_added": 668
     }
   }
 }
