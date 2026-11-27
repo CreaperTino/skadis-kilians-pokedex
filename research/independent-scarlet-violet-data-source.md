@@ -124,3 +124,27 @@ Auf Nutzerwunsch werden die Namen künftig in dieser Reihenfolge direkt oben im 
 3. **Englisch** (dritte Position)
 
 Die drei Namen gehören in die Kopfzeile des jeweiligen Pokémon-Datenblatts und nicht nur in eine separate Sprachliste. Die deutsche Bezeichnung bleibt der primäre Anzeigename und Sortier-/Orientierungspunkt. Die PDF-Schriftarten müssen japanische Zeichen zuverlässig unterstützen. Für Formen und Regionalformen sind die jeweils passenden sprachlichen Bezeichnungen getrennt zu erfassen.
+
+
+## Stichproben-Audit der Pokémon-Database-Profile (27.11.2026)
+
+Die Profilseiten wurden auf typische Sonderfälle geprüft. Ergebnis: Die Seiten sind als manuelle Referenz gut geeignet, aber die Evolutionsgrafik muss stets auf die konkrete Spielgeneration eingegrenzt werden.
+
+### Geprüfte Fälle
+
+- **Nachtara / Umbreon:** Die Seite nennt die Verzweigung von Evoli zu Psiana bei hoher Freundschaft am Tag und zu Nachtara bei hoher Freundschaft in der Nacht. Sie listet daneben auch Stein-Entwicklungen und Feelinara-Bedingungen aus anderen Generationen. Für unseren Datensatz dürfen nur die in Karmesin/Purpur geltenden Bedingungen übernommen werden. Die Seite führt die Sprachformen English, Japanese und German getrennt auf.
+- **Scherox / Scizor:** Die Seite zeigt die Entwicklung von Sichlor über Tausch mit Metallmantel sowie eine zusätzliche Entwicklung zu Axantor mit Schwarzaugit. Das illustriert, warum eine bloße Kette ohne Spiel-/Formkontext unzureichend ist. Das Profil führt außerdem die lokalen Nummern für Karmesin/Purpur sowie die drei Sprachbezeichnungen.
+- **Mauzi / Meowth:** Das Profil unterscheidet Kanto-, Alola- und Galar-Form und zeigt für diese Formen separate Typ-/Datenblöcke und Lernlisten. Die Formen müssen im PDF als getrennte Datensätze geführt werden, wenn sie in Karmesin/Purpur verfügbar bzw. übertragbar sind. Das Sprachfeld der Seite nennt Deutsch, Japanisch und Englisch.
+
+### Konsequenzen für die Erfassung
+
+1. Die drei Namen werden aus der deutschen, japanischen und englischen Sprachdatenquelle übernommen; japanische Schriftzeichen müssen im PDF mit einer CJK-fähigen Schrift ausgegeben werden.
+2. Formen erhalten eigene Form-IDs und, soweit vorhanden, eigene Namen, Typen, Attacken und Verfügbarkeitskennzeichnung.
+3. Evolutionsbedingungen werden nicht pauschal aus einer generationsübergreifenden Grafik kopiert. Sie müssen für Karmesin/Purpur bestätigt werden.
+4. Attacken werden ausschließlich aus der ausdrücklich ausgewählten Scarlet/Violet-Ansicht übernommen; die direkt daneben angebotene Legends: Z-A-Ansicht ist nicht Teil dieses Projekts.
+
+### Verwendete Stichprobenprofile
+
+- https://pokemondb.net/pokedex/umbreon
+- https://pokemondb.net/pokedex/scizor
+- https://pokemondb.net/pokedex/meowth
