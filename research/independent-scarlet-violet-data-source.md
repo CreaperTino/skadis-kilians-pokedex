@@ -113,3 +113,14 @@ Die aktuelle PDF-Pipeline ist noch nicht vollständig: Sie verwendet PokeAPI fü
 
 ### Nächster fachlicher Arbeitsschritt
 Vor einer größeren Umstellung werden repräsentative Profile aus Pokémon Database manuell mit dem aktuellen Datensatz verglichen: (1) normale Level-Entwicklung, (2) Item-Entwicklung, (3) Freundschaft/Tageszeit, (4) verzweigte Entwicklung, (5) Regionalform, (6) mehrere spielrelevante Formen. Daraus wird ein verbindliches Datenmodell für Arten, Formen, Entwicklungsbedingungen und Lernmethoden abgeleitet. Erst danach wird die PDF-Pipeline umgestellt.
+
+
+## Verbindliche Kopfzeile der Pokémon-Datenblätter: drei Sprachen
+
+Auf Nutzerwunsch werden die Namen künftig in dieser Reihenfolge direkt oben im Kopf jedes Datenblatts angezeigt:
+
+1. **Deutsch** (zuerst)
+2. **Japanisch** (zweite Position, originale japanische Schriftzeichen)
+3. **Englisch** (dritte Position)
+
+Die drei Namen gehören in die Kopfzeile des jeweiligen Pokémon-Datenblatts und nicht nur in eine separate Sprachliste. Die deutsche Bezeichnung bleibt der primäre Anzeigename und Sortier-/Orientierungspunkt. Die PDF-Schriftarten müssen japanische Zeichen zuverlässig unterstützen. Für Formen und Regionalformen sind die jeweils passenden sprachlichen Bezeichnungen getrennt zu erfassen.
