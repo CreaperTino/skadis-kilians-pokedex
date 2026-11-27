@@ -483,9 +483,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -542,9 +543,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -661,9 +663,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -720,9 +723,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -997,9 +1001,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1056,9 +1061,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form über DLC-/Tauschmöglichkeiten im Blaubeer-Akademie-Kontext.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1736,9 +1742,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1795,9 +1802,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1854,9 +1862,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1913,9 +1922,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Galar-Form nicht als regulärer Wildfang in Karmesin/Purpur belegt; per HOME aus einem kompatiblen Spiel übertragbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -1972,9 +1982,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Entwicklung der Galar-Form; Galarian Slowpoke muss übertragen und außerhalb von Karmesin/Purpur entwickelt werden.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -2219,9 +2230,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -2278,9 +2290,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -2699,9 +2712,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3147,9 +3161,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Paldeanische Wasserform im Grundspiel fangbar; versionsabhängige Verfügbarkeit.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3172,9 +3187,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Paldeanische Flammenform im Grundspiel fangbar; versionsabhängige Verfügbarkeit.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3197,9 +3213,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Paldeanische Kampfform im Grundspiel fangbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3564,9 +3581,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3589,9 +3607,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Galar-Form aus einem kompatiblen Vorgängerspiel per HOME übertragen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3614,9 +3633,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Galar-Form aus einem kompatiblen Vorgängerspiel per HOME übertragen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3639,9 +3659,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3664,9 +3685,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Galar-Form aus einem kompatiblen Vorgängerspiel per HOME übertragen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -3689,9 +3711,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -4937,9 +4960,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Paldeanische Form im Grundspiel fangbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -5116,9 +5140,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Entwicklung der Galar-Form; Galarian Slowpoke muss übertragen und außerhalb von Karmesin/Purpur entwickelt werden.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -5550,9 +5575,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Hisuian Sneasel aus Pokémon-Legenden: Arceus übertragen; Entwicklung zu Snieboss ist in Karmesin/Purpur nicht regulär möglich.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -8943,9 +8969,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -8968,9 +8995,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -8993,9 +9021,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -9018,9 +9047,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -9043,9 +9073,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -9118,9 +9149,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Deoxys per HOME übertragen; Formwechsel in Karmesin/Purpur über die Formwechsel-Funktion.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -9143,9 +9175,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Deoxys per HOME übertragen; Formwechsel in Karmesin/Purpur über die Formwechsel-Funktion.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -9168,9 +9201,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Deoxys per HOME übertragen; Formwechsel in Karmesin/Purpur über die Formwechsel-Funktion.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11431,9 +11465,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Rotom im Grundspiel erhältlich; Formwechsel mit dem Rotom-Katalog.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11456,9 +11491,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Rotom im Grundspiel erhältlich; Formwechsel mit dem Rotom-Katalog.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11481,9 +11517,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Rotom im Grundspiel erhältlich; Formwechsel mit dem Rotom-Katalog.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11506,9 +11543,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Rotom im Grundspiel erhältlich; Formwechsel mit dem Rotom-Katalog.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11531,9 +11569,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Rotom im Grundspiel erhältlich; Formwechsel mit dem Rotom-Katalog.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11656,9 +11695,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Dialga per HOME übertragen; Urform mit dem passenden Formwechsel-Item.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11706,9 +11746,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Palkia per HOME übertragen; Urform mit dem passenden Formwechsel-Item.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11806,9 +11847,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Giratina per HOME übertragen; Urform mit dem passenden Formwechsel-Item.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -11956,9 +11998,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Shaymin per HOME übertragen; Formwechsel zur Zenitform mit Gracidea.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -12788,9 +12831,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Blaustreifiger Barschuft ist nicht als regulärer Fang in Karmesin/Purpur belegt; per HOME übertragbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -12813,9 +12857,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Weißstreifiger Barschuft im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14622,9 +14667,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14647,9 +14693,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Tornadus über Snackworth im DLC erhalten; Formwechsel mit Wahrspiegel.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14672,9 +14719,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14697,9 +14745,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Thundurus über Snackworth im DLC erhalten; Formwechsel mit Wahrspiegel.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14772,9 +14821,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Legendäres Pokémon über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14797,9 +14847,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Landorus über Snackworth im DLC erhalten; Formwechsel mit Wahrspiegel.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14847,9 +14898,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Kyurem über Snackworth im DLC erhalten; Formwechsel mit DNS-Keil.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14872,9 +14924,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Kyurem über Snackworth im DLC erhalten; Formwechsel mit DNS-Keil.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14922,9 +14975,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Meloetta kann im DLC Indigo-Disk an einem versteckten Ort begegnet werden.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -14947,9 +15001,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Meloetta im DLC erhalten; Formwechsel im Kampf durch Gesang.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -15242,9 +15297,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Event-exklusiv",
+        "details": "Ash-Form ist in Karmesin/Purpur nicht als dauerhaft erhältliche Form verfügbar; Datensatzform wird als Event-/Sonderform geführt.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -15737,9 +15793,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Weibliche Form im DLC-Regionaldex verfügbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -16507,9 +16564,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Event-exklusiv",
+        "details": "Hoopa ist event-exklusiv; Entfesselungsform durch Formwechsel-Item.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -17198,9 +17256,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Oricorio im Grundspiel fangbar; Formwechsel mit Nektar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -17223,9 +17282,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Oricorio im Grundspiel fangbar; Formwechsel mit Nektar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -17248,9 +17308,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Oricorio im Grundspiel fangbar; Formwechsel mit Nektar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -17401,9 +17462,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Wolwerock durch Entwicklung eines passenden Wuffels mit Tempomacher zur Dämmerungszeit.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -17426,9 +17488,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Wolwerock durch Entwicklung von Wuffels; Nachtform über Entwicklungszeit.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -18045,9 +18108,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Minior im DLC-Gebiet Blaubeer-Akademie erhältlich; Kernform entsteht im Kampf.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -18383,9 +18447,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Necrozma über Snackworth im DLC erhalten; Formwechsel mit Necrozma und Lunala.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -18408,9 +18473,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Necrozma über Snackworth im DLC erhalten; Formwechsel mit Necrozma und Solgaleo.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -19364,9 +19430,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Form wird durch Wesen des Toxel bei der Entwicklung bestimmt.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -19926,9 +19993,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Eiscue im Grundspiel fangbar; Noice-Form ist der kampfbedingte Formzustand.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -19985,9 +20053,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Weibliche Form im Grundspiel fangbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20245,9 +20314,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Zacian muss aus einem kompatiblen Spiel übertragen werden; Kronenform nur sofern Formwechsel-Item/Spielmechanik verfügbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20295,9 +20365,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Zamazenta muss aus einem kompatiblen Spiel übertragen werden; Kronenform nur sofern Formwechsel-Item/Spielmechanik verfügbar.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20345,9 +20416,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Kubfu über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20395,9 +20467,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Kubfu über Snackworth im DLC erhalten und mit Wasser- oder Unlicht-Schriftrolle entwickeln.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20495,9 +20568,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20520,9 +20594,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Über Snackworths Legenden-Begegnung im DLC Indigo-Disk.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20570,9 +20645,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Formzustand der Art Calyrex (Ice); Erwerbsweg folgt dem Grund-Pokémon. Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "medium",
+        "source": "Vererbung vom Grund-Pokémon; Formzustand nicht separat fangbar"
       }
     },
     {
@@ -20595,9 +20671,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Calyrex über Snackworth im DLC erhalten; Reiterform durch Verbindung mit Spectrier.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20705,9 +20782,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Blutmond-Ursaluna als besondere Begegnung im DLC Kitakami.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20760,9 +20838,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Weibliche Form durch Entwicklung eines weiblichen Barschuft mit weißem Streifen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20785,9 +20864,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Hisuian Sneasel in Pokémon-Legenden: Arceus entwickeln und Snieboss anschließend per HOME übertragen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -20865,9 +20945,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Enamorus per HOME übertragen; Therian-Form durch Formwechsel mit Wahrspiegel.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -21220,9 +21301,10 @@
         "form": null
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Weibliche Form durch Entwicklung eines weiblichen Ferkuli.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -22713,9 +22795,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Regulär fangbar",
+        "details": "Palafin im Grundspiel erhältlich; Heldenform wird im Kampf durch Wenden aktiviert.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -23816,9 +23899,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Wanderform aus Pokémon GO über Pokémon HOME übertragen.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24381,9 +24465,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Ogerpon im DLC Kitakami; Masken bestimmen die jeweilige Form.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24406,9 +24491,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Ogerpon im DLC Kitakami; Masken bestimmen die jeweilige Form.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24431,9 +24517,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Ogerpon im DLC Kitakami; Masken bestimmen die jeweilige Form.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24666,9 +24753,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Terapagos im DLC Indigo-Disk; Stellarform im Kampf.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24691,9 +24779,10 @@
         "form": "PokeAPI pokemon_form_names.csv"
       },
       "acquisition": {
-        "category": "Prüfung erforderlich",
-        "details": "Die Art/Form ist im Kompatibilitätsindex enthalten, der konkrete Erwerbsweg konnte anhand der ausgewerteten Quellen noch nicht eindeutig zugeordnet werden.",
-        "confidence": "unverified"
+        "category": "Über DLC erhältlich",
+        "details": "Terapagos im DLC Indigo-Disk; Terakristallform im Kampf.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
       }
     },
     {
@@ -24746,10 +24835,10 @@
     "Prüfung erforderlich"
   ],
   "acquisition_summary": {
-    "Regulär fangbar": 411,
-    "Über DLC erhältlich": 270,
-    "Nur über Pokémon HOME übertragbar": 37,
-    "Event-exklusiv": 18,
-    "Prüfung erforderlich": 90
+    "Regulär fangbar": 431,
+    "Über DLC erhältlich": 316,
+    "Nur über Pokémon HOME übertragbar": 58,
+    "Event-exklusiv": 20,
+    "Prüfung erforderlich": 1
   }
 }
