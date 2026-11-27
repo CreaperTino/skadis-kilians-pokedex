@@ -3347,9 +3347,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "scarlet-violet",
-            "version_group_id": 25,
-            "verified_in_scarlet_violet": true,
+            "version_group": "legends-arceus",
+            "version_group_id": 24,
+            "verified_in_scarlet_violet": false,
             "is_default": true,
             "trigger_item": {
               "id": 2230,
@@ -3358,7 +3358,8 @@
             "description": "Entwicklungsitem einsetzen; mit Schwarzaugit",
             "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Axantor wird nur in Pokémon-Legenden: Arceus mit Schwarzaugit entwickelt.",
             "verification_source": "Pokémon Database – Evolution chart",
-            "verification_url": "https://pokemondb.net/evolution"
+            "verification_url": "https://pokemondb.net/evolution",
+            "data_note": "Diese Entwicklung ist in Pokémon Karmesin/Purpur nicht verfügbar; die Bedingung gilt für Legenden: Arceus."
           }
         }
       ]
@@ -5792,9 +5793,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "scarlet-violet",
-            "version_group_id": 25,
-            "verified_in_scarlet_violet": true,
+            "version_group": "legends-arceus",
+            "version_group_id": 24,
+            "verified_in_scarlet_violet": false,
             "is_default": true,
             "trigger_item": {
               "id": 2231,
@@ -5804,7 +5805,8 @@
             "description": "Entwicklungsitem einsetzen; mit Torfblock; bei Vollmond",
             "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Torfblock bei Vollmond gilt nur in Pokémon-Legenden: Arceus. Blutmond-Ursaluna ist eine eigenständige Form und entwickelt sich nicht aus Ursaring.",
             "verification_source": "Pokémon Database – Evolution chart",
-            "verification_url": "https://pokemondb.net/evolution"
+            "verification_url": "https://pokemondb.net/evolution",
+            "data_note": "Diese Entwicklung ist in Pokémon Karmesin/Purpur nicht verfügbar; die Bedingung gilt für Legenden: Arceus."
           }
         }
       ]
@@ -24795,9 +24797,10 @@
       "Barschwa → Milotic: fehlerhaften zweiten Datensatz mit Meteorit entfernt; korrekt ist Tausch mit getragener Prismaschuppe. Maximaler Schönheitswert bleibt nur als ältere alternative Methode dokumentiert, nicht als Karmesin/Purpur-Weg.",
       "Weitere PokémonDB-Abgleiche für Karmesin/Purpur ergänzt: Skorgla → Skorgro (Scharfzahn nachts), Klingplim → Palimpalim (Freundschaft nachts), Wonneira → Chaneira (Ovaler Stein tags), Mantirps → Mantax (Remoraid im Team), Knospi → Roselia (Freundschaft tags), Riolu → Lucario (Freundschaft tags), Barschwa → Milotic (Prismaschuppe-Tausch), Griffel → Ambidiffel (Doppelschlag), Schlurp → Schlurplek (Walzer), Mobai → Mogelbaum (Mimikry), Rabauz → Kicklee/Nockchan/Kapoera (Angriffs-/Verteidigungsvergleich).",
       "Nincada → Ninjatom: fehlende Zusatzbedingungen ergänzt – ab Level 20, freier Teamplatz und mindestens ein Pokéball im Beutel (gleichzeitig mit der Entwicklung zu Ninjask).",
-      "Weitere in Karmesin/Purpur verfügbare Item-Entwicklungen anhand der PokémonDB-Übersicht abgeglichen und auf die aktuelle Spielgruppe gesetzt (u. a. Mond-, Blatt-, Wasser-, Sonnen-, Finster-, Leucht-, Funkel- und Donnerstein sowie die Apfel- und Kannen-Items)."
+      "Weitere in Karmesin/Purpur verfügbare Item-Entwicklungen anhand der PokémonDB-Übersicht abgeglichen und auf die aktuelle Spielgruppe gesetzt (u. a. Mond-, Blatt-, Wasser-, Sonnen-, Finster-, Leucht-, Funkel- und Donnerstein sowie die Apfel- und Kannen-Items).",
+      "Kontrollkorrektur: Axantor (Schwarzaugit) und Ursaluna (Torfblock/Vollmond) trotz vorhandener Nationaldex-Datensätze ausdrücklich nicht als in Karmesin/Purpur verfügbar markiert; beide bleiben Legenden: Arceus."
     ],
-    "remaining_unverified_edges": 495,
+    "remaining_unverified_edges": 497,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; weitere Sonderbedingungen und ein fehlerhafter Barschwa-Datensatz korrigiert, restliche Familien folgen.",
     "last_audit_batch": "PokémonDB-Übersicht: zusätzliche in Karmesin/Purpur verfügbare Item-Entwicklungen abgeglichen; regionale und nicht verfügbare Form-Sonderfälle bewusst nicht als SV-Entwicklung markiert."
