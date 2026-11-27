@@ -1606,11 +1606,12 @@
             "verified_in_scarlet_violet": false,
             "is_default": true,
             "held_item": {
-              "id": 198,
               "name_de": "King-Stein"
             },
             "description": "Tausch; mit getragenem Item King-Stein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1666,18 +1667,16 @@
           "from": 64,
           "to": 65,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 2160,
-              "name_de": "Verbindungsschnur"
-            },
-            "description": "Entwicklungsitem einsetzen; mit Verbindungsschnur",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Tausch",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1733,18 +1732,16 @@
           "from": 67,
           "to": 68,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 2160,
-              "name_de": "Verbindungsschnur"
-            },
-            "description": "Entwicklungsitem einsetzen; mit Verbindungsschnur",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Tausch",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1915,18 +1912,16 @@
           "from": 75,
           "to": 76,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 2160,
-              "name_de": "Verbindungsschnur"
-            },
-            "description": "Entwicklungsitem einsetzen; mit Verbindungsschnur",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Tausch",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2404,18 +2399,16 @@
           "from": 93,
           "to": 94,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 2160,
-              "name_de": "Verbindungsschnur"
-            },
-            "description": "Entwicklungsitem einsetzen; mit Verbindungsschnur",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Tausch",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2447,18 +2440,19 @@
           "from": 95,
           "to": 208,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 210,
+            "description": "Tausch; mit getragenem Item Metallmantel",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Metallmantel"
             },
-            "description": "Entwicklungsitem einsetzen; mit Metallmantel",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2817,7 +2811,9 @@
               "name_de": "Walzer"
             },
             "description": "Levelaufstieg; kennt Walzer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2918,18 +2914,19 @@
           "from": 112,
           "to": 464,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 298,
+            "description": "Tausch; mit getragenem Item Schützer",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Schützer"
             },
-            "description": "Entwicklungsitem einsetzen; mit Schützer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2985,8 +2982,8 @@
           "from": 440,
           "to": 113,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
@@ -2996,8 +2993,13 @@
               "name_de": "Ovaler Stein"
             },
             "time_of_day": "day",
-            "description": "Entwicklungsitem einsetzen; mit Ovaler Stein; tags",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Levelaufstieg; mit getragenem Ovalen Stein; tags",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
+              "name_de": "Ovaler Stein"
+            },
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -3040,7 +3042,9 @@
               "name_de": "Antik-Kraft"
             },
             "description": "Levelaufstieg; kennt Antik-Kraft",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -3118,11 +3122,12 @@
             "verified_in_scarlet_violet": false,
             "is_default": true,
             "held_item": {
-              "id": 212,
               "name_de": "Drachenschuppe"
             },
             "description": "Tausch; mit getragenem Item Drachenschuppe",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -3436,18 +3441,19 @@
           "from": 125,
           "to": 466,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 299,
+            "description": "Tausch; mit getragenem Item Stromisierer",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Stromisierer"
             },
-            "description": "Entwicklungsitem einsetzen; mit Stromisierer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -3503,18 +3509,19 @@
           "from": 126,
           "to": 467,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 300,
+            "description": "Tausch; mit getragenem Item Magmaisierer",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Magmaisierer"
             },
-            "description": "Entwicklungsitem einsetzen; mit Magmaisierer",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -3939,36 +3946,38 @@
           "from": 137,
           "to": 233,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 229,
+            "description": "Tausch; mit getragenem Item Upgrade",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Upgrade"
             },
-            "description": "Entwicklungsitem einsetzen; mit Upgrade",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
           "from": 233,
           "to": 474,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 301,
+            "description": "Tausch; mit getragenem Item Dubiosdisc",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Dubiosdisc"
             },
-            "description": "Entwicklungsitem einsetzen; mit Dubiosdisc",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -4918,7 +4927,9 @@
               "name_de": "Mimikry"
             },
             "description": "Levelaufstieg; kennt Mimikry",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5025,7 +5036,9 @@
               "name_de": "Doppelschlag"
             },
             "description": "Levelaufstieg; kennt Doppelschlag",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5111,7 +5124,9 @@
               "name_de": "Antik-Kraft"
             },
             "description": "Levelaufstieg; kennt Antik-Kraft",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5504,8 +5519,8 @@
           "from": 207,
           "to": 472,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "level-up",
+            "trigger_de": "Levelaufstieg",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
@@ -5515,8 +5530,13 @@
               "name_de": "Scharfzahn"
             },
             "time_of_day": "night",
-            "description": "Entwicklungsitem einsetzen; mit Scharfzahn; nachts",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Levelaufstieg; mit getragenem Scharfzahn; nachts",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
+              "name_de": "Scharfzahn"
+            },
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -6032,14 +6052,12 @@
             "is_default": true,
             "party_species": {
               "id": 223,
-              "names": {
-                "de": "Remoraid",
-                "ja": "テッポウオ",
-                "en": "Remoraid"
-              }
+              "name_de": "Remoraid"
             },
             "description": "Levelaufstieg; Remoraid im Team",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -7790,8 +7808,10 @@
             "is_default": true,
             "time_of_day": "day",
             "minimum_happiness": 160,
-            "description": "Levelaufstieg; tags; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Levelaufstieg; hohe Freundschaft; tags",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -8457,14 +8477,14 @@
           "from": 349,
           "to": 350,
           "condition": {
-            "trigger": "level-up",
-            "trigger_de": "Levelaufstieg",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "brilliant-diamond-shining-pearl",
             "version_group_id": 23,
             "verified_in_scarlet_violet": false,
             "is_default": false,
             "minimum_beauty": 170,
-            "description": "Tausch; mit getragener Prismaschuppe",
+            "description": "Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit",
             "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "alternative_conditions": [
               {
@@ -8473,7 +8493,12 @@
                 "minimum_beauty": 170,
                 "description": "Levelaufstieg mit maximaler Schönheit"
               }
-            ]
+            ],
+            "held_item": {
+              "name_de": "Prismaschuppe"
+            },
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -8617,18 +8642,19 @@
           "from": 356,
           "to": 477,
           "condition": {
-            "trigger": "use-item",
-            "trigger_de": "Entwicklungsitem einsetzen",
+            "trigger": "trade",
+            "trigger_de": "Tausch",
             "version_group": "legends-arceus",
             "version_group_id": 24,
             "verified_in_scarlet_violet": false,
             "is_default": false,
-            "trigger_item": {
-              "id": 302,
+            "description": "Tausch; mit getragenem Item Düsterumhang",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "held_item": {
               "name_de": "Düsterumhang"
             },
-            "description": "Entwicklungsitem einsetzen; mit Düsterumhang",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -8683,8 +8709,10 @@
             "is_default": true,
             "time_of_day": "night",
             "minimum_happiness": 220,
-            "description": "Levelaufstieg; nachts; Freundschaft mindestens 220",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Levelaufstieg; hohe Freundschaft; nachts",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -8879,11 +8907,12 @@
             "verified_in_scarlet_violet": false,
             "is_default": true,
             "held_item": {
-              "id": 203,
               "name_de": "Abysszahn"
             },
             "description": "Tausch; mit getragenem Item Abysszahn",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -8897,11 +8926,12 @@
             "verified_in_scarlet_violet": false,
             "is_default": true,
             "held_item": {
-              "id": 204,
               "name_de": "Abyssschuppe"
             },
             "description": "Tausch; mit getragenem Item Abyssschuppe",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -10352,8 +10382,10 @@
             "is_default": true,
             "time_of_day": "day",
             "minimum_happiness": 160,
-            "description": "Levelaufstieg; tags; Freundschaft mindestens 160",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "description": "Levelaufstieg; hohe Freundschaft; tags",
+            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -24638,10 +24670,38 @@
       "Sniebel → Snibunna: korrekt als Levelaufstieg mit getragener Scharfklaue bei Nacht erfasst.",
       "Ursaring → Ursaluna: ausdrücklich als nicht in Karmesin/Purpur ausführbare Entwicklung gekennzeichnet.",
       "Sichlor → Scherox: auf Tausch mit getragenem Metallmantel (Karmesin/Purpur) korrigiert; Axantor bleibt als nicht in Karmesin/Purpur entwickelbar markiert.",
-      "Hisui-Baldorfish → Myriador und Weißstreifen-Barschuft → Salmagnis als nur in Legenden: Arceus entwickelbar gekennzeichnet."
+      "Hisui-Baldorfish → Myriador und Weißstreifen-Barschuft → Salmagnis als nur in Legenden: Arceus entwickelbar gekennzeichnet.",
+      "64→65: Tausch",
+      "67→68: Tausch",
+      "75→76: Tausch",
+      "93→94: Tausch",
+      "95→208: Tausch + Metallmantel",
+      "61→186: Tausch + King-Stein",
+      "112→464: Tausch + Schützer",
+      "117→230: Tausch + Drachenschuppe",
+      "125→466: Tausch + Stromisierer",
+      "126→467: Tausch + Magmaisierer",
+      "137→233: Tausch + Upgrade",
+      "233→474: Tausch + Dubiosdisc",
+      "356→477: Tausch + Düsterumhang",
+      "366→367: Tausch + Abysszahn",
+      "366→368: Tausch + Abyssschuppe",
+      "207→472: Levelaufstieg; mit getragenem Scharfzahn; nachts",
+      "433→358: Levelaufstieg; hohe Freundschaft; nachts",
+      "440→113: Levelaufstieg; mit getragenem Ovalen Stein; tags",
+      "458→226: Levelaufstieg; Remoraid im Team",
+      "406→315: Levelaufstieg; hohe Freundschaft; tags",
+      "447→448: Levelaufstieg; hohe Freundschaft; tags",
+      "190→424: Levelaufstieg; kennt Doppelschlag",
+      "114→465: Levelaufstieg; kennt Antik-Kraft",
+      "193→469: Levelaufstieg; kennt Antik-Kraft",
+      "108→463: Levelaufstieg; kennt Walzer",
+      "438→185: Levelaufstieg; kennt Mimikry",
+      "349→350: Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit"
     ],
     "remaining_unverified_edges": 545,
-    "note": "Older fallback records remain explicitly unverified unless checked against a Scarlet/Violet-specific Pokédex entry or clearly applicable evolution chart. Game-inapplicable methods are retained for evolutionary-family completeness but carry game_applicability notes.",
-    "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen."
+    "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
+    "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen.",
+    "last_audit_batch": "Abgleich der ersten Generationen und zahlreicher Sonderbedingungen anhand der vollständigen PokémonDB-Evolutionsübersicht."
   }
 }
