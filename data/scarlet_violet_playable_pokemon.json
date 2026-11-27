@@ -3251,12 +3251,12 @@
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
         "de": "Meganie",
-        "ja": "メガニウム",
-        "en": "Meganium"
+        "ja": "メガニウム（メガメガニウム）",
+        "en": "Mega Meganium"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -7589,13 +7589,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Deoxys",
-        "ja": "デオキシス",
-        "en": "Deoxys"
+        "de": "Deoxys (Angriff)",
+        "ja": "デオキシス（アタックフォルム）",
+        "en": "Attack Deoxys"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -7609,13 +7609,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Deoxys",
-        "ja": "デオキシス",
-        "en": "Deoxys"
+        "de": "Deoxys (Verteidigung)",
+        "ja": "デオキシス（ディフェンスフォルム）",
+        "en": "Defense Deoxys"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -7629,13 +7629,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Deoxys",
-        "ja": "デオキシス",
-        "en": "Deoxys"
+        "de": "Deoxys (Initiative)",
+        "ja": "デオキシス（スピードフォルム）",
+        "en": "Speed Deoxys"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9532,13 +9532,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Rotom",
-        "ja": "ロトム",
-        "en": "Rotom"
+        "de": "Wirbel-Rotom",
+        "ja": "ロトム（スピンロトム）",
+        "en": "Fan Rotom"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9552,13 +9552,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Rotom",
-        "ja": "ロトム",
-        "en": "Rotom"
+        "de": "Frost-Rotom",
+        "ja": "ロトム（フロストロトム）",
+        "en": "Frost Rotom"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9572,13 +9572,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Rotom",
-        "ja": "ロトム",
-        "en": "Rotom"
+        "de": "Hitze-Rotom",
+        "ja": "ロトム（ヒートロトム）",
+        "en": "Heat Rotom"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9592,13 +9592,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Rotom",
-        "ja": "ロトム",
-        "en": "Rotom"
+        "de": "Schneid-Rotom",
+        "ja": "ロトム（カットロトム）",
+        "en": "Mow Rotom"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9612,13 +9612,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Rotom",
-        "ja": "ロトム",
-        "en": "Rotom"
+        "de": "Wasch-Rotom",
+        "ja": "ロトム（ウォッシュロトム）",
+        "en": "Wash Rotom"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9712,13 +9712,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Dialga",
-        "ja": "ディアルガ",
-        "en": "Dialga"
+        "de": "Ur-Dialga",
+        "ja": "ディアルガ（オリジンフォルム）",
+        "en": "Origin Dialga"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9752,13 +9752,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Palkia",
-        "ja": "パルキア",
-        "en": "Palkia"
+        "de": "Ur-Palkia",
+        "ja": "パルキア（オリジンフォルム）",
+        "en": "Origin Palkia"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9832,13 +9832,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Giratina",
-        "ja": "ギラティナ",
-        "en": "Giratina"
+        "de": "Ur-Giratina",
+        "ja": "ギラティナ（オリジンフォルム）",
+        "en": "Origin Giratina"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -9952,13 +9952,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Shaymin",
-        "ja": "シェイミ",
-        "en": "Shaymin"
+        "de": "Shaymin (Zenit)",
+        "ja": "シェイミ（スカイフォルム）",
+        "en": "Sky Shaymin"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -10644,13 +10644,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Barschuft",
-        "ja": "バスラオ",
-        "en": "Basculin"
+        "de": "Blauliniges Barschuft",
+        "ja": "バスラオ（あおすじのすがた）",
+        "en": "Blue-Striped Basculin"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -10664,13 +10664,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Barschuft",
-        "ja": "バスラオ",
-        "en": "Basculin"
+        "de": "Weißliniges Barschuft",
+        "ja": "バスラオ（しろすじのすがた）",
+        "en": "White-Striped Basculin"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12203,13 +12203,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Boreos",
-        "ja": "トルネロス",
-        "en": "Tornadus"
+        "de": "Boreos (Tiergeist)",
+        "ja": "トルネロス（れいじゅうフォルム）",
+        "en": "Therian Tornadus"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12243,13 +12243,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Voltolos",
-        "ja": "ボルトロス",
-        "en": "Thundurus"
+        "de": "Voltolos (Tiergeist)",
+        "ja": "ボルトロス（れいじゅうフォルム）",
+        "en": "Therian Thundurus"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12323,13 +12323,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Demeteros",
-        "ja": "ランドロス",
-        "en": "Landorus"
+        "de": "Demeteros (Tiergeist)",
+        "ja": "ランドロス（れいじゅうフォルム）",
+        "en": "Therian Landorus"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12363,13 +12363,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Kyurem",
-        "ja": "キュレム",
-        "en": "Kyurem"
+        "de": "Schwarzes Kyurem",
+        "ja": "キュレム（ブラックキュレム）",
+        "en": "Black Kyurem"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12383,13 +12383,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Kyurem",
-        "ja": "キュレム",
-        "en": "Kyurem"
+        "de": "Weißes Kyurem",
+        "ja": "キュレム（ホワイトキュレム）",
+        "en": "White Kyurem"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12443,13 +12443,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Meloetta",
-        "ja": "メロエッタ",
-        "en": "Meloetta"
+        "de": "Meloetta (Tanz)",
+        "ja": "メロエッタ（ステップフォルム）",
+        "en": "Pirouette Meloetta"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -12688,13 +12688,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Quajutsu",
-        "ja": "ゲッコウガ",
-        "en": "Greninja"
+        "de": "Ash Quajutsu",
+        "ja": "ゲッコウガ（サトシゲッコウガ）",
+        "en": "Ash’s Greninja"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -13743,13 +13743,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Hoopa",
-        "ja": "フーパ",
-        "en": "Hoopa"
+        "de": "Entfesseltes Hoopa",
+        "ja": "フーパ（ときはなたれしフーパ）",
+        "en": "Hoopa Unbound"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -14319,13 +14319,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Choreogel",
-        "ja": "オドリドリ",
-        "en": "Oricorio"
+        "de": "Choreogel (Hula)",
+        "ja": "オドリドリ（ふらふらスタイル）",
+        "en": "Pa’u Oricorio"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -14339,13 +14339,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Choreogel",
-        "ja": "オドリドリ",
-        "en": "Oricorio"
+        "de": "Choreogel (Cheerleading)",
+        "ja": "オドリドリ（ぱちぱちスタイル）",
+        "en": "Pom-pom Oricorio"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -14359,13 +14359,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Choreogel",
-        "ja": "オドリドリ",
-        "en": "Oricorio"
+        "de": "Choreogel (Buyo)",
+        "ja": "オドリドリ（まいまいスタイル）",
+        "en": "Sensu Oricorio"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -14487,13 +14487,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Wolwerock",
-        "ja": "ルガルガン",
-        "en": "Lycanroc"
+        "de": "Wolwerock (Zwielicht)",
+        "ja": "ルガルガン（たそがれのすがた）",
+        "en": "Dusk Lycanroc"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -14507,13 +14507,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Wolwerock",
-        "ja": "ルガルガン",
-        "en": "Lycanroc"
+        "de": "Wolwerock (Nacht)",
+        "ja": "ルガルガン（まよなかのすがた）",
+        "en": "Midnight Lycanroc"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -15304,13 +15304,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Necrozma",
-        "ja": "ネクロズマ",
-        "en": "Necrozma"
+        "de": "Necrozma (Morgenschwingen)",
+        "ja": "ネクロズマ（あかつきのつばさ）",
+        "en": "Dawn Necrozma"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -15324,13 +15324,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Necrozma",
-        "ja": "ネクロズマ",
-        "en": "Necrozma"
+        "de": "Necrozma (Abendmähne)",
+        "ja": "ネクロズマ（たそがれのたてがみ）",
+        "en": "Dusk Necrozma"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -16125,13 +16125,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Riffex",
-        "ja": "ストリンダー",
-        "en": "Toxtricity"
+        "de": "Riffex (Tiefform)",
+        "ja": "ストリンダー（ローなすがた）",
+        "en": "Low Key Toxtricity"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -16861,13 +16861,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Zacian",
-        "ja": "ザシアン",
-        "en": "Zacian"
+        "de": "König Zacian",
+        "ja": "ザシアン（けんのおう）",
+        "en": "Crowned Zacian"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -16901,13 +16901,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Zamazenta",
-        "ja": "ザマゼンタ",
-        "en": "Zamazenta"
+        "de": "König Zamazenta",
+        "ja": "ザマゼンタ（たてのおう）",
+        "en": "Crowned Zamazenta"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -16981,13 +16981,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Wulaosu",
-        "ja": "ウーラオス",
-        "en": "Urshifu"
+        "de": "Wulaosu (Fließend)",
+        "ja": "ウーラオス（れんげきのかた）",
+        "en": "Rapid Strike Urshifu"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -17121,13 +17121,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Coronospa",
-        "ja": "バドレックス",
-        "en": "Calyrex"
+        "de": "Coronospa (Schimmelreiter)",
+        "ja": "バドレックス（はくばじょうのすがた）",
+        "en": "Ice Calyrex"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -17141,13 +17141,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Coronospa",
-        "ja": "バドレックス",
-        "en": "Calyrex"
+        "de": "Coronospa (Rappenreiter)",
+        "ja": "バドレックス（こくばじょうのすがた）",
+        "en": "Shadow Calyrex"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -17231,13 +17231,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Ursaluna",
-        "ja": "ガチグマ",
-        "en": "Ursaluna"
+        "de": "Blutmond",
+        "ja": "ガチグマ（アカツキ）",
+        "en": "Bloodmoon Ursaluna"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -17361,13 +17361,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Cupidos",
-        "ja": "ラブトロス",
-        "en": "Enamorus"
+        "de": "Enamorus (Tiergeist)",
+        "ja": "ラブトロス（れいじゅうフォルム）",
+        "en": "Therian Enamorus"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -18905,12 +18905,12 @@
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
         "de": "Delfinator",
-        "ja": "イルカマン",
-        "en": "Palafin"
+        "ja": "イルカマン（マイティフォルム）",
+        "en": "Hero Form Palafin"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -19828,12 +19828,12 @@
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
         "de": "Gierspenst",
-        "ja": "コレクレー",
-        "en": "Gimmighoul"
+        "ja": "コレクレー（とほフォルム）",
+        "en": "Roaming Form Gimmighoul"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -20297,13 +20297,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Ogerpon",
-        "ja": "オーガポン",
-        "en": "Ogerpon"
+        "de": "Fundamentmaske",
+        "ja": "オーガポン（いしずえのめん）",
+        "en": "Cornerstone Mask Ogerpon"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -20317,13 +20317,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Ogerpon",
-        "ja": "オーガポン",
-        "en": "Ogerpon"
+        "de": "Ofenmaske",
+        "ja": "オーガポン（かまどのめん）",
+        "en": "Hearthflame Mask Ogerpon"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -20337,13 +20337,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Ogerpon",
-        "ja": "オーガポン",
-        "en": "Ogerpon"
+        "de": "Brunnenmaske",
+        "ja": "オーガポン（いどのめん）",
+        "en": "Wellspring Mask Ogerpon"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -20532,13 +20532,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Terapagos",
-        "ja": "テラパゴス",
-        "en": "Terapagos"
+        "de": "Stellarform",
+        "ja": "テラパゴス（ステラフォルム）",
+        "en": "Stellar Form Terapagos"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
@@ -20552,13 +20552,13 @@
       "regional_dex": [],
       "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
       "names": {
-        "de": "Terapagos",
-        "ja": "テラパゴス",
-        "en": "Terapagos"
+        "de": "Terakristall-Form",
+        "ja": "テラパゴス（テラスタルフォルム）",
+        "en": "Terastal Form Terapagos"
       },
       "name_source": {
         "species": "PokeAPI pokemon_species_names.csv",
-        "form": null
+        "form": "PokeAPI pokemon_form_names.csv"
       }
     },
     {
