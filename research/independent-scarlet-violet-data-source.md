@@ -220,3 +220,31 @@ Das Archiv `large_images_2.rar` wurde eingelesen und sein Inhaltsverzeichnis gep
 - Die Bilddateien sind für die Einzelporträts vorgesehen; `alt_images.rar` bleibt ausschließlich für Deckblatt-Collage und dezente Elemente im Inhaltsverzeichnis reserviert.
 
 Hinweis zur technischen Prüfung: Das Archiv-Inhaltsverzeichnis und die Dateinamen konnten geprüft werden. Die vollständige Bilddaten-Extraktion und Sichtkontrolle wird bei der eigentlichen Bildverarbeitung vorgenommen.
+
+
+## Verfügbarkeitsindex Karmesin/Purpur erfasst (27.11.2026)
+
+Ein spielbezogener Datensatz aus `Scotts-Thoughts/pokemon-data` wurde geprüft und als strukturierter Arbeitsindex in unser Repository übernommen:
+
+- Datei im Projekt: `data/scarlet_violet_playable_pokemon.json`
+- Quelle Arten/Formen: `pokedex/scarlet_violet.js`
+- Quelle Regionaldex: `regional_dex/scarlet_violet.js`
+- Erfasste kompatible Arten: **733**
+- Erfasste spielrelevante Arten-/Formeinträge: **826**
+- Regionale Dex-Einträge aus Paldea, Kitakami und Blaubeer-Akademie: **843**
+
+Der Index enthält je Eintrag den englischen Formnamen, die zugrunde liegende Art, Nationaldexnummer, Typen und – soweit passend – die Regionaldex-Zuordnung. Er ist die Arbeitsgrundlage für den Abgleich mit unseren 1.025 Pokémon-Bildern und CSV-Daten.
+
+### Wichtige Abgrenzung
+
+„Mit Karmesin/Purpur kompatibel“ bedeutet nicht automatisch „im Spiel fangbar“. Die 733 Arten umfassen auch Pokémon, die nur über Pokémon HOME oder Events ins Spiel gelangen. Die Erwerbswege sind im JSON daher ausdrücklich noch als **nicht klassifiziert** markiert. Im nächsten Schritt werden die Einträge in regulär fangbar/DLC, HOME-Transfer und Event-exklusiv unterteilt und die Sonderformen einzeln geprüft. Reine kosmetische Varianten werden nicht automatisch zu eigenen Datenblättern.
+
+Die 843 Regionaldex-Einträge sind nicht 843 unterschiedliche Arten: Arten, die in mehreren Regionaldexen vorkommen, können mehrfach gezählt werden. Die 733 Arten und 826 Formeinträge sind die getrennten Kennzahlen des Kompatibilitätsindex.
+
+### Quellen- und Qualitätsnotiz
+
+Das externe Projekt beschreibt seine Datenquellen und Gegenprüfungen im README: Lernsets/Basiswerte werden aus Bulbapedia abgeleitet und spielbezogen geprüft; andere Speziesfelder beruhen auf Spieldaten/PKHeX, Regionaldexlisten auf PokéAPI und Gegenprüfung mit Bulbapedia. Wir übernehmen hier zunächst nur den Faktenindex zu Namen/Arten/Formen/Nummern/Typen, nicht ungeprüft die gesamten Lernsets. Pokémon Database bleibt die vereinbarte erste Referenz für die manuellen Profil- und Attackenprüfungen.
+
+- https://github.com/Scotts-Thoughts/pokemon-data
+- https://github.com/Scotts-Thoughts/pokemon-data/blob/main/pokedex/scarlet_violet.js
+- https://github.com/Scotts-Thoughts/pokemon-data/blob/main/regional_dex/scarlet_violet.js
