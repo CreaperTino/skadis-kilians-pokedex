@@ -12023,12 +12023,13 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -17033,12 +17034,13 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "x-y",
-            "version_group_id": 15,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "description": "Tausch",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -25503,11 +25505,12 @@
       "Viscargot → Viscogon: Form-Entwicklung in Karmesin/Purpur bestätigt",
       "In Karmesin/Purpur vorhandene Form-Entwicklungen zusätzlich abgeglichen und bestätigt: Alola-Sandan, Alola-Vulpix, Alola-Mauzi, Alola-Kleinstein, Alola-Sleima, Galar-Mauzi, Schalellos, Sesokitz, Purmel/Puponcho (Vivillon-Muster), Flabébé/Floette, Wuffels (inkl. Tempomacher-Form) und Fatalitee (beide Kannenformen).",
       "Hokumil → Pokusan: alle 63 Zucker-/Dreh- und Formbedingungen für Karmesin/Purpur bestätigt; die Formvarianten bleiben einzeln erhalten.",
-      "Weitere in Karmesin/Purpur verfügbare Sonderbedingungen bestätigt: Pichu/Cleffa/Igglybuff/Chaneira/Mampfaxo/Azurill (Freundschaft), Wadribie (weiblich, Level 21), Folikon (Freundschaft), Psiau (Geschlecht), Iscalar (Konsole umdrehen), Mangunior (tags), Imantis (tags), Molunk (weiblich), Frubaila (Stampfer), Toxel (Natur) und Snomnom (Freundschaft nachts); außerdem Alola-Digda."
+      "Weitere in Karmesin/Purpur verfügbare Sonderbedingungen bestätigt: Pichu/Cleffa/Igglybuff/Chaneira/Mampfaxo/Azurill (Freundschaft), Wadribie (weiblich, Level 21), Folikon (Freundschaft), Psiau (Geschlecht), Iscalar (Konsole umdrehen), Mangunior (tags), Imantis (tags), Molunk (weiblich), Frubaila (Stampfer), Toxel (Natur) und Snomnom (Freundschaft nachts); außerdem Alola-Digda.",
+      "Weitere Tausch-Entwicklungen in Karmesin/Purpur bestätigt: Strepoli → Meistagrif und Paragoni → Trombork."
     ],
-    "remaining_unverified_edges": 154,
+    "remaining_unverified_edges": 152,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; mehrere fehlende Standard-Entwicklungswege neben Regionalformen ergänzt und eine falsche Hisui-Sniebel-Bedingung korrigiert.",
-    "last_audit_batch": "PokémonDB-Übersicht: Freundschafts-, Geschlechts-, Tageszeit-, Attacken-, Natur- und Konsolenlage-Sonderbedingungen für in Karmesin/Purpur enthaltene Pokémon geprüft."
+    "last_audit_batch": "PokémonDB-Übersicht: verfügbare Tausch-Entwicklungen abgeschlossen; nicht im Spiel ausführbare Galar-/Legenden-Arceus-Sonderwege bleiben gesondert."
   }
 }
