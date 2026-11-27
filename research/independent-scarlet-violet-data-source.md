@@ -41,3 +41,31 @@ Die App-Beschreibungen sind nur Hinweise auf mögliche Prüfhilfen, keine verlä
 - PokePedia: https://play.google.com/store/apps/details?id=com.pascualgorrita.pokedex
 - CTA Dex: https://play.google.com/store/apps/details?id=com.leleco.galariandex
 - SimpleDex: https://play.google.com/store/apps/details?id=in.timemac.dev.simplepokedex2
+
+
+## Pokémon Database (pokemondb.net) als Referenzquelle
+
+Geprüfte Beispielseite: https://pokemondb.net/pokedex/meowscarada
+
+Die Seite ist für unser Projekt besonders nützlich, weil sie die Daten nicht nur national, sondern ausdrücklich nach Spielgeneration und Lernmethode aufschlüsselt.
+
+Am Beispiel Meowscarada (Nationaldex 0908) sind auf der Website sichtbar:
+- Typ Pflanze/Unlicht und Nationaldexnummer 0908.
+- Entwicklungsreihe Felori → Feliospa (Level 16) → Maskagato (Level 36).
+- Level-Attacken für Karmesin/Purpur mit exaktem Level, Attackentyp und Kategorie.
+- Separater Abschnitt für Attacken bei Entwicklung (Blumentrick).
+- Separater Abschnitt für Attacken-Erinnerung.
+- Separater Abschnitt für Zuchtattacken.
+- Separater Abschnitt für TM-Attacken.
+
+Damit deckt Pokémon Database genau mehrere bislang offene Felder unseres Datenblatts ab. Die Website ist englischsprachig; die deutschen Namen können über unsere deutsche Namensquelle ergänzt werden. Für jede Attacke müssen wir die Scarlet/Violet-Ansicht wählen und dürfen nicht versehentlich Daten aus Legends: Z-A übernehmen.
+
+### Verwendung und Grenzen
+- Pokémon Database wird als strukturierte Referenz und Gegenprüfung für Karmesin/Purpur verwendet.
+- Der Beispielabruf belegt die Darstellung der Daten für Meowscarada; die Vollständigkeit aller 1025 Einträge und Formen muss separat geprüft werden.
+- Wir übernehmen keine unkontrollierten Massenkopien der Website. Die Daten werden mit offenen Datenquellen abgeglichen und nur im Rahmen zulässiger Nutzung verwendet.
+- Bei Abweichungen hat die ausdrücklich spielbezogene Scarlet/Violet-Lernliste Vorrang vor allgemeinen oder spielübergreifenden Angaben.
+
+### Geprüfte Links
+- Meowscarada: https://pokemondb.net/pokedex/meowscarada
+- Generation-9-Lernset: https://pokemondb.net/pokedex/meowscarada/moves/9
