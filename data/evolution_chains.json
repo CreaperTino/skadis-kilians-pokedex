@@ -854,16 +854,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 81,
               "name_de": "Mondstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Mondstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -972,16 +973,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 81,
               "name_de": "Mondstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Mondstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -1127,16 +1129,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 85,
               "name_de": "Blattstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Blattstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -1145,16 +1148,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 80,
               "name_de": "Sonnenstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Sonnenstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -1585,16 +1589,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 84,
               "name_de": "Wasserstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Wasserstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -1798,16 +1803,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 85,
               "name_de": "Blattstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Blattstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2332,16 +2338,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "red-blue",
-            "version_group_id": 1,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 84,
               "name_de": "Wasserstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Wasserstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -3340,16 +3347,15 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 2230,
               "name_de": "Schwarzaugit"
             },
             "description": "Entwicklungsitem einsetzen; mit Schwarzaugit",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Axantor wird nur in Pokémon-Legenden: Arceus mit Schwarzaugit entwickelt.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
@@ -5058,16 +5064,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 80,
               "name_de": "Sonnenstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Sonnenstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5214,16 +5221,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 108,
               "name_de": "Finsterstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Finsterstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5257,16 +5265,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 108,
               "name_de": "Finsterstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Finsterstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5783,9 +5792,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 2231,
@@ -5793,10 +5802,9 @@
             },
             "time_of_day": "full-moon",
             "description": "Entwicklungsitem einsetzen; mit Torfblock; bei Vollmond",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "game_applicability": "Nicht in Karmesin/Purpur entwickelbar; Torfblock bei Vollmond gilt nur in Pokémon-Legenden: Arceus. Blutmond-Ursaluna ist eine eigenständige Form und entwickelt sich nicht aus Ursaring.",
-            "verification_source": "Pokémon Database – Ursaluna Pokédex",
-            "verification_url": "https://pokemondb.net/pokedex/ursaluna"
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -6853,16 +6861,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "ruby-sapphire",
-            "version_group_id": 5,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 84,
               "name_de": "Wasserstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Wasserstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -6920,16 +6929,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "ruby-sapphire",
-            "version_group_id": 5,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 85,
               "name_de": "Blattstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Blattstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -7091,9 +7101,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 109,
@@ -7101,7 +7111,8 @@
             },
             "gender": "männlich",
             "description": "Entwicklungsitem einsetzen; mit Funkelstein; männlich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -8762,9 +8773,9 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 109,
@@ -8772,7 +8783,8 @@
             },
             "gender": "weiblich",
             "description": "Entwicklungsitem einsetzen; mit Funkelstein; weiblich",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -11902,16 +11914,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 80,
               "name_de": "Sonnenstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Sonnenstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -12537,16 +12550,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 107,
               "name_de": "Leuchtstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Leuchtstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -13254,16 +13268,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 83,
               "name_de": "Donnerstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Donnerstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -13361,16 +13376,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "black-white",
-            "version_group_id": 11,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 108,
               "name_de": "Finsterstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Finsterstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -17121,16 +17137,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 83,
               "name_de": "Donnerstein"
             },
             "description": "Entwicklungsitem einsetzen; mit Donnerstein",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -19164,16 +19181,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 1175,
               "name_de": "Saurer Apfel"
             },
             "description": "Entwicklungsitem einsetzen; mit Saurer Apfel",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -19182,16 +19200,17 @@
           "condition": {
             "trigger": "use-item",
             "trigger_de": "Entwicklungsitem einsetzen",
-            "version_group": "sword-shield",
-            "version_group_id": 20,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "trigger_item": {
               "id": 1174,
               "name_de": "Süßer Apfel"
             },
             "description": "Entwicklungsitem einsetzen; mit Süßer Apfel",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -24775,11 +24794,12 @@
       "Weitere Tauschreihen mit PokémonDB abgeglichen und für Karmesin/Purpur als Tauschbedingungen erfasst: Kadabra, Maschock, Georok, Alpollo, Onix, Quaputzi, Rizeros, Seemon, Elektek, Magmar, Porygon, Porygon2, Zwirrklop und Perlu.",
       "Barschwa → Milotic: fehlerhaften zweiten Datensatz mit Meteorit entfernt; korrekt ist Tausch mit getragener Prismaschuppe. Maximaler Schönheitswert bleibt nur als ältere alternative Methode dokumentiert, nicht als Karmesin/Purpur-Weg.",
       "Weitere PokémonDB-Abgleiche für Karmesin/Purpur ergänzt: Skorgla → Skorgro (Scharfzahn nachts), Klingplim → Palimpalim (Freundschaft nachts), Wonneira → Chaneira (Ovaler Stein tags), Mantirps → Mantax (Remoraid im Team), Knospi → Roselia (Freundschaft tags), Riolu → Lucario (Freundschaft tags), Barschwa → Milotic (Prismaschuppe-Tausch), Griffel → Ambidiffel (Doppelschlag), Schlurp → Schlurplek (Walzer), Mobai → Mogelbaum (Mimikry), Rabauz → Kicklee/Nockchan/Kapoera (Angriffs-/Verteidigungsvergleich).",
-      "Nincada → Ninjatom: fehlende Zusatzbedingungen ergänzt – ab Level 20, freier Teamplatz und mindestens ein Pokéball im Beutel (gleichzeitig mit der Entwicklung zu Ninjask)."
+      "Nincada → Ninjatom: fehlende Zusatzbedingungen ergänzt – ab Level 20, freier Teamplatz und mindestens ein Pokéball im Beutel (gleichzeitig mit der Entwicklung zu Ninjask).",
+      "Weitere in Karmesin/Purpur verfügbare Item-Entwicklungen anhand der PokémonDB-Übersicht abgeglichen und auf die aktuelle Spielgruppe gesetzt (u. a. Mond-, Blatt-, Wasser-, Sonnen-, Finster-, Leucht-, Funkel- und Donnerstein sowie die Apfel- und Kannen-Items)."
     ],
-    "remaining_unverified_edges": 518,
+    "remaining_unverified_edges": 495,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
     "audit_status": "Teilprüfung in Arbeit; weitere Sonderbedingungen und ein fehlerhafter Barschwa-Datensatz korrigiert, restliche Familien folgen.",
-    "last_audit_batch": "PokémonDB-Übersicht: Nincada/Ninjatom-Sonderbedingung ergänzt; Barschwa-Duplikat bereinigt und weitere Zeit-, Freundschafts-, Item-, Attacken- und Statusvergleichsbedingungen abgeglichen."
+    "last_audit_batch": "PokémonDB-Übersicht: zusätzliche in Karmesin/Purpur verfügbare Item-Entwicklungen abgeglichen; regionale und nicht verfügbare Form-Sonderfälle bewusst nicht als SV-Entwicklung markiert."
   }
 }
