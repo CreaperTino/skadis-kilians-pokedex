@@ -20269,7 +20269,243 @@
         "evolution_chain_id": 44
       },
       "description_de": "Es speichert elektrische Energie in seinem Körper. Schon der kleinste Stromstoß kann eine gewaltige Explosion auslösen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 598,
+          "name": {
+            "de": "Mystowellen",
+            "ja": "かいでんぱ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 602,
+          "name": {
+            "de": "Magnetregler",
+            "ja": "じばそうさ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 209,
+          "name": {
+            "de": "Funkensprung",
+            "ja": "スパーク"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 451,
+          "name": {
+            "de": "Ladestrahl",
+            "ja": "チャージビーム"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 26,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 29,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 36,
+          "move_id": 393,
+          "name": {
+            "de": "Magnetflug",
+            "ja": "でんじふゆう"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 47,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 54,
+          "move_id": 360,
+          "name": {
+            "de": "Gyroball",
+            "ja": "ジャイロボール"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 58,
+          "move_id": 243,
+          "name": {
+            "de": "Spiegelcape",
+            "ja": "ミラーコート"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
     },
     {
       "entry_name": "Hisuian Electrode",
@@ -20309,7 +20545,230 @@
         "evolution_chain_id": 44
       },
       "description_de": "Es speichert elektrische Energie in seinem Körper. Schon der kleinste Stromstoß kann eine gewaltige Explosion auslösen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 6,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 11,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 451,
+          "name": {
+            "de": "Ladestrahl",
+            "ja": "チャージビーム"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 26,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 29,
+          "move_id": 412,
+          "name": {
+            "de": "Energieball",
+            "ja": "エナジーボール"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 34,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 41,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 46,
+          "move_id": 360,
+          "name": {
+            "de": "Gyroball",
+            "ja": "ジャイロボール"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 50,
+          "move_id": 580,
+          "name": {
+            "de": "Grasfeld",
+            "ja": "グラスフィールド"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Exeggcute",
@@ -20354,7 +20813,178 @@
         "evolution_chain_id": 45
       },
       "description_de": "Auch wenn Owei wie eine Ansammlung von Eiern aussieht, ist es ein eigenständiges Pokémon. Es verständigt sich offenbar mithilfe von Telepathie mit Artgenossen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 115,
+          "name": {
+            "de": "Reflektor",
+            "ja": "リフレクター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 10,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 30,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 35,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 45,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Alolan Exeggutor",
@@ -20395,7 +21025,230 @@
         "evolution_chain_id": 45
       },
       "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 115,
+          "name": {
+            "de": "Reflektor",
+            "ja": "リフレクター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Exeggutor",
@@ -20440,7 +21293,230 @@
         "evolution_chain_id": 45
       },
       "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 115,
+          "name": {
+            "de": "Reflektor",
+            "ja": "リフレクター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Hitmonlee",
@@ -20485,7 +21561,230 @@
         "evolution_chain_id": 47
       },
       "description_de": "Dieses erstaunliche Pokémon besitzt einen hervorragenden Gleichgewichtssinn. Es kann aus jeder Position mehrere Tritte hintereinander ausführen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 490,
+          "name": {
+            "de": "Fußtritt",
+            "ja": "ローキック"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 24,
+          "name": {
+            "de": "Doppelkick",
+            "ja": "にどげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 67,
+          "name": {
+            "de": "Fußkick",
+            "ja": "けたぐり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 203,
+          "name": {
+            "de": "Ausdauer",
+            "ja": "こらえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 21,
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 299,
+          "name": {
+            "de": "Feuerfeger",
+            "ja": "ブレイズキック"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 25,
+          "name": {
+            "de": "Megakick",
+            "ja": "メガトンキック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 136,
+          "name": {
+            "de": "Turmkick",
+            "ja": "とびひざげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 130,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 853,
+          "name": {
+            "de": "Fersenkick",
+            "ja": "かかとおとし"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Hitmonchan",
@@ -20530,7 +21829,243 @@
         "evolution_chain_id": 47
       },
       "description_de": "Seine Fausthiebe schneiden durch die Luft. Sie sind so schnell, dass bereits eine leichte Berührung Verbrennungen verursachen kann.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 183,
+          "name": {
+            "de": "Tempohieb",
+            "ja": "マッハパンチ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 410,
+          "name": {
+            "de": "Vakuumwelle",
+            "ja": "しんくうは"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 16,
+          "move_id": 418,
+          "name": {
+            "de": "Patronenhieb",
+            "ja": "バレットパンチ"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 21,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 7,
+          "name": {
+            "de": "Feuerschlag",
+            "ja": "ほのおのパンチ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 8,
+          "name": {
+            "de": "Eishieb",
+            "ja": "れいとうパンチ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 9,
+          "name": {
+            "de": "Donnerschlag",
+            "ja": "かみなりパンチ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 32,
+          "move_id": 5,
+          "name": {
+            "de": "Megahieb",
+            "ja": "メガトンパンチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 264,
+          "name": {
+            "de": "Power-Punch",
+            "ja": "きあいパンチ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 150,
+          "pp": 20
+        }
+      ]
     },
     {
       "entry_name": "Koffing",
@@ -20575,7 +22110,191 @@
         "evolution_chain_id": 49
       },
       "description_de": "Sein Körper ist voller giftiger Gase. Es schwebt zu Müllhalden, um dort die Dämpfe verrottender Abfälle aufzunehmen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 139,
+          "name": {
+            "de": "Giftwolke",
+            "ja": "どくガス"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 4,
+          "move_id": 123,
+          "name": {
+            "de": "Smog",
+            "ja": "スモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 124,
+          "name": {
+            "de": "Schlammbad",
+            "ja": "ヘドロこうげき"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 188,
+          "name": {
+            "de": "Matschbombe",
+            "ja": "ヘドロばくだん"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "ja": "ゲップ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 48,
+          "move_id": 262,
+          "name": {
+            "de": "Memento-Mori",
+            "ja": "おきみやげ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Galarian Weezing",
@@ -20615,7 +22334,282 @@
         "evolution_chain_id": 49
       },
       "description_de": "Es vermischt die Gase zwischen seinen beiden Körpern. Früher soll man diese Pokémon überall in der Galar-Region gesehen haben.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 123,
+          "name": {
+            "de": "Smog",
+            "ja": "スモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 139,
+          "name": {
+            "de": "Giftwolke",
+            "ja": "どくガス"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 257,
+          "name": {
+            "de": "Hitzewelle",
+            "ja": "ねっぷう"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 95,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 597,
+          "name": {
+            "de": "Duftwolke",
+            "ja": "アロマミスト"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 790,
+          "name": {
+            "de": "Wunderdampf",
+            "ja": "ワンダースチーム"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 124,
+          "name": {
+            "de": "Schlammbad",
+            "ja": "ヘドロこうげき"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 584,
+          "name": {
+            "de": "Feenbrise",
+            "ja": "ようせいのかぜ"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 188,
+          "name": {
+            "de": "Matschbombe",
+            "ja": "ヘドロばくだん"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 38,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "ja": "ゲップ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 262,
+          "name": {
+            "de": "Memento-Mori",
+            "ja": "おきみやげ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 62,
+          "move_id": 194,
+          "name": {
+            "de": "Abgangsbund",
+            "ja": "みちづれ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 68,
+          "move_id": 581,
+          "name": {
+            "de": "Nebelfeld",
+            "ja": "ミストフィールド"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Weezing",
@@ -20660,7 +22654,217 @@
         "evolution_chain_id": 49
       },
       "description_de": "Es vermischt die Gase zwischen seinen beiden Körpern. Früher soll man diese Pokémon überall in der Galar-Region gesehen haben.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 123,
+          "name": {
+            "de": "Smog",
+            "ja": "スモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 139,
+          "name": {
+            "de": "Giftwolke",
+            "ja": "どくガス"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 257,
+          "name": {
+            "de": "Hitzewelle",
+            "ja": "ねっぷう"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 95,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 124,
+          "name": {
+            "de": "Schlammbad",
+            "ja": "ヘドロこうげき"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 188,
+          "name": {
+            "de": "Matschbombe",
+            "ja": "ヘドロばくだん"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 38,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "ja": "ゲップ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 262,
+          "name": {
+            "de": "Memento-Mori",
+            "ja": "おきみやげ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 62,
+          "move_id": 194,
+          "name": {
+            "de": "Abgangsbund",
+            "ja": "みちづれ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Rhyhorn",
@@ -20705,7 +22909,191 @@
         "evolution_chain_id": 50
       },
       "description_de": "Es ist stark, aber nicht besonders klug. Mit einem Ansturm kann es sogar einen Wolkenkratzer zum Einsturz bringen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 10,
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 23,
+          "name": {
+            "de": "Stampfer",
+            "ja": "ふみつけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 350,
+          "name": {
+            "de": "Felswurf",
+            "ja": "ロックブラスト"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 25,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 529,
+          "name": {
+            "de": "Schlagbohrer",
+            "ja": "ドリルライナー"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 45,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 55,
+          "move_id": 224,
+          "name": {
+            "de": "Vielender",
+            "ja": "メガホーン"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 60,
+          "move_id": 32,
+          "name": {
+            "de": "Hornbohrer",
+            "ja": "つのドリル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Rhydon",
@@ -20750,7 +23138,191 @@
         "evolution_chain_id": 50
       },
       "description_de": "Nach seiner Entwicklung beginnt es, auf den Hinterbeinen zu laufen. Mit seinem Horn kann es Löcher in Felsen schlagen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 23,
+          "name": {
+            "de": "Stampfer",
+            "ja": "ふみつけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 350,
+          "name": {
+            "de": "Felswurf",
+            "ja": "ロックブラスト"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 25,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 529,
+          "name": {
+            "de": "Schlagbohrer",
+            "ja": "ドリルライナー"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 47,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 54,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 61,
+          "move_id": 224,
+          "name": {
+            "de": "Vielender",
+            "ja": "メガホーン"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 68,
+          "move_id": 32,
+          "name": {
+            "de": "Hornbohrer",
+            "ja": "つのドリル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Chansey",
@@ -20799,7 +23371,269 @@
         "evolution_chain_id": 51
       },
       "description_de": "Das Ei, das Chaneira bei sich trägt, ist nicht nur köstlich, sondern auch sehr nahrhaft. Es gilt als hochwertige Zutat zum Kochen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 186,
+          "name": {
+            "de": "Bitterkuss",
+            "ja": "てんしのキッス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 574,
+          "name": {
+            "de": "Säuselstimme",
+            "ja": "チャームボイス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 4,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 497,
+          "name": {
+            "de": "Widerhall",
+            "ja": "エコーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 791,
+          "name": {
+            "de": "Lebenstropfen",
+            "ja": "いのちのしずく"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 47,
+          "name": {
+            "de": "Gesang",
+            "ja": "うたう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 374,
+          "name": {
+            "de": "Schleuder",
+            "ja": "なげつける"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 505,
+          "name": {
+            "de": "Heilwoge",
+            "ja": "いやしのはどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 40,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 135,
+          "name": {
+            "de": "Weichei",
+            "ja": "タマゴうみ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 48,
+          "move_id": 387,
+          "name": {
+            "de": "Zuflucht",
+            "ja": "とっておき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 5
+        },
+        {
+          "level": 52,
+          "move_id": 361,
+          "name": {
+            "de": "Heilopfer",
+            "ja": "いやしのねがい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Horsea",
@@ -20844,7 +23678,178 @@
         "evolution_chain_id": 54
       },
       "description_de": "Seeper lebt bevorzugt in Meeren mit sanften Strömungen. Wird es angegriffen, stößt es tiefschwarze Tinte aus und flieht.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 5,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 10,
+          "move_id": 239,
+          "name": {
+            "de": "Windhose",
+            "ja": "たつまき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "ja": "りゅうのいぶき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 35,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 50,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 55,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Seadra",
@@ -20889,7 +23894,178 @@
         "evolution_chain_id": 54
       },
       "description_de": "Bei Seemon kümmern sich die Männchen um den Nachwuchs. Während dieser Zeit sondern die Stacheln auf ihrem Rücken ein besonders starkes Gift ab.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 239,
+          "name": {
+            "de": "Windhose",
+            "ja": "たつまき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "ja": "りゅうのいぶき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 37,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 51,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 58,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 65,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Scyther",
@@ -20938,7 +24114,178 @@
         "evolution_chain_id": 58
       },
       "description_de": "Je mehr Kämpfe Sichlor bestreitet, desto schärfer werden seine Sensen. Mit einem einzigen Hieb kann es einen riesigen Baum fällen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 210,
+          "name": {
+            "de": "Zornklinge",
+            "ja": "れんぞくぎり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 206,
+          "name": {
+            "de": "Trugschlag",
+            "ja": "みねうち"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 16,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 458,
+          "name": {
+            "de": "Doppelschlag",
+            "ja": "ダブルアタック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 35,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 32,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 36,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 404,
+          "name": {
+            "de": "Kreuzschere",
+            "ja": "シザークロス"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
     },
     {
       "entry_name": "Electabuzz",
@@ -20983,7 +24330,204 @@
         "evolution_chain_id": 60
       },
       "description_de": "Viele Kraftwerke halten Boden-Pokémon zur Verteidigung bereit, weil Elektek dort auf der Suche nach Strom auftauchen kann.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 351,
+          "name": {
+            "de": "Schockwelle",
+            "ja": "でんげきは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 28,
+          "move_id": 9,
+          "name": {
+            "de": "Donnerschlag",
+            "ja": "かみなりパンチ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 67,
+          "name": {
+            "de": "Fußkick",
+            "ja": "けたぐり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 85,
+          "name": {
+            "de": "Donnerblitz",
+            "ja": "１０まんボルト"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 58,
+          "move_id": 87,
+          "name": {
+            "de": "Donner",
+            "ja": "かみなり"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 110,
+          "pp": 10
+        },
+        {
+          "level": 64,
+          "move_id": 416,
+          "name": {
+            "de": "Gigastoß",
+            "ja": "ギガインパクト"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Magmar",
@@ -21028,7 +24572,204 @@
         "evolution_chain_id": 61
       },
       "description_de": "Magmar erlegt seine Beute mit Feuer. Manchmal bereut es das jedoch, wenn es merkt, dass es seine Beute dabei vollständig verkohlt hat.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 123,
+          "name": {
+            "de": "Smog",
+            "ja": "スモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 172,
+          "name": {
+            "de": "Flammenrad",
+            "ja": "かえんぐるま"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 7,
+          "name": {
+            "de": "Feuerschlag",
+            "ja": "ほのおのパンチ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 67,
+          "name": {
+            "de": "Fußkick",
+            "ja": "けたぐり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "ja": "かえんほうしゃ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 58,
+          "move_id": 126,
+          "name": {
+            "de": "Feuersturm",
+            "ja": "だいもんじ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 64,
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Paldean Tauros (Aqua Breed)",
@@ -21069,7 +24810,191 @@
         "evolution_chain_id": 63
       },
       "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 10,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 35,
+          "move_id": 873,
+          "name": {
+            "de": "Rasender Stier",
+            "ja": "レイジングブル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 156,
+          "name": {
+            "de": "Erholung",
+            "ja": "ねむる"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 45,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 416,
+          "name": {
+            "de": "Gigastoß",
+            "ja": "ギガインパクト"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Paldean Tauros (Blaze Breed)",
@@ -21110,7 +25035,191 @@
         "evolution_chain_id": 63
       },
       "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 10,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 35,
+          "move_id": 873,
+          "name": {
+            "de": "Rasender Stier",
+            "ja": "レイジングブル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 156,
+          "name": {
+            "de": "Erholung",
+            "ja": "ねむる"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 45,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 416,
+          "name": {
+            "de": "Gigastoß",
+            "ja": "ギガインパクト"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Paldean Tauros (Combat Breed)",
@@ -21151,7 +25260,191 @@
         "evolution_chain_id": 63
       },
       "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 10,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 35,
+          "move_id": 873,
+          "name": {
+            "de": "Rasender Stier",
+            "ja": "レイジングブル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 156,
+          "name": {
+            "de": "Erholung",
+            "ja": "ねむる"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 45,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 416,
+          "name": {
+            "de": "Gigastoß",
+            "ja": "ギガインパクト"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Tauros",
@@ -21200,7 +25493,191 @@
         "evolution_chain_id": 63
       },
       "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 10,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 30,
+          "name": {
+            "de": "Hornattacke",
+            "ja": "つのでつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 35,
+          "move_id": 873,
+          "name": {
+            "de": "Rasender Stier",
+            "ja": "レイジングブル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 156,
+          "name": {
+            "de": "Erholung",
+            "ja": "ねむる"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 45,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 416,
+          "name": {
+            "de": "Gigastoß",
+            "ja": "ギガインパクト"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Magikarp",
@@ -21249,7 +25726,48 @@
         "evolution_chain_id": 64
       },
       "description_de": "Was Kraft und Geschwindigkeit angeht, ist Karpador nahezu nutzlos. Es gilt als das schwächste und erbärmlichste Pokémon der Welt.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 150,
+          "name": {
+            "de": "Platscher",
+            "ja": "はねる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 15,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 25,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        }
+      ]
     },
     {
       "entry_name": "Gyarados",
@@ -21298,7 +25816,243 @@
         "evolution_chain_id": 64
       },
       "description_de": "Garados ist äußerst aggressiv. Der Hyperstrahl, den es aus seinem Maul abfeuert, äschert seine Ziele vollständig ein.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 150,
+          "name": {
+            "de": "Platscher",
+            "ja": "はねる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 239,
+          "name": {
+            "de": "Windhose",
+            "ja": "たつまき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 250,
+          "name": {
+            "de": "Whirlpool",
+            "ja": "うずしお"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 8,
+          "move_id": 423,
+          "name": {
+            "de": "Eiszahn",
+            "ja": "こおりのキバ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 362,
+          "name": {
+            "de": "Lake",
+            "ja": "しおみず"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 127,
+          "name": {
+            "de": "Kaskade",
+            "ja": "たきのぼり"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "ja": "アクアテール"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 44,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Lapras",
@@ -21343,7 +26097,204 @@
         "evolution_chain_id": 65
       },
       "description_de": "Lapras ist intelligent und gutmütig. Es gleitet über das Meer, während sein wunderschöner Gesang über das Wasser hallt.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 5,
+          "move_id": 47,
+          "name": {
+            "de": "Gesang",
+            "ja": "うたう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 10,
+          "move_id": 54,
+          "name": {
+            "de": "Weißnebel",
+            "ja": "しろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 15,
+          "move_id": 791,
+          "name": {
+            "de": "Lebenstropfen",
+            "ja": "いのちのしずく"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 420,
+          "name": {
+            "de": "Eissplitter",
+            "ja": "こおりのつぶて"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 25,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 362,
+          "name": {
+            "de": "Lake",
+            "ja": "しおみず"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 34,
+          "name": {
+            "de": "Bodyslam",
+            "ja": "のしかかり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 85,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 58,
+          "name": {
+            "de": "Eisstrahl",
+            "ja": "れいとうビーム"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 55,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 60,
+          "move_id": 195,
+          "name": {
+            "de": "Abgesang",
+            "ja": "ほろびのうた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 65,
+          "move_id": 329,
+          "name": {
+            "de": "Eiseskälte",
+            "ja": "ぜったいれいど"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Ditto",
@@ -53647,12 +58598,12 @@
     }
   },
   "level_up_moves_metadata": {
-    "status": "Abschnitt 3 abgeschlossen – 85 Datenbankeinträge (65 unterschiedliche Nationaldex-Arten/Formfamilien)",
+    "status": "Abschnitt 4 abgeschlossen – 110 Datenbankeinträge (84 unterschiedliche Nationaldex-Arten/Formfamilien)",
     "game": "Pokémon Karmesin und Purpur, Generation IX (einschließlich DLC-Lernsets)",
     "coverage": {
-      "species_completed": 65,
-      "move_entries": 1242,
-      "form_entries_completed": 85,
+      "species_completed": 84,
+      "move_entries": 1619,
+      "form_entries_completed": 110,
       "national_dex_numbers_covered": [
         1,
         2,
@@ -53718,7 +58669,26 @@
         94,
         96,
         97,
-        100
+        100,
+        101,
+        102,
+        103,
+        106,
+        107,
+        109,
+        110,
+        111,
+        112,
+        113,
+        116,
+        117,
+        123,
+        125,
+        126,
+        128,
+        129,
+        130,
+        131
       ]
     },
     "scope": "Nur Attacken, die der jeweilige Pokémon-Eintrag durch Levelaufstieg erlernt. Attacken, die ausschließlich bei der Entwicklung erlernt werden, sowie TM-, Zucht- und Erinnerungsattacken sind nicht enthalten.",
@@ -53858,8 +58828,32 @@
           "https://pokemondb.net/pokedex/hypno/moves/9",
           "https://pokemondb.net/pokedex/voltorb/moves/9"
         ]
+      },
+      {
+        "name": "Pokémon Database – Generation-IX-Lernsets für Karmesin/Purpur (Abschnitt 4, Basis- und Regionalformen)",
+        "species_pages": [
+          "https://pokemondb.net/pokedex/electrode/moves/9",
+          "https://pokemondb.net/pokedex/exeggcute/moves/9",
+          "https://pokemondb.net/pokedex/exeggutor/moves/9",
+          "https://pokemondb.net/pokedex/hitmonlee/moves/9",
+          "https://pokemondb.net/pokedex/hitmonchan/moves/9",
+          "https://pokemondb.net/pokedex/koffing/moves/9",
+          "https://pokemondb.net/pokedex/weezing/moves/9",
+          "https://pokemondb.net/pokedex/rhyhorn/moves/9",
+          "https://pokemondb.net/pokedex/rhydon/moves/9",
+          "https://pokemondb.net/pokedex/chansey/moves/9",
+          "https://pokemondb.net/pokedex/horsea/moves/9",
+          "https://pokemondb.net/pokedex/seadra/moves/9",
+          "https://pokemondb.net/pokedex/scyther/moves/9",
+          "https://pokemondb.net/pokedex/electabuzz/moves/9",
+          "https://pokemondb.net/pokedex/magmar/moves/9",
+          "https://pokemondb.net/pokedex/tauros/moves/9",
+          "https://pokemondb.net/pokedex/magikarp/moves/9",
+          "https://pokemondb.net/pokedex/gyarados/moves/9",
+          "https://pokemondb.net/pokedex/lapras/moves/9"
+        ]
       }
     ],
-    "verification": "Level-up-Tabellen der Pokémon Database für Generation IX geprüft; Regionalformen anhand der jeweils separaten Formtabellen berücksichtigt. Ausschließlich reguläre Levelaufstiegsattacken; Entwicklungs-, TM-, Zucht- und Erinnerungsattacken ausgeschlossen. Deutsche und japanische Namen, Attacken-IDs, Typ, Stärke und AP anhand der PokéAPI-CSV-Daten abgeglichen. Pro Eintrag keine doppelten Attacken-IDs."
+    "verification": "Level-up-Tabellen der Pokémon Database für Generation IX geprüft; separate Tabellen für Hisui-Elektrode und Galar-Smogmog berücksichtigt. Paldea-Tauros-Rassen sowie die kompatible Kanto-Form mit demselben Level-up-Lernset erfasst. Ausschließlich reguläre Levelaufstiegsattacken; Entwicklungs-, TM-, Zucht- und Erinnerungsattacken ausgeschlossen. Deutsche und japanische Namen, Attacken-IDs, Typ, Stärke und AP anhand der PokéAPI-CSV-Daten abgeglichen. Pro Eintrag keine doppelten Attacken-IDs."
   }
 }
