@@ -3949,7 +3949,9 @@
       "evolution_ref": {
         "species_id": 101,
         "evolution_chain_id": 44
-      }
+      },
+      "description_de": "Es speichert elektrische Energie in seinem Körper. Schon der kleinste Stromstoß kann eine gewaltige Explosion auslösen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hisuian Electrode",
@@ -3987,7 +3989,9 @@
       "evolution_ref": {
         "species_id": 101,
         "evolution_chain_id": 44
-      }
+      },
+      "description_de": "Es speichert elektrische Energie in seinem Körper. Schon der kleinste Stromstoß kann eine gewaltige Explosion auslösen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Exeggcute",
@@ -4030,7 +4034,9 @@
       "evolution_ref": {
         "species_id": 102,
         "evolution_chain_id": 45
-      }
+      },
+      "description_de": "Auch wenn Owei wie eine Ansammlung von Eiern aussieht, ist es ein eigenständiges Pokémon. Es verständigt sich offenbar mithilfe von Telepathie mit Artgenossen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Alolan Exeggutor",
@@ -4069,7 +4075,9 @@
       "evolution_ref": {
         "species_id": 103,
         "evolution_chain_id": 45
-      }
+      },
+      "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Exeggutor",
@@ -4112,7 +4120,9 @@
       "evolution_ref": {
         "species_id": 103,
         "evolution_chain_id": 45
-      }
+      },
+      "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hitmonlee",
@@ -4155,7 +4165,9 @@
       "evolution_ref": {
         "species_id": 106,
         "evolution_chain_id": 47
-      }
+      },
+      "description_de": "Dieses erstaunliche Pokémon besitzt einen hervorragenden Gleichgewichtssinn. Es kann aus jeder Position mehrere Tritte hintereinander ausführen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hitmonchan",
@@ -4198,7 +4210,9 @@
       "evolution_ref": {
         "species_id": 107,
         "evolution_chain_id": 47
-      }
+      },
+      "description_de": "Seine Fausthiebe schneiden durch die Luft. Sie sind so schnell, dass bereits eine leichte Berührung Verbrennungen verursachen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Koffing",
@@ -4241,7 +4255,9 @@
       "evolution_ref": {
         "species_id": 109,
         "evolution_chain_id": 49
-      }
+      },
+      "description_de": "Sein Körper ist voller giftiger Gase. Es schwebt zu Müllhalden, um dort die Dämpfe verrottender Abfälle aufzunehmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Galarian Weezing",
@@ -4279,7 +4295,9 @@
       "evolution_ref": {
         "species_id": 110,
         "evolution_chain_id": 49
-      }
+      },
+      "description_de": "Es vermischt die Gase zwischen seinen beiden Körpern. Früher soll man diese Pokémon überall in der Galar-Region gesehen haben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Weezing",
@@ -4322,7 +4340,9 @@
       "evolution_ref": {
         "species_id": 110,
         "evolution_chain_id": 49
-      }
+      },
+      "description_de": "Es vermischt die Gase zwischen seinen beiden Körpern. Früher soll man diese Pokémon überall in der Galar-Region gesehen haben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Rhyhorn",
@@ -4365,7 +4385,9 @@
       "evolution_ref": {
         "species_id": 111,
         "evolution_chain_id": 50
-      }
+      },
+      "description_de": "Es ist stark, aber nicht besonders klug. Mit einem Ansturm kann es sogar einen Wolkenkratzer zum Einsturz bringen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Rhydon",
@@ -4408,7 +4430,9 @@
       "evolution_ref": {
         "species_id": 112,
         "evolution_chain_id": 50
-      }
+      },
+      "description_de": "Nach seiner Entwicklung beginnt es, auf den Hinterbeinen zu laufen. Mit seinem Horn kann es Löcher in Felsen schlagen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Chansey",
@@ -4455,7 +4479,9 @@
       "evolution_ref": {
         "species_id": 113,
         "evolution_chain_id": 51
-      }
+      },
+      "description_de": "Das Ei, das Chaneira bei sich trägt, ist nicht nur köstlich, sondern auch sehr nahrhaft. Es gilt als hochwertige Zutat zum Kochen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Horsea",
@@ -4498,7 +4524,9 @@
       "evolution_ref": {
         "species_id": 116,
         "evolution_chain_id": 54
-      }
+      },
+      "description_de": "Seeper lebt bevorzugt in Meeren mit sanften Strömungen. Wird es angegriffen, stößt es tiefschwarze Tinte aus und flieht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Seadra",
@@ -4541,7 +4569,9 @@
       "evolution_ref": {
         "species_id": 117,
         "evolution_chain_id": 54
-      }
+      },
+      "description_de": "Bei Seemon kümmern sich die Männchen um den Nachwuchs. Während dieser Zeit sondern die Stacheln auf ihrem Rücken ein besonders starkes Gift ab.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Scyther",
@@ -4588,7 +4618,9 @@
       "evolution_ref": {
         "species_id": 123,
         "evolution_chain_id": 58
-      }
+      },
+      "description_de": "Je mehr Kämpfe Sichlor bestreitet, desto schärfer werden seine Sensen. Mit einem einzigen Hieb kann es einen riesigen Baum fällen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Electabuzz",
@@ -4631,7 +4663,9 @@
       "evolution_ref": {
         "species_id": 125,
         "evolution_chain_id": 60
-      }
+      },
+      "description_de": "Viele Kraftwerke halten Boden-Pokémon zur Verteidigung bereit, weil Elektek dort auf der Suche nach Strom auftauchen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Magmar",
@@ -4674,7 +4708,9 @@
       "evolution_ref": {
         "species_id": 126,
         "evolution_chain_id": 61
-      }
+      },
+      "description_de": "Magmar erlegt seine Beute mit Feuer. Manchmal bereut es das jedoch, wenn es merkt, dass es seine Beute dabei vollständig verkohlt hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Paldean Tauros (Aqua Breed)",
@@ -4713,7 +4749,9 @@
       "evolution_ref": {
         "species_id": 128,
         "evolution_chain_id": 63
-      }
+      },
+      "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Paldean Tauros (Blaze Breed)",
@@ -4752,7 +4790,9 @@
       "evolution_ref": {
         "species_id": 128,
         "evolution_chain_id": 63
-      }
+      },
+      "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Paldean Tauros (Combat Breed)",
@@ -4791,7 +4831,9 @@
       "evolution_ref": {
         "species_id": 128,
         "evolution_chain_id": 63
-      }
+      },
+      "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Tauros",
@@ -4838,7 +4880,9 @@
       "evolution_ref": {
         "species_id": 128,
         "evolution_chain_id": 63
-      }
+      },
+      "description_de": "Wenn Tauros beginnt, sich mit seinen Schweifen zu schlagen, ist das eine Warnung: Es steht kurz davor, mit unglaublicher Geschwindigkeit loszustürmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Magikarp",
@@ -4885,7 +4929,9 @@
       "evolution_ref": {
         "species_id": 129,
         "evolution_chain_id": 64
-      }
+      },
+      "description_de": "Was Kraft und Geschwindigkeit angeht, ist Karpador nahezu nutzlos. Es gilt als das schwächste und erbärmlichste Pokémon der Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Gyarados",
@@ -4932,7 +4978,9 @@
       "evolution_ref": {
         "species_id": 130,
         "evolution_chain_id": 64
-      }
+      },
+      "description_de": "Garados ist äußerst aggressiv. Der Hyperstrahl, den es aus seinem Maul abfeuert, äschert seine Ziele vollständig ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Lapras",
@@ -4975,7 +5023,9 @@
       "evolution_ref": {
         "species_id": 131,
         "evolution_chain_id": 65
-      }
+      },
+      "description_de": "Lapras ist intelligent und gutmütig. Es gleitet über das Meer, während sein wunderschöner Gesang über das Wasser hallt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Ditto",
@@ -5018,7 +5068,9 @@
       "evolution_ref": {
         "species_id": 132,
         "evolution_chain_id": 66
-      }
+      },
+      "description_de": "Ditto kann seine gesamte Zellstruktur verändern und sich so in alles verwandeln, was es sieht. Sobald es sich entspannt, nimmt es wieder seine ursprüngliche Gestalt an.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Eevee",
@@ -5061,7 +5113,9 @@
       "evolution_ref": {
         "species_id": 133,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Evoli kann die Zusammensetzung seines Körpers verändern, um sich an seine jeweilige Umgebung anzupassen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Vaporeon",
@@ -5104,7 +5158,9 @@
       "evolution_ref": {
         "species_id": 134,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Wenn Aquanas Flossen zu zittern beginnen, ist das ein Zeichen dafür, dass es innerhalb der nächsten Stunden regnen wird.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Jolteon",
@@ -5147,7 +5203,9 @@
       "evolution_ref": {
         "species_id": 135,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Wenn Blitza wütend oder erschrocken ist, richten sich seine Haare wie spitze Nadeln auf und können Gegner durchbohren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Flareon",
@@ -5190,7 +5248,9 @@
       "evolution_ref": {
         "species_id": 136,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Sobald Flamara genügend Wärme gespeichert hat, kann seine Körpertemperatur auf bis zu 930 Grad Celsius steigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Porygon",
@@ -5233,7 +5293,9 @@
       "evolution_ref": {
         "species_id": 137,
         "evolution_chain_id": 68
-      }
+      },
+      "description_de": "Porygon wurde mithilfe modernster Technologie erschaffen. Es war das erste künstliche Pokémon, das durch ein Computerprogramm entstand.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Snorlax",
@@ -5276,7 +5338,9 @@
       "evolution_ref": {
         "species_id": 143,
         "evolution_chain_id": 72
-      }
+      },
+      "description_de": "Relaxo ist erst zufrieden, wenn es täglich mehr als 400 Kilogramm Nahrung gefressen hat. Danach legt es sich sofort schlafen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Articuno",
@@ -5315,7 +5379,9 @@
       "evolution_ref": {
         "species_id": 144,
         "evolution_chain_id": 73
-      }
+      },
+      "description_de": "Man sagt, seine wunderschönen blauen Flügel bestünden aus Eis. Arktos fliegt über verschneite Berge, während sein langer Schweif hinter ihm herweht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Galarian Articuno",
@@ -5354,7 +5420,9 @@
       "evolution_ref": {
         "species_id": 144,
         "evolution_chain_id": 73
-      }
+      },
+      "description_de": "Man sagt, seine wunderschönen blauen Flügel bestünden aus Eis. Arktos fliegt über verschneite Berge, während sein langer Schweif hinter ihm herweht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Galarian Zapdos",
@@ -5393,7 +5461,9 @@
       "evolution_ref": {
         "species_id": 145,
         "evolution_chain_id": 74
-      }
+      },
+      "description_de": "Zapdos beherrscht die Elektrizität vollständig. Es gibt Geschichten, nach denen es tief im Inneren pechschwarzer Gewitterwolken nistet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Zapdos",
@@ -5432,7 +5502,9 @@
       "evolution_ref": {
         "species_id": 145,
         "evolution_chain_id": 74
-      }
+      },
+      "description_de": "Zapdos beherrscht die Elektrizität vollständig. Es gibt Geschichten, nach denen es tief im Inneren pechschwarzer Gewitterwolken nistet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Galarian Moltres",
@@ -5471,7 +5543,9 @@
       "evolution_ref": {
         "species_id": 146,
         "evolution_chain_id": 75
-      }
+      },
+      "description_de": "Lavados gehört zu den legendären Vogel-Pokémon. Wenn es seine flammenden Flügel schlägt, leuchten diese in einem strahlenden Rot.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Moltres",
@@ -5510,7 +5584,9 @@
       "evolution_ref": {
         "species_id": 146,
         "evolution_chain_id": 75
-      }
+      },
+      "description_de": "Lavados gehört zu den legendären Vogel-Pokémon. Wenn es seine flammenden Flügel schlägt, leuchten diese in einem strahlenden Rot.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Dratini",
@@ -5553,7 +5629,9 @@
       "evolution_ref": {
         "species_id": 147,
         "evolution_chain_id": 76
-      }
+      },
+      "description_de": "Dratini lebt in der Nähe schnell fließender Gewässer, zum Beispiel in den Becken unter Wasserfällen. Während es wächst, häutet es sich viele Male.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Dragonair",
@@ -5596,7 +5674,9 @@
       "evolution_ref": {
         "species_id": 148,
         "evolution_chain_id": 76
-      }
+      },
+      "description_de": "Dragonir lebt in unberührten Meeren und Seen. Es kann das Wetter beeinflussen und nutzt diese Kraft, um auf dem Wind in den Himmel aufzusteigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Dragonite",
@@ -5639,7 +5719,9 @@
       "evolution_ref": {
         "species_id": 149,
         "evolution_chain_id": 76
-      }
+      },
+      "description_de": "Dragoran ist gutmütig. Entdeckt es einen Menschen oder ein Pokémon, das zu ertrinken droht, muss es einfach helfen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Mewtwo",
@@ -5677,7 +5759,9 @@
       "evolution_ref": {
         "species_id": 150,
         "evolution_chain_id": 77
-      }
+      },
+      "description_de": "Mewtus DNA ist der von Mew sehr ähnlich. Seine Größe und sein Wesen unterscheiden sich jedoch erheblich.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Mew",
@@ -5715,7 +5799,9 @@
       "evolution_ref": {
         "species_id": 151,
         "evolution_chain_id": 78
-      }
+      },
+      "description_de": "Unter dem Mikroskop kann man erkennen, dass Mew ein kurzes, feines und äußerst zartes Fell besitzt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Chikorita",
@@ -5758,7 +5844,9 @@
       "evolution_ref": {
         "species_id": 152,
         "evolution_chain_id": 79
-      }
+      },
+      "description_de": "Im Kampf schwenkt Endivie sein Blatt, um Gegner auf Abstand zu halten. Gleichzeitig verströmt es einen süßen Duft, der die kämpfenden Pokémon beruhigt und eine friedliche Atmosphäre schafft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Bayleef",
@@ -5801,7 +5889,9 @@
       "evolution_ref": {
         "species_id": 153,
         "evolution_chain_id": 79
-      }
+      },
+      "description_de": "Lorblatt trägt am Hals einen Kranz aus eingerollten Blättern. In jedem dieser röhrenförmigen Blätter wächst ein kleiner Baumtrieb, dessen Duft Menschen munter macht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Meganium",
@@ -5844,7 +5934,9 @@
       "evolution_ref": {
         "species_id": 154,
         "evolution_chain_id": 79
-      }
+      },
+      "description_de": "Der Duft von Megan ies Blüte beruhigt die Gefühle. Im Kampf verströmt es besonders viel davon, um den Kampfgeist seiner Gegner zu schwächen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Cyndaquil",
@@ -5887,7 +5979,9 @@
       "evolution_ref": {
         "species_id": 155,
         "evolution_chain_id": 80
-      }
+      },
+      "description_de": "Feurigel schützt sich, indem es die Flammen auf seinem Rücken aufflammen lässt. Ist es wütend, brennen sie kräftig; ist es erschöpft, flackern sie nur schwach.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Quilava",
@@ -5930,7 +6024,9 @@
       "evolution_ref": {
         "species_id": 156,
         "evolution_chain_id": 80
-      }
+      },
+      "description_de": "Igelavar hält Gegner mit seinen intensiven Flammen und extrem heißer Luft auf Abstand. Dank seiner Beweglichkeit weicht es Angriffen aus und verbrennt Gegner gleichzeitig.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Hisuian Typhlosion",
@@ -5968,7 +6064,9 @@
       "evolution_ref": {
         "species_id": 157,
         "evolution_chain_id": 80
-      }
+      },
+      "description_de": "Tornupto verbirgt sich hinter einer flimmernden Hitzewand, die durch seine extrem heißen Flammen entsteht. Es erzeugt explosive Feuerstöße, die alles zu Asche verbrennen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Typhlosion",
@@ -6011,7 +6109,9 @@
       "evolution_ref": {
         "species_id": 157,
         "evolution_chain_id": 80
-      }
+      },
+      "description_de": "Tornupto verbirgt sich hinter einer flimmernden Hitzewand, die durch seine extrem heißen Flammen entsteht. Es erzeugt explosive Feuerstöße, die alles zu Asche verbrennen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Totodile",
@@ -6054,7 +6154,9 @@
       "evolution_ref": {
         "species_id": 158,
         "evolution_chain_id": 81
-      }
+      },
+      "description_de": "Obwohl Karnimani klein ist, besitzt es äußerst kräftige Kiefer. Was es für spielerisches Knabbern hält, kann schwere Verletzungen verursachen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Croconaw",
@@ -6097,7 +6199,9 @@
       "evolution_ref": {
         "species_id": 159,
         "evolution_chain_id": 81
-      }
+      },
+      "description_de": "Wenn Tyracroc seine Kiefer um einen Gegner schließt, lässt es nicht mehr los. Die nach hinten gebogenen Zahnspitzen wirken wie Widerhaken und lassen sich kaum wieder lösen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Feraligatr",
@@ -6140,7 +6244,9 @@
       "evolution_ref": {
         "species_id": 160,
         "evolution_chain_id": 81
-      }
+      },
+      "description_de": "Impergator schüchtert Gegner ein, indem es sein riesiges Maul aufreißt. Im Kampf stößt es sich mit seinen kräftigen Hinterbeinen vom Boden ab und stürmt blitzschnell nach vorne.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
     },
     {
       "entry_name": "Sentret",
