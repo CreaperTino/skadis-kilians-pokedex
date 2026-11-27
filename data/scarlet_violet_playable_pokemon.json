@@ -35654,9 +35654,9 @@
       "form_entries_mapped": 826,
       "form_entries_total": 826,
       "evolution_chains": 540,
-      "evolution_edges": 616
+      "evolution_edges": 613
     },
     "source": "PokéAPI CSV-Daten, Versiongruppen 25–27 sowie markierte ältere Fallbacks",
-    "note": "Jeder Eintrag verweist über evolution_ref auf seine vollständige Entwicklungsfamilie und die Bedingungen in evolution_chains.json."
+    "note": "Jeder Eintrag verweist über evolution_ref auf seine vollständige Entwicklungsfamilie und die Bedingungen in evolution_chains.json. Verifizierungsstatus und Spielanwendbarkeit stehen je Entwicklungsweg."
   }
 }
