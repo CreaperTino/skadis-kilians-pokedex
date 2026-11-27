@@ -5,8 +5,8 @@
     "unique_species": 733,
     "form_entries": 826,
     "regional_dex_entries": 843,
-    "description_de_entries": 484,
-    "description_de_species": 431
+    "description_de_entries": 531,
+    "description_de_species": 470
   },
   "sources": [
     {
@@ -21972,7 +21972,9 @@
       "evolution_ref": {
         "species_id": 641,
         "evolution_chain_id": 328
-      }
+      },
+      "description_de": "Die untere Hälfte von Boreos' Körper ist von einer Energiewolke umgeben. Damit rast es mit hoher Geschwindigkeit über den Himmel.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Tornadus (Therian)",
@@ -22011,7 +22013,9 @@
       "evolution_ref": {
         "species_id": 641,
         "evolution_chain_id": 328
-      }
+      },
+      "description_de": "Die untere Hälfte von Boreos' Körper ist von einer Energiewolke umgeben. Damit rast es mit hoher Geschwindigkeit über den Himmel.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Thundurus",
@@ -22050,7 +22054,9 @@
       "evolution_ref": {
         "species_id": 642,
         "evolution_chain_id": 329
-      }
+      },
+      "description_de": "Die Stacheln an Voltolos' Schweif entladen gewaltige Blitze. Es fliegt durch die Einall-Region und lässt überall Blitze niedergehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Thundurus (Therian)",
@@ -22089,7 +22095,9 @@
       "evolution_ref": {
         "species_id": 642,
         "evolution_chain_id": 329
-      }
+      },
+      "description_de": "Die Stacheln an Voltolos' Schweif entladen gewaltige Blitze. Es fliegt durch die Einall-Region und lässt überall Blitze niedergehen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Reshiram",
@@ -22127,7 +22135,9 @@
       "evolution_ref": {
         "species_id": 643,
         "evolution_chain_id": 330
-      }
+      },
+      "description_de": "Dieses Legendäre Pokémon kann die Welt mit Feuer versengen. Es unterstützt Menschen, die eine Welt voller Wahrheit erschaffen wollen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Zekrom",
@@ -22165,7 +22175,9 @@
       "evolution_ref": {
         "species_id": 644,
         "evolution_chain_id": 331
-      }
+      },
+      "description_de": "Dieses Legendäre Pokémon kann die Welt mit Blitzen versengen. Es unterstützt Menschen, die eine ideale Welt erschaffen wollen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Landorus",
@@ -22204,7 +22216,9 @@
       "evolution_ref": {
         "species_id": 645,
         "evolution_chain_id": 332
-      }
+      },
+      "description_de": "Auf Feldern, die Demeteros besucht, fallen die Ernten besonders reich aus. Deshalb wird es auch „Schutzpatron der Felder“ genannt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Landorus (Therian)",
@@ -22243,7 +22257,9 @@
       "evolution_ref": {
         "species_id": 645,
         "evolution_chain_id": 332
-      }
+      },
+      "description_de": "Auf Feldern, die Demeteros besucht, fallen die Ernten besonders reich aus. Deshalb wird es auch „Schutzpatron der Felder“ genannt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kyurem",
@@ -22281,7 +22297,9 @@
       "evolution_ref": {
         "species_id": 646,
         "evolution_chain_id": 333
-      }
+      },
+      "description_de": "Dieses Legendäre Eis-Pokémon wartet auf einen Helden, der die fehlenden Teile seines Körpers mit Wahrheit oder Idealen ergänzt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kyurem (Black)",
@@ -22320,7 +22338,9 @@
       "evolution_ref": {
         "species_id": 646,
         "evolution_chain_id": 333
-      }
+      },
+      "description_de": "Dieses Legendäre Eis-Pokémon wartet auf einen Helden, der die fehlenden Teile seines Körpers mit Wahrheit oder Idealen ergänzt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Kyurem (White)",
@@ -22359,7 +22379,9 @@
       "evolution_ref": {
         "species_id": 646,
         "evolution_chain_id": 333
-      }
+      },
+      "description_de": "Dieses Legendäre Eis-Pokémon wartet auf einen Helden, der die fehlenden Teile seines Körpers mit Wahrheit oder Idealen ergänzt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Keldeo",
@@ -22397,7 +22419,9 @@
       "evolution_ref": {
         "species_id": 647,
         "evolution_chain_id": 334
-      }
+      },
+      "description_de": "Keldeo durchquert die Welt, indem es über die Oberfläche von Meeren und Flüssen läuft. Besonders gern hält es sich an schönen Uferlandschaften auf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Meloetta",
@@ -22436,7 +22460,9 @@
       "evolution_ref": {
         "species_id": 648,
         "evolution_chain_id": 335
-      }
+      },
+      "description_de": "Die Melodien, die Meloetta singt, können Pokémon, die sie hören, glücklich oder traurig stimmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Meloetta (Pirouette)",
@@ -22475,7 +22501,9 @@
       "evolution_ref": {
         "species_id": 648,
         "evolution_chain_id": 335
-      }
+      },
+      "description_de": "Die Melodien, die Meloetta singt, können Pokémon, die sie hören, glücklich oder traurig stimmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Chespin",
@@ -22518,7 +22546,9 @@
       "evolution_ref": {
         "species_id": 650,
         "evolution_chain_id": 337
-      }
+      },
+      "description_de": "Die Stacheln auf Igamaros Kopf sind normalerweise weich. Spannt es sie jedoch an, werden ihre Spitzen so hart und scharf, dass sie sogar Felsen durchbohren können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Quilladin",
@@ -22561,7 +22591,9 @@
       "evolution_ref": {
         "species_id": 651,
         "evolution_chain_id": 337
-      }
+      },
+      "description_de": "Igastarnish verlässt sich auf seinen robusten Panzer, um Angriffe von Fressfeinden abzuwehren. Anschließend schlägt es mit seinen scharfen Stacheln zurück.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Chesnaught",
@@ -22604,7 +22636,9 @@
       "evolution_ref": {
         "species_id": 652,
         "evolution_chain_id": 337
-      }
+      },
+      "description_de": "Brigarons Rammattacke ist so kraftvoll, dass es damit sogar einen 50 Tonnen schweren Panzer umwerfen kann. Seine Freunde schützt es mit dem eigenen Körper.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Fennekin",
@@ -22647,7 +22681,9 @@
       "evolution_ref": {
         "species_id": 653,
         "evolution_chain_id": 338
-      }
+      },
+      "description_de": "Wenn Fynx einen Zweig frisst, erhält es neue Energie. Aus seinen großen Ohren strömt Luft, die heißer als 200 Grad Celsius werden kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Braixen",
@@ -22690,7 +22726,9 @@
       "evolution_ref": {
         "species_id": 654,
         "evolution_chain_id": 338
-      }
+      },
+      "description_de": "Rutena trägt einen Zweig in seinem Schweif. Durch Reibung an seinem Fell entzündet es ihn und stürzt sich anschließend in den Kampf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Delphox",
@@ -22733,7 +22771,9 @@
       "evolution_ref": {
         "species_id": 655,
         "evolution_chain_id": 338
-      }
+      },
+      "description_de": "Fennexis konzentriert sich auf die Flamme an der Spitze seines Zweigs. Dadurch kann es angeblich sogar einen Blick in die Zukunft werfen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Froakie",
@@ -22776,7 +22816,9 @@
       "evolution_ref": {
         "species_id": 656,
         "evolution_chain_id": 339
-      }
+      },
+      "description_de": "Froxy sondert an Brust und Rücken elastische Bläschen ab. Diese schützen seinen Körper und dämpfen die Wucht gegnerischer Angriffe.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Frogadier",
@@ -22819,7 +22861,9 @@
       "evolution_ref": {
         "species_id": 657,
         "evolution_chain_id": 339
-      }
+      },
+      "description_de": "Amphizel kann mit Bläschen bedeckte Kieselsteine äußerst präzise werfen. Damit trifft es sogar leere Dosen aus großer Entfernung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Greninja",
@@ -22862,7 +22906,9 @@
       "evolution_ref": {
         "species_id": 658,
         "evolution_chain_id": 339
-      }
+      },
+      "description_de": "Quajutsu formt aus verdichtetem Wasser Wurfsterne. Wirbelt es sie herum und schleudert sie mit hoher Geschwindigkeit, können sie sogar Metall zerteilen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Greninja (Ash)",
@@ -22901,7 +22947,9 @@
       "evolution_ref": {
         "species_id": 658,
         "evolution_chain_id": 339
-      }
+      },
+      "description_de": "Quajutsu formt aus verdichtetem Wasser Wurfsterne. Wirbelt es sie herum und schleudert sie mit hoher Geschwindigkeit, können sie sogar Metall zerteilen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Fletchling",
@@ -22948,7 +22996,9 @@
       "evolution_ref": {
         "species_id": 661,
         "evolution_chain_id": 341
-      }
+      },
+      "description_de": "Die melodischen Rufe von Dartiri sind in Wirklichkeit Warnsignale. Dringt jemand in sein Revier ein, pickt es unerbittlich auf den Eindringling ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Fletchinder",
@@ -22995,7 +23045,9 @@
       "evolution_ref": {
         "species_id": 662,
         "evolution_chain_id": 341
-      }
+      },
+      "description_de": "Dartignis schleudert Glut in das Nest seiner Beute. Sobald diese erschrocken herausspringt, greift es mit seinen scharfen Krallen an.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Talonflame",
@@ -23042,7 +23094,9 @@
       "evolution_ref": {
         "species_id": 663,
         "evolution_chain_id": 341
-      }
+      },
+      "description_de": "Fiaro jagt hauptsächlich andere Vogel-Pokémon. Um Gegner einzuschüchtern, lässt es Glut zwischen seinen Federn hervorsprühen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Scatterbug",
@@ -23085,7 +23139,9 @@
       "evolution_ref": {
         "species_id": 664,
         "evolution_chain_id": 342
-      }
+      },
+      "description_de": "Wird Purmel von Vogel-Pokémon angegriffen, versprüht es ein schwarzes Giftpulver. Bei Berührung kann dieses Pulver lähmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Spewpa",
@@ -23128,7 +23184,9 @@
       "evolution_ref": {
         "species_id": 665,
         "evolution_chain_id": 342
-      }
+      },
+      "description_de": "Puponcho versteckt sich im Schatten dichter Büsche. Greifen Fressfeinde an, sträubt es blitzschnell die Haare auf seinem Körper, um sie abzuschrecken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Vivillon",
@@ -23171,7 +23229,9 @@
       "evolution_ref": {
         "species_id": 666,
         "evolution_chain_id": 342
-      }
+      },
+      "description_de": "Vivillon mit ganz unterschiedlichen Flügelmustern kommen überall auf der Welt vor. Wie die Muster aussehen, hängt vom Klima ihres Lebensraums ab.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Litleo",
@@ -23218,7 +23278,9 @@
       "evolution_ref": {
         "species_id": 667,
         "evolution_chain_id": 343
-      }
+      },
+      "description_de": "Junge Leufeo leben in einem Rudel. Sobald sie selbstständig jagen können, müssen sie das Rudel verlassen und ihren eigenen Weg finden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Pyroar",
@@ -23265,7 +23327,9 @@
       "evolution_ref": {
         "species_id": 668,
         "evolution_chain_id": 343
-      }
+      },
+      "description_de": "Männliche Pyroleo wirken meistens faul. Wird das Rudel jedoch von einem starken Gegner angegriffen, beschützen sie ihre Freunde ohne Rücksicht auf sich selbst.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Flabébé",
@@ -23308,7 +23372,9 @@
       "evolution_ref": {
         "species_id": 669,
         "evolution_chain_id": 344
-      }
+      },
+      "description_de": "Ohne die Kraft einer Blume ist Flabébé schutzlos. Deshalb wandert es so lange umher, bis es eine Blume mit der passenden Farbe und Form gefunden hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Floette",
@@ -23351,7 +23417,9 @@
       "evolution_ref": {
         "species_id": 670,
         "evolution_chain_id": 344
-      }
+      },
+      "description_de": "Floette pflegt Blumen und setzt sie im Kampf als Waffen ein. Je prächtiger die Blüte ist, desto mehr Kraft steckt in ihr.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Florges",
@@ -23394,7 +23462,9 @@
       "evolution_ref": {
         "species_id": 671,
         "evolution_chain_id": 344
-      }
+      },
+      "description_de": "Florges kann die Blumen kontrollieren, die es selbst heranzieht. Die Blütenstürme, die es entfesselt, sind wunderschön und zugleich überwältigend stark.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Skiddo",
@@ -23437,7 +23507,9 @@
       "evolution_ref": {
         "species_id": 672,
         "evolution_chain_id": 345
-      }
+      },
+      "description_de": "Mähikel gilt als eines der ersten Pokémon, die friedlich mit Menschen zusammenlebten. Es besitzt ein besonders ruhiges und sanftes Wesen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Gogoat",
@@ -23480,7 +23552,9 @@
       "evolution_ref": {
         "species_id": 673,
         "evolution_chain_id": 345
-      }
+      },
+      "description_de": "An der Art, wie sein Trainer seine Hörner hält, erkennt Chevrumm dessen Gefühle. Dank dieser besonderen Verbindung können beide laufen, als wären sie eins.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Espurr",
@@ -23523,7 +23597,9 @@
       "evolution_ref": {
         "species_id": 677,
         "evolution_chain_id": 348
-      }
+      },
+      "description_de": "Psiaus Gesichtsausdruck verändert sich kaum. Hinter seinem scheinbar leeren Blick verbirgt sich jedoch ein gewaltiger Kampf, mit dem es seine zerstörerischen Psycho-Kräfte unter Kontrolle hält.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Meowstic",
@@ -23566,7 +23642,9 @@
       "evolution_ref": {
         "species_id": 678,
         "evolution_chain_id": 348
-      }
+      },
+      "description_de": "Wenn Psiaugon die augenähnlichen Muster auf der Innenseite seiner Ohren zeigt, entfesselt es seine Psycho-Kräfte. Normalerweise hält es diese Muster verborgen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Meowstic (Female)",
@@ -23605,7 +23683,9 @@
       "evolution_ref": {
         "species_id": 678,
         "evolution_chain_id": 348
-      }
+      },
+      "description_de": "Wenn Psiaugon die augenähnlichen Muster auf der Innenseite seiner Ohren zeigt, entfesselt es seine Psycho-Kräfte. Normalerweise hält es diese Muster verborgen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Inkay",
@@ -23648,7 +23728,9 @@
       "evolution_ref": {
         "species_id": 686,
         "evolution_chain_id": 352
-      }
+      },
+      "description_de": "Iscalar dreht sich im Kreis und lässt dabei die leuchtenden Punkte an seinem Körper aufblinken. Mit unterschiedlichen Lichtmustern verständigt es sich mit anderen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Malamar",
@@ -23691,7 +23773,9 @@
       "evolution_ref": {
         "species_id": 687,
         "evolution_chain_id": 352
-      }
+      },
+      "description_de": "Wer in Calamaneros leuchtende Punkte blickt, gerät schnell in einen hypnotischen Zustand und lässt sich von ihm kontrollieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Skrelp",
@@ -23734,7 +23818,9 @@
       "evolution_ref": {
         "species_id": 690,
         "evolution_chain_id": 354
-      }
+      },
+      "description_de": "Algitt treibt im Meer und tarnt sich zwischen schwimmendem Seetang. Kommen andere Pokémon, um den Tang zu fressen, macht Algitt stattdessen Jagd auf sie.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Dragalge",
@@ -23777,7 +23863,9 @@
       "evolution_ref": {
         "species_id": 691,
         "evolution_chain_id": 354
-      }
+      },
+      "description_de": "Tandrak nutzt eine giftige Flüssigkeit, die sogar Metall zersetzen kann. Damit versenkt es Tanker, die in sein Revier eindringen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Clauncher",
@@ -23820,7 +23908,9 @@
       "evolution_ref": {
         "species_id": 692,
         "evolution_chain_id": 355
-      }
+      },
+      "description_de": "Scampistos Scheren können im Kampf abbrechen, wachsen aber wieder nach. Das Fleisch im Inneren der Scheren gilt in Galar als besondere Delikatesse.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Clawitzer",
@@ -23863,7 +23953,9 @@
       "evolution_ref": {
         "species_id": 693,
         "evolution_chain_id": 355
-      }
+      },
+      "description_de": "Mit den Fühlern an seiner übergroßen Schere ortet Wummer seine Beute. Anschließend schießt es einen Wasserstrahl wie eine Kanonenkugel auf sie ab.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Sylveon",
@@ -23906,7 +23998,9 @@
       "evolution_ref": {
         "species_id": 700,
         "evolution_chain_id": 67
-      }
+      },
+      "description_de": "Feelinara sendet über seine bandartigen Fühler Wellen aus, die Feindseligkeit auflösen. So kann es Streit und Kämpfe verhindern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen"
     },
     {
       "entry_name": "Hawlucha",
@@ -36641,9 +36735,9 @@
     ],
     "sidecar": "data/pokemon_descriptions_de.json",
     "coverage": {
-      "sidecar_entries": 420,
-      "integrated_species": 274,
-      "integrated_entries_added": 484
+      "sidecar_entries": 480,
+      "integrated_species": 313,
+      "integrated_entries_added": 531
     }
   }
 }
