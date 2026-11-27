@@ -1203,6 +1203,306 @@
       460,
       "Rexblisar",
       "Entdeckt Rexblisar eine Gruppe Flampion, die Shnebedeck angreift, vertreibt es sie. Dabei schwingt es seine gewaltigen Arme wie Hämmer."
+    ],
+    [
+      461,
+      "Snibunna",
+      "Snibunna jagen im Rudel. Dank ihrer Zusammenarbeit können sie sogar Beute überwältigen, die so groß ist wie ein Mamutel."
+    ],
+    [
+      462,
+      "Magnezone",
+      "Manche glauben, Magnezone empfange über die Antenne auf seinem Kopf Signale aus dem Weltall und werde von einem geheimnisvollen Wesen gesteuert."
+    ],
+    [
+      463,
+      "Schlurplek",
+      "Schlurpleks ungewöhnlich lange Zunge kann ein Vielfaches seiner Körperlänge erreichen. Bis heute weiß niemand genau, wie sie sich so weit ausstrecken kann."
+    ],
+    [
+      464,
+      "Rihornior",
+      "Rihornior kann in die Öffnungen seiner Arme bis zu drei Geschosse laden. Es verschießt damit entweder Felsen oder sogar Kiesling."
+    ],
+    [
+      465,
+      "Tangoloss",
+      "Tangoloss kann seine beiden Arme beliebig weit ausstrecken. Neuere Forschungen haben gezeigt, dass diese Arme tatsächlich aus Bündeln von Ranken bestehen."
+    ],
+    [
+      466,
+      "Elevoltek",
+      "Die Menge an elektrischer Energie, die Elevoltek erzeugt, hängt von seinem Puls ab. Im Kampf steigt die Spannung besonders stark an."
+    ],
+    [
+      467,
+      "Magbrant",
+      "Wenn Magbrant tief einatmet, lodert das Feuer in seinem Bauch stärker auf. Dabei kann es eine Temperatur von über 2.000 Grad Celsius erreichen."
+    ],
+    [
+      468,
+      "Togekiss",
+      "Togekiss hält sich niemals in der Nähe von Streit oder Unruhen auf. In letzter Zeit wird es überhaupt nur noch äußerst selten gesehen."
+    ],
+    [
+      469,
+      "Yanmega",
+      "Yanmega greift am liebsten an, indem es im schnellen Vorbeiflug in den Kopf seiner Gegner beißt."
+    ],
+    [
+      470,
+      "Folipurba",
+      "In Galar schätzt man besonders den unverwechselbaren Duft, der von Folipurbas Blättern ausgeht. Aus diesem Aroma wird sogar ein beliebtes Parfüm hergestellt."
+    ],
+    [
+      471,
+      "Glaziola",
+      "Wer von dem wunderschönen Schneefall fasziniert ist, den Glaziola erzeugt, kann schneller gefrieren, als er merkt."
+    ],
+    [
+      472,
+      "Skorgro",
+      "Skorgro beobachtet seine Beute kopfüber hängend von einem Ast aus. Sobald sich eine günstige Gelegenheit bietet, stürzt es sich auf sie."
+    ],
+    [
+      473,
+      "Mamutel",
+      "Mamutel ist bereits auf Wandmalereien zu sehen, die mehr als 10.000 Jahre alt sind. Eine Zeit lang glaubte man sogar, es sei ausgestorben."
+    ],
+    [
+      474,
+      "Porygon-Z",
+      "Porygon-Z erhielt ein Programm, mit dem es sich zwischen Dimensionen bewegen sollte. Dieses Programm führte jedoch dazu, dass sein Verhalten instabil wurde."
+    ],
+    [
+      475,
+      "Galagladi",
+      "Galagladi entspricht dem Bild eines ehrenhaften Kriegers: Die Klingen an seinen Ellbogen setzt es nur ein, um sich selbst oder andere zu verteidigen."
+    ],
+    [
+      476,
+      "Voluminas",
+      "Voluminas kann seine sogenannten Nasenpass-Stützen kontrollieren. Manchmal verirren sie sich jedoch und kehren nicht mehr zurück."
+    ],
+    [
+      477,
+      "Zwirrfinst",
+      "Zwirrfinst folgt den Botschaften aus der Geisterwelt und entführt Menschen und Pokémon. Niemand weiß, ob es dabei einen eigenen Willen hat."
+    ],
+    [
+      478,
+      "Frosdedje",
+      "Der Legende nach starb einst eine Frau auf einem verschneiten Berg. Ihre unerfüllten Wünsche blieben zurück und ließen dieses Pokémon entstehen. Es soll gefrorene Seelen besonders gern mögen."
+    ],
+    [
+      479,
+      "Rotom",
+      "Die Erfindung eines Jungen führte zur Entwicklung zahlreicher Maschinen, die Rotoms besondere Fähigkeiten nutzen."
+    ],
+    [
+      480,
+      "Selfe",
+      "Selfe ist als „Wesen des Wissens“ bekannt. Man sagt, dass es jedem, der ihm in die Augen sieht, die Erinnerung nehmen kann."
+    ],
+    [
+      481,
+      "Vesprit",
+      "Vesprit ist als „Wesen der Gefühle“ bekannt. Der Legende nach lehrte es die Menschen, wie wertvoll Trauer, Schmerz und Freude sind."
+    ],
+    [
+      482,
+      "Tobutz",
+      "Tobutz ist als „Wesen des Willens“ bekannt. Es schläft auf dem Grund eines Sees, um das Gleichgewicht der Welt zu bewahren."
+    ],
+    [
+      483,
+      "Dialga",
+      "Dialga ist ein Pokémon aus alten Legenden. Man sagt, dass die Zeit erst zu fließen begann, als Dialga geboren wurde."
+    ],
+    [
+      484,
+      "Palkia",
+      "Der Legende nach lebt Palkia in einer Lücke einer räumlichen Dimension, die parallel zu unserer eigenen verläuft."
+    ],
+    [
+      485,
+      "Heatran",
+      "Heatran lebt in vulkanischen Höhlen. Mit seinen kreuzförmigen Füßen kann es sich sogar an Wänden und Decken festkrallen und dort entlangkriechen."
+    ],
+    [
+      486,
+      "Regigigas",
+      "Der Legende nach erschuf Regigigas Pokémon, die ihm ähneln, und verwendete dafür einen besonderen Eisberg, Felsen und Magma."
+    ],
+    [
+      487,
+      "Giratina",
+      "Man sagt, Giratina lebe in einer Welt auf der anderen Seite unserer eigenen. Dort sind die Naturgesetze verdreht und vieles ist äußerst seltsam."
+    ],
+    [
+      488,
+      "Cresselia",
+      "Aus Cresselias Flügeln lösen sich glänzende Partikel, die wie ein Schleier wirken. Es soll den zunehmenden Mond verkörpern."
+    ],
+    [
+      489,
+      "Phione",
+      "Wenn das Wasser wärmer wird, bläht Phione den Schwimmkörper auf seinem Kopf auf und treibt gemächlich in Gruppen über das Meer."
+    ],
+    [
+      490,
+      "Manaphy",
+      "Manaphy wird mit einer wundersamen Fähigkeit geboren, durch die es eine enge Bindung zu jedem Pokémon aufbauen kann."
+    ],
+    [
+      491,
+      "Darkrai",
+      "Darkrai vertreibt Menschen und Pokémon aus seinem Revier, indem es sie in einen tiefen, alptraumartigen Schlaf versetzt."
+    ],
+    [
+      492,
+      "Shaymin",
+      "Shaymin kann Giftstoffe aus der Luft lösen und dadurch verdorrtes Land augenblicklich in ein üppiges Blumenfeld verwandeln."
+    ],
+    [
+      493,
+      "Arceus",
+      "Den Legenden von Sinnoh zufolge schlüpfte Arceus aus einem Ei und erschuf alles, was es auf dieser Welt gibt."
+    ],
+    [
+      494,
+      "Victini",
+      "Victini bringt den Sieg. Man sagt, dass Trainer, die mit Victini unterwegs sind, jeden Kampf und jede Begegnung gewinnen."
+    ],
+    [
+      495,
+      "Serpifeu",
+      "Sonnenlicht macht Serpifeus Bewegungen schneller. Mit seinen Ranken kann es geschickter umgehen als mit seinen Händen."
+    ],
+    [
+      496,
+      "Efoserp",
+      "Efoserp gleitet förmlich über den Boden. Mit seinen schnellen Bewegungen bringt es Gegner durcheinander und greift dann mit einer Ranke an."
+    ],
+    [
+      497,
+      "Serpiroyal",
+      "Serpiroyal zeigt seine ganze Stärke nur gegen mächtige Gegner, die sich vom durchdringenden Blick seiner edlen Augen nicht einschüchtern lassen."
+    ],
+    [
+      498,
+      "Floink",
+      "Floink weicht gegnerischen Angriffen geschickt aus und schießt dabei Feuerbälle aus seiner Nase. Bevor es Beeren frisst, röstet es sie."
+    ],
+    [
+      499,
+      "Ferkokel",
+      "Je mehr Ferkokel frisst, desto mehr Brennstoff steht ihm für das Feuer in seinem Bauch zur Verfügung. Dadurch wird es noch kräftiger."
+    ],
+    [
+      500,
+      "Flambirex",
+      "Flambirex kann seine Fäuste entzünden und damit Feuerschläge ausführen. Es kümmert sich sehr um seine Freunde."
+    ],
+    [
+      501,
+      "Ottaro",
+      "Die Muschelschale auf Ottaros Bauch dient nicht nur zum Kämpfen. Mit ihr kann es auch harte Beeren aufbrechen."
+    ],
+    [
+      502,
+      "Zwottronin",
+      "Zwottronin erlernt seine fließenden Bewegungen mit zwei Muschelschalen durch besonders strenges Training."
+    ],
+    [
+      503,
+      "Admurai",
+      "In der Zeit, in der ein Gegner blinzelt, kann Admurai die Klingen an seinen Vorderbeinen ziehen und wieder in ihre Scheiden zurückstecken."
+    ],
+    [
+      504,
+      "Nagelotz",
+      "Nagelotz bewahrt Nahrung in seinen Backentaschen auf und kann damit tagelang Wache halten. Mit seinem Schweif verständigt es sich mit anderen."
+    ],
+    [
+      505,
+      "Kukmarda",
+      "Kukmarda bringt seinen Körper und seine Augen mit einem leuchtenden Stoff zum Glühen. Damit blendet es angreifende Gegner."
+    ],
+    [
+      506,
+      "Yorkleff",
+      "Yorkleff ist mutig, aber auch vorsichtig. Mit dem weichen Fell in seinem Gesicht nimmt es Informationen über seine Umgebung auf."
+    ],
+    [
+      507,
+      "Terribark",
+      "Terribark ist sehr intelligent und freundlich. Deshalb gibt es die Theorie, dass es das erste Pokémon war, das eine enge Partnerschaft mit Menschen einging."
+    ],
+    [
+      508,
+      "Bissbark",
+      "Bissbark lebt gern mit Menschen zusammen. Selbst ein wild gefangenes Bissbark fasst bereits nach etwa drei Tagen Vertrauen zu ihnen."
+    ],
+    [
+      509,
+      "Felilou",
+      "Felilou stiehlt Menschen Dinge, nur um sich an deren verärgerten Reaktionen zu erfreuen. Mit dem Pokémon Kleptifux verbindet es eine Rivalität."
+    ],
+    [
+      510,
+      "Kleoparda",
+      "Lass dich nicht von Kleopardas wunderschönem Fell und seiner eleganten Gestalt täuschen. Es ist launisch und kann äußerst grausam sein."
+    ],
+    [
+      511,
+      "Vegimak",
+      "Vegimak teilt das Blatt auf seinem Kopf mit erschöpften Pokémon. Diese Blätter sollen beruhigend wirken und Stress lindern."
+    ],
+    [
+      512,
+      "Vegichita",
+      "Vegichita greift Gegner mit Schlägen seines dornigen Schweifs an. Es besitzt ein wildes und ungestümes Temperament."
+    ],
+    [
+      513,
+      "Grillmak",
+      "Grillmak ist sehr intelligent und röstet Beeren, bevor es sie frisst. Außerdem hilft es gern Menschen."
+    ],
+    [
+      514,
+      "Grillchita",
+      "Im Körper von Grillchita brennt eine Flamme. Es schleudert Glut von seinem Kopf und Schweif, um Gegner zu versengen."
+    ],
+    [
+      515,
+      "Sodamak",
+      "Das Wasser, das Sodamak in seinem Haarschopf speichert, ist reich an Nährstoffen. Mit seinem Schweif verteilt es dieses Wasser auf Pflanzen."
+    ],
+    [
+      516,
+      "Sodachita",
+      "Der Wasserstrahl, den Sodachita mit hohem Druck aus seinem Schweif schießt, ist so stark, dass er sogar eine Betonwand zerstören kann."
+    ],
+    [
+      517,
+      "Somniam",
+      "Spät in der Nacht taucht Somniam neben den Kopfkissen von Menschen auf. Es ernährt sich von Träumen, wobei die Muster auf seinem Körper schwach leuchten."
+    ],
+    [
+      518,
+      "Somnivora",
+      "Wenn dunkler Nebel aus Somnivoras Körper aufsteigt, sollte man ihm nicht zu nahe kommen. Sonst können die eigenen Albträume Wirklichkeit werden."
+    ],
+    [
+      519,
+      "Dusselgurr",
+      "Dusselgurr folgt Menschen überallhin. Wer Futter ausstreut, sollte vorsichtig sein: Es können sich auf einmal mehrere Hundert dieser Pokémon versammeln."
+    ],
+    [
+      520,
+      "Navitaub",
+      "Navitaub fliegt recht schnell. Ganz gleich, wie weit es sich von zu Hause entfernt – es findet immer zu seinem Trainer und seinem Nest zurück."
     ]
   ],
   "schema_version": "1.1",
