@@ -209,3 +209,14 @@ Das Archivverzeichnis wurde ausgelesen:
 - Der Dateibereich 001–480 fehlt in diesem Teilarchiv und wird erwartet, falls dieser Teil separat geliefert wird.
 
 Die hochauflösenden nummerierten Dateien sind die vorgesehene Bildquelle für die Pokémon-Einzelseiten, sobald der vollständige Nummernbereich vorliegt.
+
+
+## Eingang hochauflösender Bildsatz 2 (27.11.2026)
+
+Das Archiv `large_images_2.rar` wurde eingelesen und sein Inhaltsverzeichnis geprüft:
+- 480 PNG-Dateien mit fortlaufenden Nationaldex-Dateinamen `001.png` bis `480.png`.
+- Zusammen mit `large_images_1.rar` (481–1025) ist damit der Nummernbereich 001–1025 vollständig abgedeckt.
+- Die beiden hochauflösenden Bildarchive ergeben somit 1.025 nummerierte Pokémon-Bilddateien.
+- Die Bilddateien sind für die Einzelporträts vorgesehen; `alt_images.rar` bleibt ausschließlich für Deckblatt-Collage und dezente Elemente im Inhaltsverzeichnis reserviert.
+
+Hinweis zur technischen Prüfung: Das Archiv-Inhaltsverzeichnis und die Dateinamen konnten geprüft werden. Die vollständige Bilddaten-Extraktion und Sichtkontrolle wird bei der eigentlichen Bildverarbeitung vorgenommen.
