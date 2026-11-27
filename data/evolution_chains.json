@@ -29,7 +29,7 @@
     "form_entries_mapped": 826,
     "form_entries_total": 826,
     "evolution_chains": 540,
-    "evolution_edges": 613
+    "evolution_edges": 612
   },
   "methodology": [
     "Entwicklungsfamilien werden über evolution_chain_id vollständig rekonstruiert.",
@@ -1465,7 +1465,9 @@
               "name_de": "Zornesfaust"
             },
             "minimum_move_count": 20,
-            "description": "Attacke einsetzen; Attacke Zornesfaust einsetzen; 20-mal"
+            "description": "Attacke einsetzen; Attacke Zornesfaust einsetzen; 20-mal",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2723,14 +2725,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 20,
             "relative_physical_stats": 1,
             "description": "Levelaufstieg; ab Level 20; Angriff > Verteidigung",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -2739,14 +2742,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 20,
             "relative_physical_stats": -1,
             "description": "Levelaufstieg; ab Level 20; Angriff < Verteidigung",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -2755,14 +2759,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "gold-silver",
-            "version_group_id": 3,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 20,
             "relative_physical_stats": 0,
             "description": "Levelaufstieg; ab Level 20; Angriff = Verteidigung",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -2977,13 +2982,12 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "time_of_day": "day",
             "description": "Levelaufstieg; mit getragenem Ovalen Stein; tags",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Ovaler Stein"
             },
@@ -4902,16 +4906,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "known_move": {
               "id": 102,
               "name_de": "Mimikry"
             },
             "description": "Levelaufstieg; kennt Mimikry",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -5011,16 +5014,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "known_move": {
               "id": 458,
               "name_de": "Doppelschlag"
             },
             "description": "Levelaufstieg; kennt Doppelschlag",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -5099,16 +5101,15 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "known_move": {
               "id": 246,
               "name_de": "Antik-Kraft"
             },
             "description": "Levelaufstieg; kennt Antik-Kraft",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -5177,7 +5178,9 @@
               "id": 10422,
               "identifier": "wooper-paldea"
             },
-            "description": "Levelaufstieg; ab Level 20; Form-ID 10422 erforderlich"
+            "description": "Levelaufstieg; ab Level 20; Form-ID 10422 erforderlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5360,7 +5363,9 @@
               "id": 888,
               "name_de": "Doppelstrahl"
             },
-            "description": "Levelaufstieg; kennt Doppelstrahl"
+            "description": "Levelaufstieg; kennt Doppelstrahl",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5448,7 +5453,9 @@
             },
             "condition_expression": "EC 100 % 0 !=",
             "percentage_chance": 99,
-            "description": "Levelaufstieg; kennt Hyperbohrer; Formbedingung: EC 100 % 0 !=; 99% Wahrscheinlichkeit"
+            "description": "Levelaufstieg; kennt Hyperbohrer; Formbedingung: EC 100 % 0 !=; 99% Wahrscheinlichkeit",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -5471,7 +5478,9 @@
             },
             "condition_expression": "EC 100 % 0 ==",
             "percentage_chance": 1,
-            "description": "Levelaufstieg; kennt Hyperbohrer; Formbedingung: EC 100 % 0 ==; 1% Wahrscheinlichkeit"
+            "description": "Levelaufstieg; kennt Hyperbohrer; Formbedingung: EC 100 % 0 ==; 1% Wahrscheinlichkeit",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -5505,13 +5514,12 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "legends-arceus",
-            "version_group_id": 24,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
             "time_of_day": "night",
             "description": "Levelaufstieg; mit getragenem Scharfzahn; nachts",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "held_item": {
               "name_de": "Scharfzahn"
             },
@@ -5715,7 +5723,9 @@
               "id": 10404,
               "identifier": "sneasel-hisui"
             },
-            "description": "Levelaufstieg; mit getragenem Item Scharfklaue; tags; Form-ID 10404 erforderlich"
+            "description": "Levelaufstieg; mit getragenem Item Scharfklaue; tags; Form-ID 10404 erforderlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -7444,7 +7454,9 @@
               "id": 83,
               "name_de": "Donnerstein"
             },
-            "description": "Entwicklungsitem einsetzen; mit Donnerstein"
+            "description": "Entwicklungsitem einsetzen; mit Donnerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -8459,19 +8471,19 @@
           "condition": {
             "trigger": "trade",
             "trigger_de": "Tausch",
-            "version_group": "brilliant-diamond-shining-pearl",
-            "version_group_id": 23,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": false,
-            "minimum_beauty": 170,
-            "description": "Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
+            "description": "Tausch; mit getragener Prismaschuppe",
             "alternative_conditions": [
               {
                 "trigger": "level-up",
                 "trigger_de": "Levelaufstieg",
                 "minimum_beauty": 170,
-                "description": "Levelaufstieg mit maximaler Schönheit"
+                "description": "Levelaufstieg mit maximaler Schönheit",
+                "version_group": "older-games",
+                "not_available_in_scarlet_violet": true
               }
             ],
             "held_item": {
@@ -8479,24 +8491,6 @@
             },
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
-          }
-        },
-        {
-          "from": 349,
-          "to": 350,
-          "condition": {
-            "trigger": "trade",
-            "trigger_de": "Tausch",
-            "version_group": "brilliant-diamond-shining-pearl",
-            "version_group_id": 23,
-            "verified_in_scarlet_violet": false,
-            "is_default": false,
-            "held_item": {
-              "id": 537,
-              "name_de": "Meteorit"
-            },
-            "description": "Tausch; mit getragenem Item Meteorit",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert."
           }
         }
       ]
@@ -8682,14 +8676,13 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "time_of_day": "night",
             "minimum_happiness": 220,
             "description": "Levelaufstieg; hohe Freundschaft; nachts",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -10353,14 +10346,13 @@
           "condition": {
             "trigger": "level-up",
             "trigger_de": "Levelaufstieg",
-            "version_group": "diamond-pearl",
-            "version_group_id": 8,
-            "verified_in_scarlet_violet": false,
+            "version_group": "scarlet-violet",
+            "version_group_id": 25,
+            "verified_in_scarlet_violet": true,
             "is_default": true,
             "time_of_day": "day",
             "minimum_happiness": 160,
             "description": "Levelaufstieg; hohe Freundschaft; tags",
-            "data_note": "Aus der jüngsten dokumentierten älteren Spielgruppe übernommen; nicht separat für Karmesin/Purpur versioniert.",
             "verification_source": "Pokémon Database – Evolution chart",
             "verification_url": "https://pokemondb.net/evolution"
           }
@@ -13711,7 +13703,9 @@
             "version_group_id": 25,
             "verified_in_scarlet_violet": true,
             "is_default": true,
-            "description": "Drei gegnerische Caesurio besiegen"
+            "description": "Drei gegnerische Caesurio besiegen",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -17173,7 +17167,9 @@
               "id": 885,
               "name_de": "Eisstein"
             },
-            "description": "Entwicklungsitem einsetzen; mit Eisstein"
+            "description": "Entwicklungsitem einsetzen; mit Eisstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -19207,7 +19203,9 @@
               "id": 2109,
               "name_de": "Saftiger Apfel"
             },
-            "description": "Entwicklungsitem einsetzen; mit Saftiger Apfel"
+            "description": "Entwicklungsitem einsetzen; mit Saftiger Apfel",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -19224,7 +19222,9 @@
               "id": 913,
               "name_de": "Drachenschrei"
             },
-            "description": "Levelaufstieg; kennt Drachenschrei"
+            "description": "Levelaufstieg; kennt Drachenschrei",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21482,7 +21482,9 @@
               "id": 2232,
               "name_de": "Legierungsmetall"
             },
-            "description": "Entwicklungsitem einsetzen; mit Legierungsmetall"
+            "description": "Entwicklungsitem einsetzen; mit Legierungsmetall",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21637,7 +21639,9 @@
               "id": 892,
               "identifier": "urshifu-single-strike"
             },
-            "description": "Entwicklungsitem einsetzen; mit Unlicht-Schriftrolle"
+            "description": "Entwicklungsitem einsetzen; mit Unlicht-Schriftrolle",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -21658,7 +21662,9 @@
               "id": 10360,
               "identifier": "urshifu-rapid-strike"
             },
-            "description": "Entwicklungsitem einsetzen; mit Wasser-Schriftrolle"
+            "description": "Entwicklungsitem einsetzen; mit Wasser-Schriftrolle",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21811,7 +21817,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 16,
-            "description": "Levelaufstieg; ab Level 16"
+            "description": "Levelaufstieg; ab Level 16",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -21825,7 +21833,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 36,
-            "description": "Levelaufstieg; ab Level 36"
+            "description": "Levelaufstieg; ab Level 36",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21873,7 +21883,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 16,
-            "description": "Levelaufstieg; ab Level 16"
+            "description": "Levelaufstieg; ab Level 16",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -21887,7 +21899,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 36,
-            "description": "Levelaufstieg; ab Level 36"
+            "description": "Levelaufstieg; ab Level 36",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21935,7 +21949,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 16,
-            "description": "Levelaufstieg; ab Level 16"
+            "description": "Levelaufstieg; ab Level 16",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -21949,7 +21965,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 36,
-            "description": "Levelaufstieg; ab Level 36"
+            "description": "Levelaufstieg; ab Level 36",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -21993,7 +22011,9 @@
               "id": 916,
               "identifier": "oinkologne-male"
             },
-            "description": "Levelaufstieg; ab Level 18; männlich"
+            "description": "Levelaufstieg; ab Level 18; männlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22012,7 +22032,9 @@
               "id": 10423,
               "identifier": "oinkologne-female"
             },
-            "description": "Levelaufstieg; ab Level 18; weiblich"
+            "description": "Levelaufstieg; ab Level 18; weiblich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22051,7 +22073,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 15,
-            "description": "Levelaufstieg; ab Level 15"
+            "description": "Levelaufstieg; ab Level 15",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22090,7 +22114,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 24,
-            "description": "Levelaufstieg; ab Level 24"
+            "description": "Levelaufstieg; ab Level 24",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22138,7 +22164,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 18,
-            "description": "Levelaufstieg; ab Level 18"
+            "description": "Levelaufstieg; ab Level 18",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22152,7 +22180,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_steps": 1000,
-            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon"
+            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22197,7 +22227,9 @@
             },
             "condition_expression": "EC 100 % 0 !=",
             "percentage_chance": 99,
-            "description": "Levelaufstieg im Kampf; ab Level 25; Formbedingung: EC 100 % 0 !=; 99% Wahrscheinlichkeit"
+            "description": "Levelaufstieg im Kampf; ab Level 25; Formbedingung: EC 100 % 0 !=; 99% Wahrscheinlichkeit",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22217,7 +22249,9 @@
             },
             "condition_expression": "EC 100 % 0 ==",
             "percentage_chance": 1,
-            "description": "Levelaufstieg im Kampf; ab Level 25; Formbedingung: EC 100 % 0 ==; 1% Wahrscheinlichkeit"
+            "description": "Levelaufstieg im Kampf; ab Level 25; Formbedingung: EC 100 % 0 ==; 1% Wahrscheinlichkeit",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22256,7 +22290,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 26,
-            "description": "Levelaufstieg; ab Level 26"
+            "description": "Levelaufstieg; ab Level 26",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22304,7 +22340,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
-            "description": "Levelaufstieg; ab Level 25"
+            "description": "Levelaufstieg; ab Level 25",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22318,7 +22356,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 35,
-            "description": "Levelaufstieg; ab Level 35"
+            "description": "Levelaufstieg; ab Level 35",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22381,7 +22421,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 24,
-            "description": "Levelaufstieg; ab Level 24"
+            "description": "Levelaufstieg; ab Level 24",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22395,7 +22437,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 38,
-            "description": "Levelaufstieg; ab Level 38"
+            "description": "Levelaufstieg; ab Level 38",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22446,7 +22490,9 @@
               "id": 2045,
               "name_de": "Glorienrüstung"
             },
-            "description": "Entwicklungsitem einsetzen; mit Glorienrüstung"
+            "description": "Entwicklungsitem einsetzen; mit Glorienrüstung",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22463,7 +22509,9 @@
               "id": 1677,
               "name_de": "Fluchrüstung"
             },
-            "description": "Entwicklungsitem einsetzen; mit Fluchrüstung"
+            "description": "Entwicklungsitem einsetzen; mit Fluchrüstung",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22505,7 +22553,9 @@
               "id": 83,
               "name_de": "Donnerstein"
             },
-            "description": "Entwicklungsitem einsetzen; mit Donnerstein"
+            "description": "Entwicklungsitem einsetzen; mit Donnerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22544,7 +22594,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 25,
-            "description": "Levelaufstieg; ab Level 25"
+            "description": "Levelaufstieg; ab Level 25",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22583,7 +22635,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
-            "description": "Levelaufstieg; ab Level 30"
+            "description": "Levelaufstieg; ab Level 30",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22622,7 +22676,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 28,
-            "description": "Levelaufstieg; ab Level 28"
+            "description": "Levelaufstieg; ab Level 28",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22661,7 +22717,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_steps": 1000,
-            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon"
+            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22700,7 +22758,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 30,
-            "description": "Levelaufstieg; ab Level 30"
+            "description": "Levelaufstieg; ab Level 30",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22757,7 +22817,9 @@
               "id": 82,
               "name_de": "Feuerstein"
             },
-            "description": "Entwicklungsitem einsetzen; mit Feuerstein"
+            "description": "Entwicklungsitem einsetzen; mit Feuerstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22796,7 +22858,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_steps": 1000,
-            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon"
+            "description": "Levelaufstieg; 1000 Schritte mit dem Pokémon",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22835,7 +22899,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 35,
-            "description": "Levelaufstieg; ab Level 35"
+            "description": "Levelaufstieg; ab Level 35",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22883,7 +22949,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 24,
-            "description": "Levelaufstieg; ab Level 24"
+            "description": "Levelaufstieg; ab Level 24",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -22897,7 +22965,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 38,
-            "description": "Levelaufstieg; ab Level 38"
+            "description": "Levelaufstieg; ab Level 38",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22936,7 +23006,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 26,
-            "description": "Levelaufstieg; ab Level 26"
+            "description": "Levelaufstieg; ab Level 26",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -22991,7 +23063,9 @@
             "is_default": true,
             "minimum_level": 38,
             "needs_multiplayer": true,
-            "description": "Levelaufstieg; ab Level 38; Mehrspieler erforderlich"
+            "description": "Levelaufstieg; ab Level 38; Mehrspieler erforderlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23030,7 +23104,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 40,
-            "description": "Levelaufstieg; ab Level 40"
+            "description": "Levelaufstieg; ab Level 40",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23099,7 +23175,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 35,
-            "description": "Levelaufstieg; ab Level 35"
+            "description": "Levelaufstieg; ab Level 35",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23139,7 +23217,9 @@
             "is_default": true,
             "minimum_level": 30,
             "time_of_day": "night",
-            "description": "Levelaufstieg; ab Level 30; nachts"
+            "description": "Levelaufstieg; ab Level 30; nachts",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23196,7 +23276,9 @@
               "id": 885,
               "name_de": "Eisstein"
             },
-            "description": "Entwicklungsitem einsetzen; mit Eisstein"
+            "description": "Entwicklungsitem einsetzen; mit Eisstein",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23469,7 +23551,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 35,
-            "description": "Levelaufstieg; ab Level 35"
+            "description": "Levelaufstieg; ab Level 35",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -23483,7 +23567,9 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 54,
-            "description": "Levelaufstieg; ab Level 54"
+            "description": "Levelaufstieg; ab Level 54",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23521,7 +23607,9 @@
             "version_group_id": 25,
             "verified_in_scarlet_violet": true,
             "is_default": true,
-            "description": "999 Gierspenst-Münzen sammeln"
+            "description": "999 Gierspenst-Münzen sammeln",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -23721,7 +23809,9 @@
               "id": 1013,
               "identifier": "sinistcha-unremarkable"
             },
-            "description": "Entwicklungsitem einsetzen; mit Simple Teeschale; Form-ID 1012 erforderlich"
+            "description": "Entwicklungsitem einsetzen; mit Simple Teeschale; Form-ID 1012 erforderlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         },
         {
@@ -23746,7 +23836,9 @@
               "id": 10448,
               "identifier": "sinistcha-masterpiece"
             },
-            "description": "Entwicklungsitem einsetzen; mit Edle Teeschale; Form-ID 10447 erforderlich"
+            "description": "Entwicklungsitem einsetzen; mit Edle Teeschale; Form-ID 10447 erforderlich",
+            "verification_source": "Pokémon Database – Evolution chart",
+            "verification_url": "https://pokemondb.net/evolution"
           }
         }
       ]
@@ -24640,7 +24732,7 @@
   "verification_review": {
     "reviewed_at": "2026-11-27",
     "authority": "Pokémon Database (pokemondb.net/pokedex and pokemondb.net/evolution), as requested",
-    "scope": "Focused audit of high-risk fallback mechanics and special evolution cases; not a claim that every older fallback edge has been individually game-tested.",
+    "scope": "Laufender systematischer Abgleich der 540 Entwicklungsfamilien mit der zentralen PokémonDB-Übersicht; Sonderbedingungen und Karmesin/Purpur-relevante Wege werden geprüft und korrigiert. Noch keine Vollständigkeitsbehauptung für alle Familien.",
     "corrections": [
       "Magneton → Magnezone: Donnerstein in Gen 8+; veraltete Kraterberg-Variante entfernt.",
       "Evoli: alle acht Entwicklungswege für Karmesin/Purpur bestätigt; Folipurba/Glaziola nur über Blattstein/Eisstein, keine Moos-/Eisfelsen.",
@@ -24675,11 +24767,13 @@
       "108→463: Levelaufstieg; kennt Walzer",
       "438→185: Levelaufstieg; kennt Mimikry",
       "349→350: Tausch; mit getragener Prismaschuppe; alternativ Levelaufstieg mit maximaler Schönheit",
-      "Weitere Tauschreihen mit PokémonDB abgeglichen und für Karmesin/Purpur als Tauschbedingungen erfasst: Kadabra, Maschock, Georok, Alpollo, Onix, Quaputzi, Rizeros, Seemon, Elektek, Magmar, Porygon, Porygon2, Zwirrklop und Perlu."
+      "Weitere Tauschreihen mit PokémonDB abgeglichen und für Karmesin/Purpur als Tauschbedingungen erfasst: Kadabra, Maschock, Georok, Alpollo, Onix, Quaputzi, Rizeros, Seemon, Elektek, Magmar, Porygon, Porygon2, Zwirrklop und Perlu.",
+      "Barschwa → Milotic: fehlerhaften zweiten Datensatz mit Meteorit entfernt; korrekt ist Tausch mit getragener Prismaschuppe. Maximaler Schönheitswert bleibt nur als ältere alternative Methode dokumentiert, nicht als Karmesin/Purpur-Weg.",
+      "Weitere PokémonDB-Abgleiche für Karmesin/Purpur ergänzt: Skorgla → Skorgro (Scharfzahn nachts), Klingplim → Palimpalim (Freundschaft nachts), Wonneira → Chaneira (Ovaler Stein tags), Mantirps → Mantax (Remoraid im Team), Knospi → Roselia (Freundschaft tags), Riolu → Lucario (Freundschaft tags), Barschwa → Milotic (Prismaschuppe-Tausch), Griffel → Ambidiffel (Doppelschlag), Schlurp → Schlurplek (Walzer), Mobai → Mogelbaum (Mimikry), Rabauz → Kicklee/Nockchan/Kapoera (Angriffs-/Verteidigungsvergleich)."
     ],
-    "remaining_unverified_edges": 530,
+    "remaining_unverified_edges": 518,
     "note": "Die PokémonDB-Evolutionsübersicht gruppiert alle Entwicklungsfamilien auf einer Seite und nennt auch Tageszeit, Freundschaft, Tausch, getragene Items, Attacken, Geschlecht und Sonderbedingungen. Der Abgleich ist noch nicht vollständig; ungeprüfte Datensätze bleiben entsprechend markiert.",
-    "audit_status": "Teilprüfung in Arbeit; noch nicht alle 540 Familien einzeln abgeglichen.",
-    "last_audit_batch": "PokémonDB-Evolutionsübersicht: Tauschreihen der Generationen 1–4 sowie ausgewählte Zeit-, Freundschafts-, Item-, Attacken- und Team-Bedingungen geprüft."
+    "audit_status": "Teilprüfung in Arbeit; weitere Sonderbedingungen und ein fehlerhafter Barschwa-Datensatz korrigiert, restliche Familien folgen.",
+    "last_audit_batch": "PokémonDB-Übersicht: zusätzliche Zeit-, Freundschafts-, getragenes-Item-, Attacken-, Team- und Statusvergleichsbedingungen geprüft; Barschwa-Duplikat bereinigt."
   }
 }
