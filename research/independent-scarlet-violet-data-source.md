@@ -267,3 +267,45 @@ Datenquellen:
 Für japanische Formen wird der japanische Grundname mit der japanischen Formbezeichnung ergänzt. Wo PokéAPI keine eigene deutsche Formbezeichnung bereitstellt, bleibt der deutsche Artname erhalten; die konkrete Form ist weiterhin über den eigenen Formeintrag/englischen Formschlüssel unterscheidbar. Beispiel: Paldean Tauros (Combat Breed) hat als deutschen Pokémon-Namen „Tauros“, während die Paldea-Form im japanischen Namen ausdrücklich bezeichnet wird.
 
 Die Namen wurden nicht aus den englischen Bezeichnungen frei übersetzt, sondern aus den Sprachfeldern der Datenquelle übernommen. Die drei Namensfelder stehen jetzt direkt in jedem Eintrag des JSON-Arbeitsbestands.
+
+
+## Erwerbswege für alle kompatiblen Pokémon/Formen ergänzt (27.11.2026)
+
+Die JSON-Datenbank enthält jetzt für **alle 826 Arten-/Formeinträge** das Feld `acquisition` mit Kategorie, kurzer Erklärung, Vertrauensstufe und Quellenhinweis. Es gibt keine unklassifizierten Einträge mehr.
+
+### Kategorien und Zählung
+
+Zählung der **826 Form-/Arteneinträge**:
+- Regulär fangbar: 431
+- Über DLC erhältlich: 317
+- Nur über Pokémon HOME übertragbar: 58
+- Event-exklusiv: 20
+
+Zählung der **733 unterschiedlichen Nationaldex-Arten** (jede Art genau einer Hauptkategorie zugeordnet):
+- Regulär fangbar: 406
+- Über DLC erhältlich: 287
+- Nur über Pokémon HOME übertragbar: 33
+- Event-exklusiv: 7
+
+Die Zählung auf Formebene ist höher, weil einzelne Arten mehrere Formen haben. Bei Formen, die nur im Kampf entstehen oder über Items gewechselt werden, ist der Erwerbsweg vom Grund-Pokémon übernommen bzw. gesondert beschrieben.
+
+### Recherchegrundlage
+
+- Bulbapedia, „Pokémon availability“: Gesamtumfang von 733 kompatiblen Arten; 692 im Spiel verfügbar, fünf als event-exklusiv bezeichnet, übrige 36 über HOME oder zeitlich begrenzte Tera-Raids/Events. Außerdem Update-Historie zu HOME, Kitakami und Blaubeer-Akademie.
+- Bulbapedia, „List of Pokémon by Paldea Pokédex number“: Pokémon außerhalb der drei Regionaldexlisten sowie Hinweise zu Ingame-Geschenken, besonderen Begegnungen, HOME-Transfers und Formverfügbarkeit.
+- Scotts-Thoughts/pokemon-data: Regionaldex-Index; die Nummern wurden jetzt korrekt den drei Bereichen zugeordnet: Paldea 1–400, Kitakami 1–200, Blaubeer 1–243.
+- Nintendo: DLC-Gebiete und HOME-Kompatibilität.
+
+### Wichtige Leseregeln
+
+- „Regulär fangbar“ umfasst auch normale Ingame-Geschenke, NPC-Tausche, Entwicklungen und Formwechsel, sofern kein zeitlich begrenztes Event nötig ist.
+- „Über DLC erhältlich“ bedeutet, dass der konkrete Fang-/Begegnungsweg in Kitakami oder der Blaubeer-Akademie bzw. über DLC-Legendenbegegnungen liegt. Es bedeutet nicht, dass das Pokémon ohne DLC grundsätzlich nicht per Tausch/HOME ins Spiel gelangen könnte.
+- „Nur über Pokémon HOME übertragbar“ bezeichnet Arten/Formen, für die kein regulärer Fangweg in Karmesin/Purpur belegt ist.
+- „Event-exklusiv“ umfasst auch zeitlich begrenzte Event-/Raid-Begegnungen und spezielle Verteilungen. Daher weicht die Zahl der als Event markierten Datenbankeinträge von der engeren Bulbapedia-Angabe „fünf event-exklusive Arten“ ab.
+- Einige Formzuordnungen beruhen auf dem Erwerbsweg des Grund-Pokémon oder der Formwechselmechanik. Solche Einträge sind in `acquisition.confidence` als `medium` gekennzeichnet und sollten vor dem endgültigen Druck stichprobenartig gegengeprüft werden.
+
+Quellen:
+- https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability
+- https://bulbapedia.bulbagarden.net/wiki/Paldea_Pok%C3%A9dex
+- https://www.nintendo.com/us/whatsnew/pokemon-home-can-now-be-linked-with-pokemon-scarlet-and-pokemon-violet/
+- https://www.nintendo.com/us/store/products/pokemon-scarlet-the-hidden-treasure-of-area-zero-switch/
