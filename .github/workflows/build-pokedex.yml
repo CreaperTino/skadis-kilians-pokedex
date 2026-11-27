@@ -1,0 +1,33 @@
+name: Pokédex PDF erstellen
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/build-pokedex.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+      - name: Pokédex-PDF erzeugen
+        run: python scripts/build_pokedex.py
+      - name: PDF als Workflow-Artefakt bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: skadis-kilians-pokedex-pdf
+          path: output/*.pdf
+          if-no-files-found: error
