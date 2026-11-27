@@ -168,7 +168,7 @@ def main():
     story.append(Paragraph(
         "Die Einträge sind nach den regionalen Pokédexen sortiert. "
         "Pokémon, die in mehreren Regionaldexen vorkommen, erhalten nur ein Datenblatt; "
-        "alle zugehörigen Nummern stehen gemeinsam auf diesem Blatt.", styles["Small"))
+        "alle zugehörigen Nummern stehen gemeinsam auf diesem Blatt.", styles["Small"]))
     story.append(Spacer(1, 4*mm))
     toc_data = [["Regionaldex", "Einträge"]]
     for dex_id, label in [(31, "Paldea"), (32, "Kitakami"), (33, "Blaubeer-Akademie")]:
