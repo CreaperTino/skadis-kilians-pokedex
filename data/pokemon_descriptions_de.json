@@ -1,0 +1,308 @@
+{
+  "title": "Deutsche Pokédex-Beschreibungen",
+  "language": "de",
+  "source": "pokemon(2).csv – englische Beschreibungsspalte",
+  "method": "Sinngemäß ins Deutsche übertragen und sprachlich angepasst; keine wortwörtliche Übersetzung.",
+  "entries": [
+    [
+      221,
+      "Quiekel",
+      "Wenn Quiekel einen Gegner angreift, stellen sich die Borsten auf seinem Rücken kerzengerade auf. Außerdem reagiert es äußerst empfindlich auf Geräusche."
+    ],
+    [
+      222,
+      "Corasonn",
+      "Abgebrochene Äste auf seinem Kopf wachsen wieder nach. Besonders schöne Äste werden von Menschen als Glücksbringer für eine sichere Geburt aufbewahrt."
+    ],
+    [
+      223,
+      "Remoraid",
+      "Das Wasser, das Remoraid aus seinem Maul schießt, trifft sogar bewegliche Beute aus großer Entfernung mit erstaunlicher Genauigkeit."
+    ],
+    [
+      224,
+      "Octillery",
+      "Octillery versteckt sich am liebsten in Höhlen oder Gefäßen wie Töpfen. Von dort aus spritzt es Tinte auf seine Gegner, bevor es angreift."
+    ],
+    [
+      225,
+      "Botogel",
+      "Botogel trägt den ganzen Tag Nahrung mit sich herum. Es gibt Geschichten von Menschen, die sich verirrt hatten und dank seiner Essensvorräte gerettet wurden."
+    ],
+    [
+      226,
+      "Mantax",
+      "Wenn Mantax beim Schwimmen genügend Geschwindigkeit erreicht, springt es aus dem Wasser und gleitet weit über die Wellen hinweg."
+    ],
+    [
+      227,
+      "Panzaeron",
+      "Seine spitzen Federn sind schärfer als Schwerter. Panzaeron verteidigt sein Revier erbittert und gerät dabei sogar mit Krarmor aneinander."
+    ],
+    [
+      228,
+      "Hunduster",
+      "Hunduster arbeitet geschickt mit Artgenossen zusammen. Hat es erst einmal Vertrauen zu seinem Trainer gefasst, ist es äußerst treu und befolgt dessen Befehle zuverlässig."
+    ],
+    [
+      229,
+      "Hundemon",
+      "Hundemon speit Flammen, die mit Gift vermischt sind. Seine Beute teilt es anschließend gerecht mit den anderen Mitgliedern seines Rudels."
+    ],
+    [
+      230,
+      "Seedraking",
+      "Wenn auf dem Meer ein Sturm aufzieht, taucht Seedraking an der Wasseroberfläche auf. Begegnet es einem Dragoran, kommt es häufig zu einem heftigen Kampf."
+    ],
+    [
+      231,
+      "Phanpy",
+      "Phanpy gräbt am Ufer eines Flusses eine senkrechte Höhle als Nest. Mit seinem Rüssel markiert es die Umgebung, um anderen Pokémon zu zeigen, dass das Gebiet bereits besetzt ist."
+    ],
+    [
+      232,
+      "Donphan",
+      "Donphans bevorzugte Angriffstechnik: Es rollt sich zu einer Kugel zusammen und rast mit hoher Geschwindigkeit auf den Gegner zu. Hat es einmal Fahrt aufgenommen, kann es nur schwer wieder anhalten."
+    ],
+    [
+      233,
+      "Porygon2",
+      "Porygon2 entstand, indem Porygon mit speziellen Daten aktualisiert wurde. Es erweitert sein Wissen selbstständig, indem es sich mit den unterschiedlichsten Themen beschäftigt."
+    ],
+    [
+      234,
+      "Damhirplex",
+      "Seine prächtigen Geweihe wurden früher als wertvolle Kunstgegenstände gehandelt. Deshalb wurde Damhirplex so stark gejagt, dass es beinahe ausgerottet war."
+    ],
+    [
+      235,
+      "Farbeagle",
+      "Die Farbe der Flüssigkeit, die Farbeagle mit seinem Schweif absondert, verändert sich je nach seiner Gefühlslage."
+    ],
+    [
+      236,
+      "Rabauz",
+      "Rabauz steckt voller Energie. Um stärker zu werden, sucht es ständig Kämpfe – selbst wenn es dabei immer wieder verliert."
+    ],
+    [
+      237,
+      "Kapoera",
+      "Kapoera greift mit Tritten an, während es sich um die eigene Achse dreht. Dreht es sich schnell genug, kann es sich sogar in den Boden bohren."
+    ],
+    [
+      238,
+      "Kussilla",
+      "Schon der kleinste Schmutzfleck im Gesicht bringt Kussilla dazu, sich sofort zu waschen. Wird dagegen sein Körper schmutzig, scheint es das kaum zu stören."
+    ],
+    [
+      239,
+      "Elekid",
+      "Nähert sich ein Gewitter, wird Elekid unruhig. Sobald es Donner hört, ist es kaum noch zu bändigen."
+    ],
+    [
+      240,
+      "Magby",
+      "Magby ist noch klein und etwas schreckhaft. Wenn es aufgeregt ist oder sich erschreckt, kommen Flammen aus seinem Mund und seinen Nasenlöchern."
+    ],
+    [
+      241,
+      "Miltank",
+      "Miltank produziert besonders nahrhafte Milch. Schon seit langer Zeit trägt es damit zum Leben von Menschen und Pokémon bei."
+    ],
+    [
+      242,
+      "Heiteira",
+      "Findet Heiteira ein geschwächtes Pokémon, teilt es sein Ei mit ihm und kümmert sich so lange um es, bis es wieder gesund ist."
+    ],
+    [
+      243,
+      "Raikou",
+      "Raikou verkörpert die Geschwindigkeit des Blitzes. Sein Brüllen lässt die Luft erzittern und den Boden beben, als würden Blitze direkt neben einem einschlagen."
+    ],
+    [
+      244,
+      "Entei",
+      "Entei verkörpert die Kraft und Leidenschaft glühenden Magmas. Der Legende nach entstand es bei einem Vulkanausbruch. Seine gewaltigen Feuerstöße verzehren alles, was sie treffen."
+    ],
+    [
+      245,
+      "Suicune",
+      "Suicune verkörpert die Reinheit einer klaren Quelle. Anmutig durchstreift es das Land und besitzt die Fähigkeit, verschmutztes Wasser zu reinigen."
+    ],
+    [
+      246,
+      "Larvitar",
+      "Larvitar wird tief unter der Erde geboren. Nachdem es sich durch die umliegende Erde gefressen hat, kommt es an die Oberfläche und entwickelt sich zu einer Puppe."
+    ],
+    [
+      247,
+      "Pupitar",
+      "Selbst in seinem harten Panzer kann sich Pupitar frei bewegen. Es ist schnell und verfügt über eine enorme Zerstörungskraft."
+    ],
+    [
+      248,
+      "Despotar",
+      "Sein Körper ist so widerstandsfähig, dass ihm keine Attacke etwas anhaben kann. Deshalb fordert Despotar besonders gern starke Gegner heraus."
+    ],
+    [
+      249,
+      "Lugia",
+      "Lugias Flügel besitzen eine gewaltige Kraft. Schon ein leichtes Flügelschlagen kann gewöhnliche Häuser zerstören. Deshalb lebt es verborgen tief unter dem Meer."
+    ],
+    [
+      250,
+      "Ho-Oh",
+      "Je nach Lichteinfall schillern Ho-Ohs Federn in sieben Farben. Sie sollen den Menschen, die sie besitzen, Glück bringen. Der Legende nach lebt Ho-Oh am Fuß eines Regenbogens."
+    ],
+    [
+      251,
+      "Celebi",
+      "Celebi stammt aus der Zukunft und kann durch die Zeit reisen. Man glaubt, dass eine strahlende Zukunft bevorsteht, solange Celebi erscheint."
+    ],
+    [
+      252,
+      "Geckarbor",
+      "An den Unterseiten seiner Füße befinden sich kleine Haken, mit denen Geckarbor senkrechte Wände erklimmen kann. Im Kampf schlägt es Gegner mit seinem kräftigen Schweif."
+    ],
+    [
+      253,
+      "Reptain",
+      "Die Blätter an Reptains Körper tarnen es hervorragend im Wald. Es ist ein geschickter Kletterer und bewegt sich mühelos durch die Bäume des Dschungels."
+    ],
+    [
+      254,
+      "Gewaldro",
+      "Die Blätter an Gewaldros Körper sind messerscharf. Es bewegt sich äußerst geschickt durch die Baumkronen und springt seine Gegner von oben oder hinten an."
+    ],
+    [
+      255,
+      "Flemmli",
+      "Flemmli folgt seinem Trainer mit tapsigen Schritten überallhin. Es speit Feuer mit einer Temperatur von über 1.000 Grad Celsius und kann sogar Feuerbälle erzeugen, die Gegner schwarz verkohlen."
+    ],
+    [
+      256,
+      "Jungglut",
+      "Jungglut trainiert seine Beine, indem es durch Felder und über Berge läuft. Seine Beine vereinen Schnelligkeit und Kraft, sodass es innerhalb einer Sekunde zehn Tritte ausführen kann."
+    ],
+    [
+      257,
+      "Lohgock",
+      "Im Kampf stößt Lohgock intensive Flammen aus seinen Handgelenken aus und greift mutig an. Je stärker sein Gegner ist, desto heftiger lodern seine Flammen."
+    ],
+    [
+      258,
+      "Hydropi",
+      "Die Flosse auf Hydropis Kopf funktioniert wie ein äußerst empfindliches Radar. Damit nimmt es Bewegungen im Wasser und in der Luft wahr und erkennt, was um es herum geschieht – ganz ohne hinzusehen."
+    ],
+    [
+      259,
+      "Moorabbel",
+      "Eine dünne, klebrige Hautschicht schützt Moorabbels Körper und ermöglicht ihm das Leben an Land. Bei Ebbe spielt es besonders gern im Schlamm am Strand."
+    ],
+    [
+      260,
+      "Sumpex",
+      "Sumpex ist außergewöhnlich stark und kann mühelos Felsen bewegen, die mehr als eine Tonne wiegen. Dank seiner hervorragenden Sehkraft erkennt es selbst in trübem Wasser alles ganz genau."
+    ],
+    [
+      261,
+      "Fiffyen",
+      "Fiffyen schnappt zunächst nach allem, was sich bewegt. Es verfolgt seine Beute so lange, bis diese erschöpft ist. Wehrt sie sich jedoch, kann es auch die Flucht ergreifen."
+    ],
+    [
+      262,
+      "Magnayen",
+      "Bevor Magnayen angreift, kündigt es dies deutlich an: Es knurrt tief und duckt sich dicht zum Boden. Anschließend beißt es mit seinen spitzen Fangzähnen erbarmungslos zu."
+    ],
+    [
+      263,
+      "Zigzachs (Galar-Form)",
+      "Dieses Zigzachs markiert sein Revier, indem es sein struppiges Fell an Bäumen reibt. Im Vergleich zu seiner ursprünglichen Form ist es freundlicher und ruhiger."
+    ],
+    [
+      264,
+      "Geradaks (Galar-Form)",
+      "Sein Fell ist kräftig und zugleich geschmeidig. Die Borsten, die es verliert, sind als Material für hochwertige Rasierpinsel begehrt."
+    ],
+    [
+      265,
+      "Waumpel",
+      "Mit den Stacheln an seinem Hinterleib schält Waumpel Baumrinde ab, um den austretenden Pflanzensaft zu trinken. Dank der Saugnäpfe an seinen Füßen kann es sogar an glatten Glasscheiben haften."
+    ],
+    [
+      266,
+      "Schaloko",
+      "Schaloko befestigt sich mit Seidenfäden an einem Ast, damit es nicht herunterfällt. Dort hängt es regungslos und wartet auf seine Entwicklung. Durch ein kleines Loch in seinem Kokon beobachtet es die Umgebung."
+    ],
+    [
+      267,
+      "Papinella",
+      "Papinella liebt den süßen Blütenstaub von Blumen. Wer eines sehen möchte, kann eine blühende Topfpflanze ans offene Fenster stellen – Papinella wird vom Duft angelockt."
+    ],
+    [
+      268,
+      "Pupeux",
+      "Pupeux spinnt mit der feinen Seide aus seinem Mund einen schützenden Kokon um den gesamten Körper. Sobald die Seide erhärtet ist, bereitet es sich darin auf seine Entwicklung vor."
+    ],
+    [
+      269,
+      "Pudox",
+      "Pudox wird instinktiv von Licht angezogen. Ganze Schwärme fliegen zu den hell erleuchteten Städten und fressen dort die Blätter von Bäumen entlang der Straßen."
+    ],
+    [
+      270,
+      "Loturzel",
+      "Loturzel sucht nach sauberem Wasser. Wenn es längere Zeit nichts trinkt, beginnt das Blatt auf seinem Kopf zu welken."
+    ],
+    [
+      271,
+      "Lombrero",
+      "Lombrero ist nachtaktiv und wird erst bei Einbruch der Dunkelheit munter. Es ernährt sich von Wasserpflanzen und Moosen, die auf dem Grund von Flüssen wachsen."
+    ],
+    [
+      272,
+      "Kappalores",
+      "Fröhliche, festliche Musik bringt Kappalores' Zellen in Schwung und macht es dadurch stärker."
+    ],
+    [
+      273,
+      "Samurzel",
+      "Wenn Samurzel ganz still sitzt, sieht es aus wie eine echte Nuss. Es liebt es, andere Pokémon bei der Nahrungssuche zu überraschen."
+    ],
+    [
+      274,
+      "Blanas",
+      "Blanas lebt tief im Wald. Aus dem Blatt auf seinem Kopf fertigt es eine Flöte, deren Melodie bei den Zuhörern ein unheimliches Gefühl auslöst."
+    ],
+    [
+      275,
+      "Tengulist",
+      "Früher fürchtete man Tengulist als Wächter des Waldes. Es kann die Gedanken seiner Gegner lesen und dadurch vorausahnen, was sie als Nächstes tun werden."
+    ],
+    [
+      276,
+      "Schwalbini",
+      "Schwalbini stellt sich selbst viel stärkeren Gegnern mutig entgegen. Auch nach einer Niederlage gibt es nicht auf. Wird es jedoch hungrig, macht es lautstark auf sich aufmerksam."
+    ],
+    [
+      277,
+      "Schwalboss",
+      "Schwalboss zieht hoch oben am Himmel elegante Kreise. Sobald es Beute entdeckt, stürzt es steil herab und packt sie mit seinen kräftigen Krallenfüßen, sodass sie kaum entkommen kann."
+    ],
+    [
+      278,
+      "Wingull",
+      "Wingull baut sein Nest an steilen Felsklippen. Es nutzt die Meeresbrise, um sich hoch in den weiten Himmel tragen zu lassen."
+    ],
+    [
+      279,
+      "Pelipper",
+      "Pelipper ist ein Bote des Himmels. Mit seinem großen Schnabel bringt es kleine Pokémon und ihre Eier an sichere Orte."
+    ],
+    [
+      280,
+      "Trasla",
+      "Trasla nimmt die Gefühle von Menschen und Pokémon sehr fein wahr. Spürt es Feindseligkeit, versteckt es sich sofort."
+    ]
+  ]
+}
