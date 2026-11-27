@@ -111,7 +111,219 @@
         "evolution_chain_id": 1
       },
       "description_de": "Seit seiner Geburt trägt dieses Pokémon einen Pflanzensamen auf dem Rücken. Der Samen wächst langsam heran.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 3,
+          "move_id": 22,
+          "name": {
+            "de": "Rankenhieb",
+            "en": "Vine Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 45,
+          "pp": 25
+        },
+        {
+          "level": 6,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "en": "Growth"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "en": "Leech Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "en": "Razor Leaf"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "en": "Poison Powder"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 15,
+          "move_id": 79,
+          "name": {
+            "de": "Schlafpuder",
+            "en": "Sleep Powder"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "en": "Seed Bomb"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 21,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "en": "Take Down"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "en": "Sweet Scent"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "en": "Synthesis"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 30,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "en": "Worry Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 33,
+          "move_id": 438,
+          "name": {
+            "de": "Blattgeißel",
+            "en": "Power Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "en": "Solar Beam"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Ivysaur",
@@ -156,7 +368,219 @@
         "evolution_chain_id": 1
       },
       "description_de": "Wenn die Knospe auf seinem Rücken größer wird, scheint es nicht mehr auf seinen Hinterbeinen stehen zu können.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 22,
+          "name": {
+            "de": "Rankenhieb",
+            "en": "Vine Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 45,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "en": "Growth"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "en": "Leech Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "en": "Razor Leaf"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "en": "Poison Powder"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 15,
+          "move_id": 79,
+          "name": {
+            "de": "Schlafpuder",
+            "en": "Sleep Powder"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "en": "Seed Bomb"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 25,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "en": "Take Down"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "en": "Sweet Scent"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "en": "Synthesis"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "en": "Worry Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 438,
+          "name": {
+            "de": "Blattgeißel",
+            "en": "Power Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "en": "Solar Beam"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Venusaur",
@@ -201,7 +625,233 @@
         "evolution_chain_id": 1
       },
       "description_de": "Seine Pflanze blüht, wenn sie Sonnenenergie aufnimmt. Es ist ständig unterwegs, um sonnige Plätze zu finden.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 80,
+          "name": {
+            "de": "Blättertanz",
+            "en": "Petal Dance"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 22,
+          "name": {
+            "de": "Rankenhieb",
+            "en": "Vine Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 45,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "en": "Growth"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "en": "Leech Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "en": "Razor Leaf"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "en": "Poison Powder"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 15,
+          "move_id": 79,
+          "name": {
+            "de": "Schlafpuder",
+            "en": "Sleep Powder"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "en": "Seed Bomb"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 25,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "en": "Take Down"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "en": "Sweet Scent"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 37,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "en": "Synthesis"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 44,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "en": "Worry Seed"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 51,
+          "move_id": 438,
+          "name": {
+            "de": "Blattgeißel",
+            "en": "Power Whip"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 58,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "en": "Solar Beam"
+          },
+          "type": {
+            "de": "Pflanze",
+            "en": "Grass"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Charmander",
@@ -246,7 +896,177 @@
         "evolution_chain_id": 2
       },
       "description_de": "Es bevorzugt heiße Dinge. Wenn es regnet, soll Dampf aus der Spitze seines Schwanzes aufsteigen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "en": "Scratch"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 4,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "en": "Ember"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 8,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "en": "Smokescreen"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "en": "Dragon Breath"
+          },
+          "type": {
+            "de": "Drache",
+            "en": "Dragon"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 17,
+          "move_id": 424,
+          "name": {
+            "de": "Feuerzahn",
+            "en": "Fire Fang"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "en": "Slash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "en": "Flamethrower"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "en": "Scary Face"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 83,
+          "name": {
+            "de": "Feuerwirbel",
+            "en": "Fire Spin"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 517,
+          "name": {
+            "de": "Inferno",
+            "en": "Inferno"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "en": "Flare Blitz"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
     },
     {
       "entry_name": "Charmeleon",
@@ -291,7 +1111,163 @@
         "evolution_chain_id": 2
       },
       "description_de": "Es hat ein wildes Temperament. Im Kampf schwingt es seinen brennenden Schwanz und setzt seine scharfen Krallen ein.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "en": "Ember"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "en": "Scratch"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "en": "Smokescreen"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "en": "Dragon Breath"
+          },
+          "type": {
+            "de": "Drache",
+            "en": "Dragon"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 19,
+          "move_id": 424,
+          "name": {
+            "de": "Feuerzahn",
+            "en": "Fire Fang"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "en": "Slash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "en": "Flamethrower"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 37,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "en": "Scary Face"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 517,
+          "name": {
+            "de": "Inferno",
+            "en": "Inferno"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 54,
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "en": "Flare Blitz"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
     },
     {
       "entry_name": "Charizard",
@@ -336,7 +1312,205 @@
         "evolution_chain_id": 2
       },
       "description_de": "Es speit Feuer, das heiß genug ist, um Felsen zu schmelzen. Mit seinen Flammen kann es sogar Waldbrände auslösen.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "en": "Dragon Claw"
+          },
+          "type": {
+            "de": "Drache",
+            "en": "Dragon"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "en": "Ember"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "en": "Growl"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 257,
+          "name": {
+            "de": "Hitzewelle",
+            "en": "Heat Wave"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 95,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "en": "Scratch"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "en": "Smokescreen"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "en": "Dragon Breath"
+          },
+          "type": {
+            "de": "Drache",
+            "en": "Dragon"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 19,
+          "move_id": 424,
+          "name": {
+            "de": "Feuerzahn",
+            "en": "Fire Fang"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "en": "Slash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "en": "Flamethrower"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 39,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "en": "Scary Face"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 46,
+          "move_id": 83,
+          "name": {
+            "de": "Feuerwirbel",
+            "en": "Fire Spin"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 54,
+          "move_id": 517,
+          "name": {
+            "de": "Inferno",
+            "en": "Inferno"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 62,
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "en": "Flare Blitz"
+          },
+          "type": {
+            "de": "Feuer",
+            "en": "Fire"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
     },
     {
       "entry_name": "Squirtle",
@@ -381,7 +1555,205 @@
         "evolution_chain_id": 3
       },
       "description_de": "Zieht es seinen langen Hals in den Panzer zurück, spritzt es mit großer Kraft Wasser heraus.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "en": "Tail Whip"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 3,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "en": "Water Gun"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 6,
+          "move_id": 110,
+          "name": {
+            "de": "Panzerschutz",
+            "en": "Withdraw"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 9,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "en": "Rapid Spin"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "en": "Bite"
+          },
+          "type": {
+            "de": "Unlicht",
+            "en": "Dark"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "en": "Water Pulse"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "en": "Protect"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "en": "Rain Dance"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 24,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "en": "Aqua Tail"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 27,
+          "move_id": 504,
+          "name": {
+            "de": "Hausbruch",
+            "en": "Shell Smash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "en": "Iron Defense"
+          },
+          "type": {
+            "de": "Stahl",
+            "en": "Steel"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "en": "Hydro Pump"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 834,
+          "name": {
+            "de": "Wellentackle",
+            "en": "Wave Crash"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Wartortle",
@@ -426,7 +1798,205 @@
         "evolution_chain_id": 3
       },
       "description_de": "Es gilt als Symbol für ein langes Leben. Hat sein Panzer Algen angesetzt, ist dieses Pokémon besonders alt.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "en": "Water Gun"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 110,
+          "name": {
+            "de": "Panzerschutz",
+            "en": "Withdraw"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "en": "Tail Whip"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 9,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "en": "Rapid Spin"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "en": "Bite"
+          },
+          "type": {
+            "de": "Unlicht",
+            "en": "Dark"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "en": "Water Pulse"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "en": "Protect"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "en": "Rain Dance"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 30,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "en": "Aqua Tail"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 504,
+          "name": {
+            "de": "Hausbruch",
+            "en": "Shell Smash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "en": "Iron Defense"
+          },
+          "type": {
+            "de": "Stahl",
+            "en": "Steel"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "en": "Hydro Pump"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 50,
+          "move_id": 834,
+          "name": {
+            "de": "Wellentackle",
+            "en": "Wave Crash"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Blastoise",
@@ -471,7 +2041,205 @@
         "evolution_chain_id": 3
       },
       "description_de": "Es bringt Gegner mit seinem schweren Körper zu Fall. In Gefahr zieht es sich in seinen Panzer zurück.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "en": "Water Gun"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 110,
+          "name": {
+            "de": "Panzerschutz",
+            "en": "Withdraw"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "en": "Tail Whip"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "en": "Tackle"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 9,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "en": "Rapid Spin"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "en": "Bite"
+          },
+          "type": {
+            "de": "Unlicht",
+            "en": "Dark"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 15,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "en": "Water Pulse"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "en": "Protect"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "en": "Rain Dance"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 30,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "en": "Aqua Tail"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 504,
+          "name": {
+            "de": "Hausbruch",
+            "en": "Shell Smash"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 42,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "en": "Iron Defense"
+          },
+          "type": {
+            "de": "Stahl",
+            "en": "Steel"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 49,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "en": "Hydro Pump"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 834,
+          "name": {
+            "de": "Wellentackle",
+            "en": "Wave Crash"
+          },
+          "type": {
+            "de": "Wasser",
+            "en": "Water"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
     },
     {
       "entry_name": "Ekans",
@@ -516,7 +2284,247 @@
         "evolution_chain_id": 9
       },
       "description_de": "Je älter es wird, desto länger wächst es. Nachts wickelt es seinen langen Körper zum Schlafen um Äste.",
-      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen"
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "en": "Leer"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 35,
+          "name": {
+            "de": "Wickel",
+            "en": "Wrap"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": 15,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 40,
+          "name": {
+            "de": "Giftstachel",
+            "en": "Poison Sting"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 15,
+          "pp": 35
+        },
+        {
+          "level": 9,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "en": "Bite"
+          },
+          "type": {
+            "de": "Unlicht",
+            "en": "Dark"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 137,
+          "name": {
+            "de": "Schlangenblick",
+            "en": "Glare"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 17,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "en": "Screech"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 20,
+          "move_id": 51,
+          "name": {
+            "de": "Säure",
+            "en": "Acid"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 25,
+          "move_id": 255,
+          "name": {
+            "de": "Entfessler",
+            "en": "Spit Up"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 254,
+          "name": {
+            "de": "Horter",
+            "en": "Stockpile"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 256,
+          "name": {
+            "de": "Verzehrer",
+            "en": "Swallow"
+          },
+          "type": {
+            "de": "Normal",
+            "en": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 491,
+          "name": {
+            "de": "Säurespeier",
+            "en": "Acid Spray"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 188,
+          "name": {
+            "de": "Matschbombe",
+            "en": "Sludge Bomb"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 380,
+          "name": {
+            "de": "Magensäfte",
+            "en": "Gastro Acid"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 38,
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "en": "Belch"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "en": "Haze"
+          },
+          "type": {
+            "de": "Eis",
+            "en": "Ice"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 44,
+          "move_id": 489,
+          "name": {
+            "de": "Einrollen",
+            "en": "Coil"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 49,
+          "move_id": 441,
+          "name": {
+            "de": "Mülltreffer",
+            "en": "Gunk Shot"
+          },
+          "type": {
+            "de": "Gift",
+            "en": "Poison"
+          },
+          "power": 120,
+          "pp": 5
+        }
+      ]
     },
     {
       "entry_name": "Arbok",
@@ -37329,5 +39337,49 @@
       "integrated_species": 733,
       "integrated_entries_added": 826
     }
+  },
+  "level_up_moves_metadata": {
+    "status": "Pilotumfang – erste 10 Datenbankeinträge vollständig ergänzt",
+    "game": "Pokémon Karmesin und Purpur, Generation IX (einschließlich DLC-Lernsets)",
+    "coverage": {
+      "species_completed": 10,
+      "first_national_dex_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        23
+      ],
+      "move_entries": 142
+    },
+    "scope": "Nur Attacken, die der jeweilige Pokémon-Eintrag durch Levelaufstieg erlernt. Attacken, die ausschließlich bei der Entwicklung erlernt werden, sowie TM-, Zucht- und Erinnerungsattacken sind nicht enthalten.",
+    "fields": {
+      "level": "Level, auf dem die Attacke erlernt wird",
+      "move_id": "Stabile PokéAPI-Attacken-ID",
+      "name": "Offizieller deutscher und englischer Attackenname",
+      "type": "Attackentyp auf Deutsch und Englisch",
+      "power": "Stärke; null bei Status-Attacken ohne Basisstärke",
+      "pp": "AP (Power Points)"
+    },
+    "sources": [
+      {
+        "name": "Bulbapedia – Scarlet/Violet Generation IX Level-up Learnsets",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_level-up_learnset"
+      },
+      {
+        "name": "Pokémon Database – Scarlet & Violet Pokédex Learnsets",
+        "url": "https://pokemondb.net/pokedex/all"
+      },
+      {
+        "name": "PokéAPI – move_names.csv, moves.csv, type_names.csv und types.csv",
+        "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+      }
+    ],
+    "verification": "Level, Typ und Stärke anhand der Karmesin/Purpur-Lernsets geprüft; deutsche Namen, Attacken-IDs und AP anhand der PokéAPI-Daten abgeglichen."
   }
 }
