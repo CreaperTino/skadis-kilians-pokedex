@@ -1803,6 +1803,306 @@
       580,
       "Piccolente",
       "Wird Piccolente angegriffen, schlägt es mit seinen Federn Wasser auf und nutzt die entstehende Gischt, um unbemerkt zu entkommen."
+    ],
+    [
+      581,
+      "Swaroness",
+      "Trotz ihres eleganten Aussehens können Swaroness kräftig mit den Flügeln schlagen und Tausende Kilometer weit fliegen."
+    ],
+    [
+      582,
+      "Gelatini",
+      "Gelatini verträgt keine Hitze. Deshalb atmet es so kalte Luft aus, dass Schnee entsteht. Zum Schlafen gräbt es sich in den Schnee ein."
+    ],
+    [
+      583,
+      "Gelatroppo",
+      "Gelatroppo nimmt reines Wasser auf, um seinen Eiskörper wachsen zu lassen. An warmen, sonnigen Tagen ist es deshalb nur schwer zu finden."
+    ],
+    [
+      584,
+      "Gelatwino",
+      "Wenn Gelatwinos Zorn überhandnimmt, entfesselt es einen gewaltigen Schneesturm. Dabei gefriert alles in seiner Umgebung – Freund und Feind gleichermaßen."
+    ],
+    [
+      585,
+      "Sesokitz",
+      "Die Fellfarbe von Sesokitz verändert sich mit den Jahreszeiten. Auch Temperatur und Luftfeuchtigkeit können den Farbton leicht beeinflussen."
+    ],
+    [
+      586,
+      "Kronjuwild",
+      "Kronjuwild ziehen je nach Jahreszeit in andere Gebiete. An ihrem Geweih können Menschen erkennen, welche Jahreszeit gerade herrscht."
+    ],
+    [
+      587,
+      "Emolga",
+      "Wenn Emolga durch die Luft gleitet, knistert es vor Elektrizität. Es sieht niedlich aus, kann aber eine Menge Unfug anstellen."
+    ],
+    [
+      588,
+      "Laukaps",
+      "Laukaps reagiert auf elektrische Energie auf ungewöhnliche Weise. Befindet sich ein Schnuthelm in seiner Nähe, kann es sich entwickeln."
+    ],
+    [
+      589,
+      "Cavalanzas",
+      "Cavalanzas verwenden die Schalen, die sie Schnuthelm abgenommen haben, als Rüstung und Schutz. In der Galar-Region sind sie besonders beliebt."
+    ],
+    [
+      590,
+      "Tarnpignon",
+      "Niemand weiß, was das Pokéball-ähnliche Muster auf Tarnpignons Hut bedeutet oder warum es dieses Muster trägt."
+    ],
+    [
+      591,
+      "Hutsassa",
+      "Hutsassa stößt giftige Sporen auf seine Gegner aus. Werden diese nicht schnell abgewaschen, wachsen an den Stellen, auf denen sie landen, Pilze."
+    ],
+    [
+      592,
+      "Quabbel",
+      "Quabbel umschlingt seine Beute mit seinen schleierartigen Armen und zieht sie hinab in die Tiefsee – bis in mehrere Kilometer Tiefe."
+    ],
+    [
+      593,
+      "Apoquallyp",
+      "Der Körper von Apoquallyp besteht größtenteils aus denselben Stoffen wie Meerwasser. Gesunkene Schiffe nutzt es als Versteck."
+    ],
+    [
+      594,
+      "Mamolida",
+      "Fischer nehmen Mamolida gern auf lange Seereisen mit. Sie glauben, dass sie mit diesem Pokémon an ihrer Seite weder Arzt noch Medizin benötigen."
+    ],
+    [
+      595,
+      "Wattzapf",
+      "Wattzapf klammert sich häufig an andere Pokémon. Es nimmt dort statische Elektrizität auf, weil es selbst keine elektrische Ladung erzeugen kann."
+    ],
+    [
+      596,
+      "Voltula",
+      "Voltula schleudert elektrisch geladene Haare aus seinem Hinterleib auf Gegner. Wer davon getroffen wird, kann bis zu drei Tage und Nächte gelähmt sein."
+    ],
+    [
+      597,
+      "Kastadur",
+      "Kastadur verteidigt sich, indem es Stacheln abschießt. Anfangs trifft es damit nicht besonders gut, doch durch viel Übung verbessert es seine Zielgenauigkeit."
+    ],
+    [
+      598,
+      "Tentantel",
+      "Tentantel schabt mit seinen Stacheln über Felsen. Anschließend nimmt es mit den Spitzen seiner Fühler die darin enthaltenen Nährstoffe auf."
+    ],
+    [
+      599,
+      "Klikk",
+      "Die beiden kleinen Zahnräder, aus denen Klikk besteht, sind enger miteinander verbunden als Zwillinge. Sie greifen nur dann richtig ineinander, wenn sie zusammengehören."
+    ],
+    [
+      600,
+      "Kliklak",
+      "Wenn Kliklak seine ganze Kraft einsetzt, greift das kleine Zahnrad perfekt in den äußeren Teil des großen Zahnrads. Dadurch erhöht sich seine Drehgeschwindigkeit stark."
+    ],
+    [
+      601,
+      "Klikdiklak",
+      "Aus seinen Stacheln feuert Klikdiklak mächtige elektrische Entladungen ab. Sein roter Kern enthält eine gewaltige Menge Energie."
+    ],
+    [
+      602,
+      "Zapplardin",
+      "Ein einzelnes Zapplardin besitzt nur wenig Kraft. Viele Zapplardin, die sich zu einer Kette verbinden, können jedoch so stark sein wie ein Blitz."
+    ],
+    [
+      603,
+      "Zapplalek",
+      "Zapplalek wickelt sich um seine Beute und lähmt sie mit elektrischen Entladungen aus den runden Flecken an seinen Seiten. Danach beißt es zu."
+    ],
+    [
+      604,
+      "Zapplarang",
+      "Zapplarang saugt seine Beute mit seinem Saugnapfmaul an. Anschließend versetzt es ihr mit seinen Fangzähnen einen kräftigen Stromschlag."
+    ],
+    [
+      605,
+      "Pygraulon",
+      "Stellt sich Pygraulon neben einen Fernseher, erscheinen auf dem Bildschirm manchmal seltsame Landschaften. Angeblich zeigen sie seine Heimat."
+    ],
+    [
+      606,
+      "Megalon",
+      "Immer wenn Megalon auf einem Bauernhof auftaucht, verschwindet auf geheimnisvolle Weise ein Wolly."
+    ],
+    [
+      607,
+      "Lichtel",
+      "Die Flamme auf Lichtels Kopf hält seinen Körper leicht warm. Es nimmt verirrte Kinder an die Hand und führt sie in die Geisterwelt."
+    ],
+    [
+      608,
+      "Laternecto",
+      "Laternecto erscheint angeblich kurz bevor jemand stirbt. Deshalb fürchten Menschen es als Boten des Todes."
+    ],
+    [
+      609,
+      "Skelabra",
+      "Skelabra spukt in verfallenen Herrenhäusern. Mit seinen schwingenden Armen hypnotisiert es Gegner durch das unheimliche Tanzen seiner Flammen."
+    ],
+    [
+      610,
+      "Milza",
+      "Milza lebt in Nestern im Boden und zerbeißt mit seinen Stoßzähnen harte Beeren. Daran messen Milza auch ihre Kräfte untereinander."
+    ],
+    [
+      611,
+      "Sharfax",
+      "Nach einem Kampf schärft Sharfax seine Stoßzähne sorgfältig an Flusssteinen. Es muss gut auf sie aufpassen: Geht einer verloren, wächst er nie wieder nach."
+    ],
+    [
+      612,
+      "Maxax",
+      "Seine widerstandsfähigen Stoßzähne sind Maxax' ganzer Stolz. Es leckt Erde auf, um die Mineralstoffe aufzunehmen, die seine Zähne gesund und kräftig halten."
+    ],
+    [
+      613,
+      "Petznief",
+      "Ist Petznief gesund, wird sein Nasenschleim besonders dick und klebrig. Pokémon, die es nicht mag, beschmiert es damit."
+    ],
+    [
+      614,
+      "Siberio",
+      "Siberio schwimmt durch eiskalte Meere und sucht nach Beute. Mit seinem gefrorenen Atem bildet es Eiszähne, die härter als Stahl sind."
+    ],
+    [
+      615,
+      "Frigometri",
+      "Mit seinen eisigen Ketten lässt Frigometri alles gefrieren, dem es begegnet. Anschließend bringt es seine Opfer an einen unbekannten Ort."
+    ],
+    [
+      616,
+      "Schnuthelm",
+      "Wird Schnuthelm angegriffen, zieht es den Kopf ein und verschließt den Deckel seines Gehäuses fest. Gegen Laukaps hilft ihm diese Verteidigung jedoch nicht, denn es kann trotzdem in die Schale eindringen."
+    ],
+    [
+      617,
+      "Hydragil",
+      "Hydragil bewegt sich blitzschnell und schleudert Gift auf seine Gegner. Filme oder Comics mit Hydragil in der Hauptrolle werden angeblich garantiert ein Erfolg."
+    ],
+    [
+      618,
+      "Flunschlik",
+      "Dank bestimmter Bakterien, die mit ihm im Schlamm lebten, entwickelte Flunschlik die Organe, mit denen es Elektrizität erzeugen kann."
+    ],
+    [
+      619,
+      "Lin-Fu",
+      "Ein gut trainiertes Lin-Fu kann innerhalb einer Minute mehr als 100 schnelle Hiebe mit seinen Armen ausführen."
+    ],
+    [
+      620,
+      "Wie-Shu",
+      "Trifft Wie-Shu auf einen besonders starken Gegner, beißt es sich manchmal das Fell an den Armen ab, um leichter und beweglicher zu werden."
+    ],
+    [
+      621,
+      "Shardrago",
+      "Shardrago lebt in Höhlen, vergisst aber niemals, sich in der Sonne aufzuwärmen. Wird sein Körper zu kalt, kann es sich nicht mehr bewegen."
+    ],
+    [
+      622,
+      "Golbit",
+      "Golbit wurden vor langer Zeit aus Lehm geformt. Niemand weiß, warum manche von ihnen unermüdlich Felsbrocken in ordentlichen Reihen aufstellen."
+    ],
+    [
+      623,
+      "Golgantes",
+      "In den Mauern alter Burgen befanden sich einst Geschützplattformen. Von dort aus konnten Golgantes Energiestrahlen abfeuern."
+    ],
+    [
+      624,
+      "Gladiantri",
+      "Gladiantri schärft die Klingen an seinem Körper mit Flusssteinen. Mit den geschliffenen Klingen kann es Gegner zu Fall bringen."
+    ],
+    [
+      625,
+      "Caesurio",
+      "Caesurio wird von einer großen Gruppe Gladiantri begleitet. Es beobachtet seine Untergebenen genau und duldet nicht, dass eines von ihnen an Verrat denkt."
+    ],
+    [
+      626,
+      "Bisofank",
+      "Bisofank können mit einem einzigen Kopfstoß sogar ein Auto zertrümmern. Je üppiger das Fell auf dem Kopf ist, desto höher steht ein Bisofank in der Rangordnung seiner Herde."
+    ],
+    [
+      627,
+      "Geronimatz",
+      "Entdeckt Geronimatz ein starkes Pokémon, kann es nicht widerstehen, es zum Kampf herauszufordern. Verliert es, fängt es allerdings bitterlich an zu weinen."
+    ],
+    [
+      628,
+      "Washakwil",
+      "Washakwil ist für seinen Mut und seinen Stolz bekannt. Das majestätische Pokémon wird deshalb häufig als Motiv für Wappen und andere Abzeichen verwendet."
+    ],
+    [
+      629,
+      "Skallyk",
+      "Skallyk trägt zum Schutz seines Hinterteils einen Knochen. Um besonders bequeme Knochen streitet es sich häufig mit anderen seiner Art."
+    ],
+    [
+      630,
+      "Grypheldis",
+      "Grypheldis ist zwar ein kleiner Raufbold, nimmt sich aber verirrter Skallyk an und versorgt sie, bis sie das Nest verlassen können."
+    ],
+    [
+      631,
+      "Furnifraß",
+      "Durch ein Loch in seinem Schweif zieht Furnifraß Luft ein, die es zum Brennen seines Feuers benötigt. Wird das Loch verstopft, wird es krank."
+    ],
+    [
+      632,
+      "Fermicula",
+      "Fermicula legen ihre Eier tief im Inneren ihres Nests ab. Werden sie von Furnifraß angegriffen, wehren sie sich mit ihren gewaltigen Kiefern."
+    ],
+    [
+      633,
+      "Kapuno",
+      "Wenn Kapuno auf etwas trifft, möchte es meistens zuerst hineinbeißen. Schmeckt ihm das Objekt, merkt es sich den dazugehörigen Geruch."
+    ],
+    [
+      634,
+      "Duodino",
+      "Auf der Suche nach Beute durchstreift Duodino sein Revier. Dabei streiten sich seine beiden Köpfe häufig darüber, in welche Richtung es weitergehen soll."
+    ],
+    [
+      635,
+      "Trikephalo",
+      "Es gibt zahlreiche Geschichten über Dörfer, die von Trikephalo zerstört wurden. Dieses Pokémon beißt nach allem, was sich bewegt."
+    ],
+    [
+      636,
+      "Ignivor",
+      "Die Menschen der Antike glaubten, Ignivor sei von der Sonne auf die Erde gefallen."
+    ],
+    [
+      637,
+      "Ramoth",
+      "Ramoth verstreut glühende Schuppen. Manche glauben, es wolle damit Feuer entfachen. Andere sagen, es versuche, Menschen zu retten, die unter Kälte leiden."
+    ],
+    [
+      638,
+      "Kobalium",
+      "Der Legende nach kämpfte dieses Pokémon gemeinsam mit Terrakium und Viridium gegen Menschen, um die Pokémon der Einall-Region zu beschützen."
+    ],
+    [
+      639,
+      "Terrakium",
+      "Terrakium besitzt gewaltige Kräfte. Wer kleine Pokémon schikaniert, wird von ihm ohne Gnade aufgehalten."
+    ],
+    [
+      640,
+      "Viridium",
+      "Einer Legende zufolge arbeitete Viridium mit Kobalium und Terrakium zusammen, um die Pokémon der Einall-Region zu beschützen."
     ]
   ],
   "schema_version": "1.1",
