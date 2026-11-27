@@ -93,3 +93,23 @@ Für Meowscarada wurde die Scarlet/Violet-Tabelle direkt geprüft. Die Seite ent
 3. PokeAPI, Fortelle und weitere Quellen dienen zur Gegenprüfung und zum Ergänzen fehlender deutscher Bezeichnungen, nicht als Ersatz für vorhandene Pokémon-Database-Angaben.
 4. Keine Vermutungen bei unklaren Daten: Abweichungen oder fehlende Informationen werden markiert und gezielt nachrecherchiert.
 5. Die Nationaldex-Übersicht liefert die 1.025 Basis-Pokémon; zusätzliche Formseiten sind gesondert zu prüfen, damit Regionalformen und spielrelevante Formen nicht mit eigenen Arten verwechselt oder ausgelassen werden.
+
+
+## Abrufregeln und Datenerfassungsstrategie (27.11.2026)
+
+Vor einer automatisierten Vollerfassung wurde die öffentlich zugängliche `robots.txt` geprüft:
+- Für allgemeine Crawler ist ein `Crawl-delay: 2` angegeben.
+- Zusätzlich existiert ein öffentlicher Meta-Beitrag auf Pokémon Database, in dem der Betreiber automatisiertes massenhaftes Abrufen ausdrücklich als unerwünscht beschreibt und auf Schutzmechanismen gegen Scraper hinweist.
+- Deshalb wird **kein aggressiver Vollseiten-Scraper** über 700+ Einzelprofile eingerichtet. Die Website bleibt unsere maßgebliche manuelle Referenz; die systematische Massendatenbasis muss aus dafür geeigneten/offenen Spieldatensätzen kommen.
+- Bei gezielten Einzelprüfungen werden die jeweilige Pokémon-Seite und ausdrücklich die Karmesin/Purpur-Ansicht geprüft. Unklare oder abweichende Angaben werden mit URL und Sachverhalt protokolliert.
+- Die Nationaldex-Übersicht dient als Index, nicht als Beleg dafür, dass jedes der 1.025 Pokémon in Karmesin/Purpur verfügbar ist.
+
+### Konsequenz für den Datenbestand
+Die aktuelle PDF-Pipeline ist noch nicht vollständig: Sie verwendet PokeAPI für Namen/Typen und Fortelle für Attacken, umfasst zunächst nur die 664 Arten aus den drei Regionaldexen und hat noch keine vollständigen Evolutionsbedingungen oder Sonderformen. Diese Einschränkungen dürfen im PDF nicht als erledigt dargestellt werden.
+
+### Geprüfte Abrufhinweise
+- robots.txt: https://pokemondb.net/robots.txt
+- Hinweis des Seitenbetreibers zu Scraping: https://pokemondb.net/pokebase/meta/55121/is-casual-web-scraping-strongly-frowned-upon-on-this-site
+
+### Nächster fachlicher Arbeitsschritt
+Vor einer größeren Umstellung werden repräsentative Profile aus Pokémon Database manuell mit dem aktuellen Datensatz verglichen: (1) normale Level-Entwicklung, (2) Item-Entwicklung, (3) Freundschaft/Tageszeit, (4) verzweigte Entwicklung, (5) Regionalform, (6) mehrere spielrelevante Formen. Daraus wird ein verbindliches Datenmodell für Arten, Formen, Entwicklungsbedingungen und Lernmethoden abgeleitet. Erst danach wird die PDF-Pipeline umgestellt.
