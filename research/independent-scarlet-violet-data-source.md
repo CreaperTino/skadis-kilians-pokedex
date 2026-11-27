@@ -191,3 +191,21 @@ Zwei RAR-Archive wurden lokal erfolgreich eingelesen und entpackt:
 
 ### Vorläufiger Umfang
 Es sind 1.025 Basis-Pokémon-Bilder und 360 zusätzliche Form-/Variantenbilder vorhanden. Die Zuordnung zu den Karmesin/Purpur-Einträgen wird nach Verfügbarkeitsprüfung vorgenommen; nicht jede abgebildete Variante ist automatisch in diesen Spielen verfügbar.
+
+
+## Verbindliche Bildverwendung und zweite Bildlieferung (27.11.2026)
+
+Nutzerentscheidung zur Bildgestaltung:
+- Die Dateien aus `alt_images.rar` (zusätzliche Varianten, Mega-/Gigadynamax- und Regionalform-Bilder) werden **nicht** auf die einzelnen Pokémon-Datenblätter gesetzt.
+- Sie sind ausschließlich als Gestaltungsmaterial für eine Pokémon-Art-Collage auf dem Deckblatt und eventuell dezent im Inhaltsverzeichnis vorgesehen.
+- Für die einzelnen Pokémon-Seiten werden die nummerierten Basis-Pokémon-Bilder bzw. die angekündigten höher aufgelösten nummerierten Bilder verwendet.
+
+### Eingang `large_images_1.rar`
+Das Archivverzeichnis wurde ausgelesen:
+- 545 PNG-Dateien.
+- Nummernbereich 481 bis 1025, ohne Lücken innerhalb dieses Bereichs.
+- Dateinamen entsprechen der Nationaldexnummer.
+- Dateigrößen variieren; Bildabmessungen/Farbprofile werden vor der Druckintegration noch stichprobenartig geprüft.
+- Der Dateibereich 001–480 fehlt in diesem Teilarchiv und wird erwartet, falls dieser Teil separat geliefert wird.
+
+Die hochauflösenden nummerierten Dateien sind die vorgesehene Bildquelle für die Pokémon-Einzelseiten, sobald der vollständige Nummernbereich vorliegt.
