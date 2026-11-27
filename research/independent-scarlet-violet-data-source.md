@@ -174,3 +174,20 @@ Die Seite wurde geöffnet und die Generation-9-Sektion geprüft. Sie gruppiert P
 - Rasaff → Epitaff: nach 20-maligem Einsatz von Zornesfaust
 
 Diese Einträge zeigen, dass der Guide neben einfachen Level-Entwicklungen auch besondere Spielaktionen enthält. Die vollständige Liste ist noch systematisch gegen den Scarlet/Violet-Verfügbarkeitsbestand zu filtern und in die Datenstruktur zu übertragen.
+
+
+## Bildmaterial vom Nutzer – erste Lieferung (27.11.2026)
+
+Zwei RAR-Archive wurden lokal erfolgreich eingelesen und entpackt:
+
+- `small_images.rar`: 1.025 PNG-Dateien, fortlaufend nach Nationaldexnummer benannt (`001.png` bis `1025.png`), jeweils 215 × 215 Pixel, RGBA.
+- `alt_images.rar`: 360 PNG-Dateien mit benannten Varianten/Formen (z. B. Mega-, Gigadynamax- und Regionalformen), überwiegend 1280 × 1280 Pixel, RGBA.
+
+### Zuordnungsregel
+- Das Basisbild `NNN.png` wird über die Nationaldexnummer dem jeweiligen Basis-Pokémon zugeordnet.
+- Benannte Dateien aus `alt_images` werden anhand der Nationaldexnummer und des Formnamens als separate Form-/Variantenbilder zugeordnet.
+- Die Basisbilder sind für die endgültige Druckfassung mit 215 × 215 Pixeln relativ klein. Nutzer kündigt eine weitere Lieferung in höherer Auflösung an; daher vor finaler PDF-Einbindung auf diese Lieferung warten.
+- Die Archive selbst bleiben zunächst Nutzer-Quelldateien; die entpackten Bilder werden nicht ohne Rücksprache vollständig in das öffentliche GitHub-Repository hochgeladen.
+
+### Vorläufiger Umfang
+Es sind 1.025 Basis-Pokémon-Bilder und 360 zusätzliche Form-/Variantenbilder vorhanden. Die Zuordnung zu den Karmesin/Purpur-Einträgen wird nach Verfügbarkeitsprüfung vorgenommen; nicht jede abgebildete Variante ist automatisch in diesen Spielen verfügbar.
