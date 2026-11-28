@@ -198,10 +198,49 @@ class EvolutionTree(Flowable):
 
 
 def evolution_branch_table(ev, styles):
-    """Erzeugt einen grafischen, nach Entwicklungsstufen angeordneten Baum."""
-    if not ev.get("edges"):
+    """Lineare Entwicklungswege kompakt als Tabelle, echte Verzweigungen als Baum."""
+    edges = ev.get("edges", [])
+    if not edges:
         return None
-    return EvolutionTree(ev, 186*mm)
+
+    # Nur unterschiedliche Zielarten zählen: Form-spezifische Datensätze
+    # derselben Entwicklung sind keine Verzweigung.
+    children = defaultdict(set)
+    for edge in edges:
+        source, target = edge.get("from"), edge.get("to")
+        if source is not None and target is not None:
+            children[source].add(target)
+
+    has_branch = any(len(targets) > 1 for targets in children.values())
+    if has_branch:
+        return EvolutionTree(ev, 186*mm)
+
+    # Bei einer durchgehend linearen Entwicklung bleibt die Darstellung
+    # bewusst kompakt und vermeidet einen unnötig großen grafischen Baum.
+    members = ev.get("members", {})
+    rows = [["Entwicklungsweg", "Entwicklungsbedingung"]]
+    grouped = defaultdict(list)
+    for edge in edges:
+        grouped[(edge.get("from"), edge.get("to"))].append(edge.get("condition", {}))
+
+    for (source, target), conditions in grouped.items():
+        source_name = members.get(source, {}).get("names", {}).get("de", f"#{source}")
+        target_name = members.get(target, {}).get("names", {}).get("de", f"#{target}")
+        condition = " / ".join(summarize_conditions(conditions)) or "Bedingung nicht angegeben"
+        rows.append([f"{source_name} → {target_name}", Paragraph(esc(condition), styles["TinyDex"])])
+
+    table = Table(rows, colWidths=[58*mm, 128*mm], repeatRows=1)
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0,0), (-1,0), colors.HexColor("#e8edf5")),
+        ("GRID", (0,0), (-1,-1), .25, colors.HexColor("#9aa3b2")),
+        ("FONTSIZE", (0,0), (-1,-1), 6.5),
+        ("VALIGN", (0,0), (-1,-1), "TOP"),
+        ("LEFTPADDING", (0,0), (-1,-1), 3),
+        ("RIGHTPADDING", (0,0), (-1,-1), 3),
+        ("TOPPADDING", (0,0), (-1,-1), 2),
+        ("BOTTOMPADDING", (0,0), (-1,-1), 2),
+    ]))
+    return table
 
 def image_for_entry(e):
     ref=e.get("image") or {}
