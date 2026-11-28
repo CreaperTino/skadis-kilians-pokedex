@@ -15,7 +15,8 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"/"scarlet_violet_playable_pokemon.json"
 EVOL=ROOT/"data"/"evolution_chains.json"
-OUT=ROOT/"output"/"Skadis_Kilians_Pokedex.pdf"\nIMAGES=ROOT/"assets"/"pokemon"/"large"
+OUT=ROOT/"output"/"Skadis_Kilians_Pokedex.pdf"
+IMAGES=ROOT/"assets"/"pokemon"/"large"
 JP_FONT=Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
 TYPE_DE={"Bug":"Käfer","Dark":"Unlicht","Dragon":"Drache","Electric":"Elektro","Fairy":"Fee","Fighting":"Kampf","Fire":"Feuer","Flying":"Flug","Ghost":"Geist","Grass":"Pflanze","Ground":"Boden","Ice":"Eis","Normal":"Normal","Poison":"Gift","Psychic":"Psycho","Rock":"Gestein","Steel":"Stahl","Water":"Wasser"}
 def esc(v): return html.escape(str(v if v is not None else "–"))
@@ -59,7 +60,15 @@ def main():
     for idx,e in enumerate(entries,1):
         names=e.get("names",{}); n=int(e.get("national_dex_number",0)); moves=e.get("level_up_moves",[]); de=names.get("de") or e.get("entry_name") or f"Pokémon {n}"
         ja=names.get("ja",""); en=names.get("en",""); dex=" · ".join(f"{x.get('dex')} #{int(x.get('number',0)):03d}" for x in e.get("regional_dex",[])) or "–"; types=" / ".join(TYPE_DE.get(t,t) for t in e.get("types",[])) or "–"
-        story += [Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"])]\n        image_path=IMAGES/f"{n:03d}.png"\n        if image_path.exists():\n            artwork=Image(str(image_path),width=34*mm,height=34*mm,kind="proportional")\n            artwork.hAlign="CENTER"\n            story += [artwork,Spacer(1,1.5*mm)]\n        else:\n            print(f"WARNUNG: Bilddatei fehlt: {image_path.relative_to(ROOT)}")\n        story += [Paragraph(f"Deutsch: {esc(de)}　|　{jp('日本語')}: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),Paragraph(f"Regionaldex: {esc(dex)}　|　Typ: {esc(types)}",styles["SmallDex"]),Spacer(1,2*mm),Paragraph("<b>Pokédex:</b> "+esc(e.get("description_de") or "Keine Beschreibung hinterlegt."),styles["SmallDex"]),Paragraph("<b>Erwerb:</b> "+esc(e.get("acquisition",{}).get("category","nicht klassifiziert"))+" – "+esc(e.get("acquisition",{}).get("details","")),styles["TinyDex"])]
+        story += [Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"])]
+        image_path=IMAGES/f"{n:03d}.png"
+        if image_path.exists():
+            artwork=Image(str(image_path),width=34*mm,height=34*mm,kind="proportional")
+            artwork.hAlign="CENTER"
+            story += [artwork,Spacer(1,1.5*mm)]
+        else:
+            print(f"WARNUNG: Bilddatei fehlt: {image_path.relative_to(ROOT)}")
+        story += [Paragraph(f"Deutsch: {esc(de)}　|　{jp('日本語')}: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),Paragraph(f"Regionaldex: {esc(dex)}　|　Typ: {esc(types)}",styles["SmallDex"]),Spacer(1,2*mm),Paragraph("<b>Pokédex:</b> "+esc(e.get("description_de") or "Keine Beschreibung hinterlegt."),styles["SmallDex"]),Paragraph("<b>Erwerb:</b> "+esc(e.get("acquisition",{}).get("category","nicht klassifiziert"))+" – "+esc(e.get("acquisition",{}).get("details","")),styles["TinyDex"])]
         ev=evol_by_species.get(e.get("evolution_ref",{}).get("species_id"))
         if ev:
             fam=" → ".join(f"{x.get('names',{}).get('de','?')} ({jp(x.get('names',{}).get('ja',''))})" for x in ev["family"])
