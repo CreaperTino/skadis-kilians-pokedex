@@ -36,6 +36,7 @@ def load_evolutions():
     for chain in data.get("chains",[]):
         family=chain.get("family",[])
         names={x.get("species_id"):x.get("names",{}) for x in family}
+        members={x.get("species_id"):x for x in family}
         incoming=defaultdict(list)
         outgoing=defaultdict(list)
         for edge in chain.get("evolutions",[]):
@@ -46,7 +47,7 @@ def load_evolutions():
         for member in family:
             sid=member.get("species_id")
             if sid is not None:
-                by_species[sid]={"family":family,"incoming":incoming[sid],"outgoing":outgoing[sid],"names":names}
+                by_species[sid]={"family":family,"incoming":incoming[sid],"outgoing":outgoing[sid],"names":names,"members":members,"edges":chain.get("evolutions",[])}
     return by_species
 
 def condition_text(c):
@@ -76,6 +77,42 @@ def summarize_conditions(conditions):
             seen.add(desc)
             summaries.append(desc)
     return summaries
+
+def small_evolution_image(member):
+    """Kleines Nationaldex-Bild für einen Knoten im Entwicklungszweig."""
+    number = int(member.get("national_dex_number", 0) or 0)
+    path = ROOT / "assets" / "pokemon" / "small" / f"{number:03d}.png"
+    if not path.is_file():
+        return Paragraph("–", getSampleStyleSheet()["Tiny"])
+    image = Image(str(path), width=13*mm, height=13*mm, kind="proportional")
+    image.hAlign = "CENTER"
+    return image
+
+def evolution_branch_table(ev, styles):
+    """Zeigt jede tatsächliche Entwicklungsverbindung mit kleinen Pokémon-Bildern."""
+    members = ev.get("members", {})
+    rows = []
+    for edge in ev.get("edges", []):
+        source = members.get(edge.get("from"), {})
+        target = members.get(edge.get("to"), {})
+        source_name = source.get("names", {}).get("de", "?")
+        target_name = target.get("names", {}).get("de", "?")
+        condition = condition_text(edge.get("condition", {}))
+        rows.append([small_evolution_image(source), Paragraph(esc(source_name), styles["TinyDex"]), Paragraph("→", styles["SmallDex"]), small_evolution_image(target), Paragraph(esc(target_name), styles["TinyDex"]), Paragraph(esc(condition), styles["TinyDex"])])
+    if not rows:
+        return None
+    table = Table(rows, colWidths=[15*mm,25*mm,7*mm,15*mm,25*mm,99*mm], hAlign="LEFT")
+    table.setStyle(TableStyle([
+        ("VALIGN",(0,0),(-1,-1),"MIDDLE"),
+        ("ALIGN",(0,0),(0,-1),"CENTER"),
+        ("ALIGN",(2,0),(3,-1),"CENTER"),
+        ("LINEBELOW",(0,0),(-1,-2),0.25,colors.HexColor("#c8ced8")),
+        ("LEFTPADDING",(0,0),(-1,-1),3),
+        ("RIGHTPADDING",(0,0),(-1,-1),3),
+        ("TOPPADDING",(0,0),(-1,-1),2),
+        ("BOTTOMPADDING",(0,0),(-1,-1),2)
+    ]))
+    return table
 
 def image_for_entry(e):
     ref=e.get("image") or {}
@@ -197,16 +234,10 @@ def main():
 
         ev=evol_by_species.get(e.get("evolution_ref",{}).get("species_id"))
         if ev:
-            fam=" → ".join(f"{esc(x.get('names',{}).get('de','?'))} ({jp(x.get('names',{}).get('ja',''))})" for x in ev["family"])
-            story.append(Paragraph("<b>Entwicklungsfamilie:</b> "+fam,styles["SmallDex"]))
-            for source_id,conditions in __import__("itertools").groupby(sorted(ev["incoming"],key=lambda x:x[0]),key=lambda x:x[0]):
-                source_name=ev["names"].get(source_id,{}).get("de","?")
-                for summary in summarize_conditions([c for _,c in conditions]):
-                    story.append(Paragraph(f"<b>Entwicklung von:</b> {esc(source_name)} → {esc(de)} · {esc(summary)}",styles["TinyDex"]))
-            for target_id,conditions in __import__("itertools").groupby(sorted(ev["outgoing"],key=lambda x:x[0]),key=lambda x:x[0]):
-                target_name=ev["names"].get(target_id,{}).get("de","?")
-                for summary in summarize_conditions([c for _,c in conditions]):
-                    story.append(Paragraph(f"<b>Entwicklung zu:</b> {esc(de)} → {esc(target_name)} · {esc(summary)}",styles["TinyDex"]))
+            story.append(Paragraph("<b>Entwicklungszweige:</b>",styles["SmallDex"]))
+            branch_table=evolution_branch_table(ev,styles)
+            if branch_table is not None:
+                story.append(branch_table)
         else:
             story.append(Paragraph("<b>Entwicklung:</b> Keine Entwicklungsdaten zugeordnet.",styles["TinyDex"]))
 
