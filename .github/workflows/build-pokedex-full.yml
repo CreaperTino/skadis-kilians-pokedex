@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "data/scarlet_violet_playable_pokemon.json"
+      - "data/evolution_chains.json"
       - "tools/build_pokedex_from_json.py"
       - ".github/workflows/build-pokedex-full.yml"
 permissions:
@@ -14,6 +15,10 @@ jobs:
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v4
+      - name: Japanische Schrift installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
       - name: Python einrichten
         uses: actions/setup-python@v5
         with:
