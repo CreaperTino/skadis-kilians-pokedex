@@ -107,8 +107,9 @@ def evolution_branch_table(ev, styles):
         ("ALIGN",(0,0),(0,-1),"CENTER"),
         ("ALIGN",(2,0),(3,-1),"CENTER"),
         ("LINEBELOW",(0,0),(-1,-2),0.25,colors.HexColor("#c8ced8")),
-        ("LEFTPADDING",(0,0),(-1,-1),3),
-        ("RIGHTPADDING",(0,0),(-1,-1),3),
+        # 13-mm-Bilder benötigen in den 15-mm-Bildspalten 1-mm-Innenabstand.
+        ("LEFTPADDING",(0,0),(-1,-1),1),
+        ("RIGHTPADDING",(0,0),(-1,-1),1),
         ("TOPPADDING",(0,0),(-1,-1),2),
         ("BOTTOMPADDING",(0,0),(-1,-1),2)
     ]))
