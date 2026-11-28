@@ -1,0 +1,1000 @@
+        "path": "assets/pokemon/large/488.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/488.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 488,
+        "evolution_chain_id": 249
+      },
+      "description_de": "Aus Cresselias Flügeln lösen sich glänzende Partikel, die wie ein Schleier wirken. Es soll den zunehmenden Mond verkörpern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 6,
+          "move_id": 54,
+          "name": {
+            "de": "Weißnebel",
+            "ja": "しろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 62,
+          "name": {
+            "de": "Aurorastrahl",
+            "ja": "オーロラビーム"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 502,
+          "name": {
+            "de": "Seitentausch",
+            "ja": "サイドチェンジ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 427,
+          "name": {
+            "de": "Psychoklinge",
+            "ja": "サイコカッター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 236,
+          "name": {
+            "de": "Mondschein",
+            "ja": "つきのひかり"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 48,
+          "move_id": 219,
+          "name": {
+            "de": "Bodyguard",
+            "ja": "しんぴのまもり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 25
+        },
+        {
+          "level": 54,
+          "move_id": 94,
+          "name": {
+            "de": "Psychokinese",
+            "ja": "サイコキネシス"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 60,
+          "move_id": 585,
+          "name": {
+            "de": "Mondgewalt",
+            "ja": "ムーンフォース"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 95,
+          "pp": 15
+        },
+        {
+          "level": 66,
+          "move_id": 248,
+          "name": {
+            "de": "Seher",
+            "ja": "みらいよち"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 72,
+          "move_id": 461,
+          "name": {
+            "de": "Lunartanz",
+            "ja": "みかづきのまい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 72,
+          "move_id": 849,
+          "name": {
+            "de": "Lunargebet",
+            "ja": "みかづきのいのり"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 0,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Phione",
+      "species": "Phione",
+      "national_dex_number": 489,
+      "types": [
+        "Water",
+        "Water"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Phione",
+        "ja": "フィオネ",
+        "en": "Phione"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 489,
+        "filename": "489.png",
+        "path": "assets/pokemon/large/489.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/489.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 489,
+        "evolution_chain_id": 250
+      },
+      "description_de": "Wenn das Wasser wärmer wird, bläht Phione den Schwimmkörper auf seinem Kopf auf und treibt gemächlich in Gruppen über das Meer.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 9,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 48,
+          "name": {
+            "de": "Superschall",
+            "ja": "ちょうおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 31,
+          "move_id": 151,
+          "name": {
+            "de": "Säurepanzer",
+            "ja": "とける"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 39,
+          "move_id": 250,
+          "name": {
+            "de": "Whirlpool",
+            "ja": "うずしお"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 46,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 54,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 61,
+          "move_id": 291,
+          "name": {
+            "de": "Taucher",
+            "ja": "ダイビング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 69,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 75,
+          "move_id": 850,
+          "name": {
+            "de": "Mutschub",
+            "ja": "ブレイブチャージ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 0,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Manaphy",
+      "species": "Manaphy",
+      "national_dex_number": 490,
+      "types": [
+        "Water",
+        "Water"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Manaphy",
+        "ja": "マナフィ",
+        "en": "Manaphy"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 490,
+        "filename": "490.png",
+        "path": "assets/pokemon/large/490.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/490.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 490,
+        "evolution_chain_id": 250
+      },
+      "description_de": "Manaphy wird mit einer wundersamen Fähigkeit geboren, durch die es eine enge Bindung zu jedem Pokémon aufbauen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 294,
+          "name": {
+            "de": "Schweifglanz",
+            "ja": "ほたるび"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 391,
+          "name": {
+            "de": "Statustausch",
+            "ja": "ハートスワップ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 9,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 48,
+          "name": {
+            "de": "Superschall",
+            "ja": "ちょうおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 31,
+          "move_id": 151,
+          "name": {
+            "de": "Säurepanzer",
+            "ja": "とける"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 39,
+          "move_id": 250,
+          "name": {
+            "de": "Whirlpool",
+            "ja": "うずしお"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 46,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 54,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 61,
+          "move_id": 291,
+          "name": {
+            "de": "Taucher",
+            "ja": "ダイビング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 69,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 76,
+          "move_id": 850,
+          "name": {
+            "de": "Mutschub",
+            "ja": "ブレイブチャージ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 0,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Darkrai",
+      "species": "Darkrai",
+      "national_dex_number": 491,
+      "types": [
+        "Dark",
+        "Dark"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Darkrai",
+        "ja": "ダークライ",
+        "en": "Darkrai"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 491,
+        "filename": "491.png",
+        "path": "assets/pokemon/large/491.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/491.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 491,
+        "evolution_chain_id": 252
+      },
+      "description_de": "Darkrai vertreibt Menschen und Pokémon aus seinem Revier, indem es sie in einen tiefen, alptraumartigen Schlaf versetzt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 50,
+          "name": {
+            "de": "Aussetzer",
+            "ja": "かなしばり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 38,
+          "move_id": 101,
+          "name": {
+            "de": "Nachtnebel",
+            "ja": "ナイトヘッド"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 47,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 57,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 66,
+          "move_id": 464,
+          "name": {
+            "de": "Schlummerort",
+            "ja": "ダークホール"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 75,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 84,
+          "move_id": 138,
+          "name": {
+            "de": "Traumfresser",
+            "ja": "ゆめくい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 100,
+          "pp": 15
+        },
+        {
+          "level": 93,
+          "move_id": 399,
+          "name": {
+            "de": "Finsteraura",
+            "ja": "あくのはどう"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Shaymin",
+      "species": "Shaymin",
+      "national_dex_number": 492,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Shaymin",
+        "ja": "シェイミ",
+        "en": "Shaymin"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 492,
+        "filename": "492.png",
+        "path": "assets/pokemon/large/492.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/492.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 492,
+        "evolution_chain_id": 253
+      },
+      "description_de": "Shaymin kann Giftstoffe aus der Luft lösen und dadurch verdorrtes Land augenblicklich in ein üppiges Blumenfeld verwandeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 10,
+          "move_id": 345,
+          "name": {
+            "de": "Zauberblatt",
+            "ja": "マジカルリーフ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 19,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 37,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "ja": "あまいかおり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 64,
+          "move_id": 580,
+          "name": {
+            "de": "Grasfeld",
+            "ja": "グラスフィールド"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 73,
+          "move_id": 412,
+          "name": {
+            "de": "Energieball",
+            "ja": "エナジーボール"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 82,
+          "move_id": 186,
+          "name": {
+            "de": "Bitterkuss",
+            "ja": "てんしのキッス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 91,
+          "move_id": 361,
+          "name": {
+            "de": "Heilopfer",
+            "ja": "いやしのねがい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 100,
+          "move_id": 465,
+          "name": {
+            "de": "Schocksamen",
+            "ja": "シードフレア"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Shaymin (Sky)",
+      "species": "Shaymin (Sky)",
+      "national_dex_number": 492,
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {

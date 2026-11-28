@@ -1,0 +1,1000 @@
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hisuian Braviary",
+      "species": "Hisuian Braviary",
+      "national_dex_number": 628,
+      "types": [
+        "Psychic",
+        "Flying"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hisui Washakwil",
+        "ja": "ウォーグル（ヒスイのすがた）",
+        "en": "Hisuian Braviary"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Event-exklusiv",
+        "details": "Die betreffende Art/Form ist in Karmesin/Purpur nur über ein zeitlich begrenztes Event bzw. eine Event-Verteilung erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 628,
+        "filename": "628.png",
+        "path": "assets/pokemon/large/628.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/628.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 628,
+        "evolution_chain_id": 319
+      },
+      "description_de": "Washakwil ist für seinen Mut und seinen Stolz bekannt. Das majestätische Pokémon wird deshalb häufig als Motiv für Wappen und andere Abzeichen verwendet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 64,
+          "name": {
+            "de": "Pikser",
+            "ja": "つつく"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 35,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 143,
+          "name": {
+            "de": "Himmelsfeger",
+            "ja": "ゴッドバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 140,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 276,
+          "name": {
+            "de": "Kraftkoloss",
+            "ja": "ばかぢから"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 48,
+          "move_id": 306,
+          "name": {
+            "de": "Zermalmklaue",
+            "ja": "ブレイククロー"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 57,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 64,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 72,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 80,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Vullaby",
+      "species": "Vullaby",
+      "national_dex_number": 629,
+      "types": [
+        "Dark",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 127
+        },
+        {
+          "dex": "Blueberry",
+          "number": 34
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Skallyk",
+        "ja": "バルチャイ",
+        "en": "Vullaby"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 629,
+        "filename": "629.png",
+        "path": "assets/pokemon/large/629.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/629.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 629,
+        "evolution_chain_id": 320
+      },
+      "description_de": "Skallyk trägt zum Schutz seines Hinterteils einen Knochen. Um besonders bequeme Knochen streitet es sich häufig mit anderen seiner Art.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 6,
+          "move_id": 260,
+          "name": {
+            "de": "Schmeichler",
+            "ja": "おだてる"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 365,
+          "name": {
+            "de": "Pflücker",
+            "ja": "ついばむ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 399,
+          "name": {
+            "de": "Finsteraura",
+            "ja": "あくのはどう"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 54,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 60,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 66,
+          "move_id": 213,
+          "name": {
+            "de": "Anziehung",
+            "ja": "メロメロ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 72,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Mandibuzz",
+      "species": "Mandibuzz",
+      "national_dex_number": 630,
+      "types": [
+        "Dark",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 128
+        },
+        {
+          "dex": "Blueberry",
+          "number": 35
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Grypheldis",
+        "ja": "バルジーナ",
+        "en": "Mandibuzz"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 630,
+        "filename": "630.png",
+        "path": "assets/pokemon/large/630.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/630.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 630,
+        "evolution_chain_id": 320
+      },
+      "description_de": "Grypheldis ist zwar ein kleiner Raufbold, nimmt sich aber verirrter Skallyk an und versorgt sie, bis sie das Nest verlassen können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 143,
+          "name": {
+            "de": "Himmelsfeger",
+            "ja": "ゴッドバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 140,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 260,
+          "name": {
+            "de": "Schmeichler",
+            "ja": "おだてる"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 365,
+          "name": {
+            "de": "Pflücker",
+            "ja": "ついばむ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 399,
+          "name": {
+            "de": "Finsteraura",
+            "ja": "あくのはどう"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 57,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 64,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 72,
+          "move_id": 213,
+          "name": {
+            "de": "Anziehung",
+            "ja": "メロメロ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 80,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Deino",
+      "species": "Deino",
+      "national_dex_number": 633,
+      "types": [
+        "Dark",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 370
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kapuno",
+        "ja": "モノズ",
+        "en": "Deino"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 633,
+        "filename": "633.png",
+        "path": "assets/pokemon/large/633.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/633.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 633,
+        "evolution_chain_id": 323
+      },
+      "description_de": "Wenn Kapuno auf etwas trifft, möchte es meistens zuerst hineinbeißen. Schmeckt ihm das Objekt, merkt es sich den dazugehörigen Geruch.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "ja": "りゅうのいぶき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 46,
+          "name": {
+            "de": "Brüller",
+            "ja": "ほえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 32,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 34,
+          "name": {
+            "de": "Bodyslam",
+            "ja": "のしかかり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 85,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 304,
+          "name": {
+            "de": "Schallwelle",
+            "ja": "ハイパーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 407,
+          "name": {
+            "de": "Drachenstoß",
+            "ja": "ドラゴンダイブ"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 56,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {

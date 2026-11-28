@@ -1,0 +1,1000 @@
+            "de": "Wunderraum",
+            "ja": "ワンダールーム"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Ducklett",
+      "species": "Ducklett",
+      "national_dex_number": 580,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 181
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Piccolente",
+        "ja": "コアルヒー",
+        "en": "Ducklett"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 580,
+        "filename": "580.png",
+        "path": "assets/pokemon/large/580.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/580.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 580,
+        "evolution_chain_id": 295
+      },
+      "description_de": "Wird Piccolente angegriffen, schlägt es mit seinen Federn Wasser auf und nutzt die entstehende Gischt, um unbemerkt zu entkommen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 6,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 9,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 13,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 19,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 21,
+          "move_id": 297,
+          "name": {
+            "de": "Daunenreigen",
+            "ja": "フェザーダンス"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 355,
+          "name": {
+            "de": "Ruheort",
+            "ja": "はねやすめ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 34,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 37,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 41,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 46,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Swanna",
+      "species": "Swanna",
+      "national_dex_number": 581,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 182
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Swaroness",
+        "ja": "スワンナ",
+        "en": "Swanna"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 581,
+        "filename": "581.png",
+        "path": "assets/pokemon/large/581.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/581.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 581,
+        "evolution_chain_id": 295
+      },
+      "description_de": "Trotz ihres eleganten Aussehens können Swaroness kräftig mit den Flügeln schlagen und Tausende Kilometer weit fliegen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 432,
+          "name": {
+            "de": "Auflockern",
+            "ja": "きりばらい"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 13,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 19,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 21,
+          "move_id": 297,
+          "name": {
+            "de": "Daunenreigen",
+            "ja": "フェザーダンス"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 355,
+          "name": {
+            "de": "Ruheort",
+            "ja": "はねやすめ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 34,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 47,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 55,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Deerling",
+      "species": "Deerling",
+      "national_dex_number": 585,
+      "types": [
+        "Normal",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 190
+        },
+        {
+          "dex": "Blueberry",
+          "number": 38
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Sesokitz",
+        "ja": "シキジカ",
+        "en": "Deerling"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 585,
+        "filename": "585.png",
+        "path": "assets/pokemon/large/585.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/585.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 585,
+        "evolution_chain_id": 297
+      },
+      "description_de": "Die Fellfarbe von Sesokitz verändert sich mit den Jahreszeiten. Auch Temperatur und Luftfeuchtigkeit können den Farbton leicht beeinflussen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 4,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 7,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 10,
+          "move_id": 24,
+          "name": {
+            "de": "Doppelkick",
+            "ja": "にどげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 13,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 412,
+          "name": {
+            "de": "Energieball",
+            "ja": "エナジーボール"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 37,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 42,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Sawsbuck",
+      "species": "Sawsbuck",
+      "national_dex_number": 586,
+      "types": [
+        "Normal",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 191
+        },
+        {
+          "dex": "Blueberry",
+          "number": 39
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kronjuwild",
+        "ja": "メブキジカ",
+        "en": "Sawsbuck"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 586,
+        "filename": "586.png",
+        "path": "assets/pokemon/large/586.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/586.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 586,
+        "evolution_chain_id": 297
+      },
+      "description_de": "Kronjuwild ziehen je nach Jahreszeit in andere Gebiete. An ihrem Geweih können Menschen erkennen, welche Jahreszeit gerade herrscht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 224,
+          "name": {
+            "de": "Vielender",
+            "ja": "メガホーン"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 10,
+          "move_id": 24,
+          "name": {
+            "de": "Doppelkick",
+            "ja": "にどげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 13,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 412,
+          "name": {
+            "de": "Energieball",
+            "ja": "エナジーボール"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Foongus",
+      "species": "Foongus",
+      "national_dex_number": 590,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 205
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Tarnpignon",
+        "ja": "タマゲタケ",
+        "en": "Foongus"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 590,
+        "filename": "590.png",
+        "path": "assets/pokemon/large/590.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/590.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 590,
+        "evolution_chain_id": 300
+      },
+      "description_de": "Niemand weiß, was das Pokéball-ähnliche Muster auf Tarnpignons Hut bedeutet oder warum es dieses Muster trägt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 4,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },

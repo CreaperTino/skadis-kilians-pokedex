@@ -1,0 +1,1000 @@
+        },
+        {
+          "level": 46,
+          "move_id": 841,
+          "name": {
+            "de": "Niedertracht",
+            "ja": "うらみつらみ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 58,
+          "move_id": 492,
+          "name": {
+            "de": "Schmarotzer",
+            "ja": "イカサマ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 95,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Zoroark",
+      "species": "Zoroark",
+      "national_dex_number": 571,
+      "types": [
+        "Dark",
+        "Dark"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 229
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Zoroark",
+        "ja": "ゾロアーク",
+        "en": "Zoroark"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 571,
+        "filename": "571.png",
+        "path": "assets/pokemon/large/571.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/571.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 571,
+        "evolution_chain_id": 291
+      },
+      "description_de": "Zoroark kümmert sich sehr um andere seiner Art. Um sein Versteck und sein Rudel zu schützen, erschafft es schreckliche Illusionen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 259,
+          "name": {
+            "de": "Folterknecht",
+            "ja": "いちゃもん"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 369,
+          "name": {
+            "de": "Kehrtwende",
+            "ja": "とんぼがえり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 154,
+          "name": {
+            "de": "Kratzfurie",
+            "ja": "みだれひっかき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 18,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 313,
+          "name": {
+            "de": "Trugträne",
+            "ja": "うそなき"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 34,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 40,
+          "move_id": 286,
+          "name": {
+            "de": "Begrenzer",
+            "ja": "ふういん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 46,
+          "move_id": 539,
+          "name": {
+            "de": "Nachtflut",
+            "ja": "ナイトバースト"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 58,
+          "move_id": 492,
+          "name": {
+            "de": "Schmarotzer",
+            "ja": "イカサマ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 95,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Minccino",
+      "species": "Minccino",
+      "national_dex_number": 572,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 111
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Picochilla",
+        "ja": "チラーミィ",
+        "en": "Minccino"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 572,
+        "filename": "572.png",
+        "path": "assets/pokemon/large/572.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/572.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 572,
+        "evolution_chain_id": 292
+      },
+      "description_de": "Minccino wischt Schmutz mit seinem Schweif weg und kann dadurch sogar beim Putzen helfen. Sein übertriebener Ordnungssinn macht das Saubermachen manchmal allerdings komplizierter.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 608,
+          "name": {
+            "de": "Kulleraugen",
+            "ja": "つぶらなひとみ"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 497,
+          "name": {
+            "de": "Widerhall",
+            "ja": "エコーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 47,
+          "name": {
+            "de": "Gesang",
+            "ja": "うたう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 227,
+          "name": {
+            "de": "Zugabe",
+            "ja": "アンコール"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 28,
+          "move_id": 495,
+          "name": {
+            "de": "Galanterie",
+            "ja": "おさきにどうぞ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 541,
+          "name": {
+            "de": "Kehrschelle",
+            "ja": "スイープビンタ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 25,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 321,
+          "name": {
+            "de": "Spaßkanone",
+            "ja": "くすぐる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 304,
+          "name": {
+            "de": "Schallwelle",
+            "ja": "ハイパーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 387,
+          "name": {
+            "de": "Zuflucht",
+            "ja": "とっておき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Cinccino",
+      "species": "Cinccino",
+      "national_dex_number": 573,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 112
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Chillabell",
+        "ja": "チラチーノ",
+        "en": "Cinccino"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 573,
+        "filename": "573.png",
+        "path": "assets/pokemon/large/573.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/573.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 573,
+        "evolution_chain_id": 292
+      },
+      "description_de": "Chillabells Körper sondert ein Öl ab, mit dem es sein Nest überzieht. Die Schicht schützt vor Staub – und Chillabell duldet nicht einmal ein einziges Staubkorn.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 47,
+          "name": {
+            "de": "Gesang",
+            "ja": "うたう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        }
+      ]
+    },
+    {
+      "entry_name": "Gothita",
+      "species": "Gothita",
+      "national_dex_number": 574,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 234
+        },
+        {
+          "dex": "Blueberry",
+          "number": 101
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mollimorba",
+        "ja": "ゴチム",
+        "en": "Gothita"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 574,
+        "filename": "574.png",
+        "path": "assets/pokemon/large/574.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/574.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 574,
+        "evolution_chain_id": 293
+      },
+      "description_de": "Obwohl Mollimorba noch sehr jung ist, steckt in seinen bandartigen Fühlern bereits Psycho-Kraft. Manchmal setzt es sie sogar im Kampf ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 4,
+          "move_id": 589,
+          "name": {
+            "de": "Kameradschaft",
+            "ja": "なかよくする"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 8,
+          "move_id": 321,
+          "name": {
+            "de": "Spaßkanone",
+            "ja": "くすぐる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 313,
+          "name": {
+            "de": "Trugträne",
+            "ja": "うそなき"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 244,
+          "name": {
+            "de": "Psycho-Plus",
+            "ja": "じこあんじ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 94,
+          "name": {
+            "de": "Psychokinese",
+            "ja": "サイコキネシス"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 260,
+          "name": {
+            "de": "Schmeichler",
+            "ja": "おだてる"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 248,
+          "name": {
+            "de": "Seher",
+            "ja": "みらいよち"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 478,
+          "name": {
+            "de": "Magieraum",
+            "ja": "マジックルーム"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Gothorita",
+      "species": "Gothorita",
+      "national_dex_number": 575,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 235
+        },
+        {
+          "dex": "Blueberry",
+          "number": 102
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hypnomorba",
+        "ja": "ゴチミル",
+        "en": "Gothorita"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 575,
+        "filename": "575.png",
+        "path": "assets/pokemon/large/575.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/575.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 575,
+        "evolution_chain_id": 293
+      },
+      "description_de": "Man erzählt sich, dass Hypnomorba Kinder entführt, die unter dem Sternenhimmel schlafen. Deshalb wird es auch „Hexe der Bestrafung“ genannt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 321,
+          "name": {
+            "de": "Spaßkanone",
+            "ja": "くすぐる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 589,
+          "name": {
+            "de": "Kameradschaft",
+            "ja": "なかよくする"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 313,
+          "name": {
+            "de": "Trugträne",
+            "ja": "うそなき"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 35,

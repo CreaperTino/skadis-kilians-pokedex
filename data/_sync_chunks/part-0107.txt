@@ -1,0 +1,1000 @@
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 20,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "ja": "あまいかおり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 275,
+          "name": {
+            "de": "Verwurzler",
+            "ja": "ねをはる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 476,
+          "name": {
+            "de": "Wutpulver",
+            "ja": "いかりのこな"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 147,
+          "name": {
+            "de": "Pilzspore",
+            "ja": "キノコのほうし"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Amoonguss",
+      "species": "Amoonguss",
+      "national_dex_number": 591,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 206
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hutsassa",
+        "ja": "モロバレル",
+        "en": "Amoonguss"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 591,
+        "filename": "591.png",
+        "path": "assets/pokemon/large/591.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/591.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 591,
+        "evolution_chain_id": 300
+      },
+      "description_de": "Hutsassa stößt giftige Sporen auf seine Gegner aus. Werden diese nicht schnell abgewaschen, wachsen an den Stellen, auf denen sie landen, Pilze.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 20,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "ja": "あまいかおり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 275,
+          "name": {
+            "de": "Verwurzler",
+            "ja": "ねをはる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 476,
+          "name": {
+            "de": "Wutpulver",
+            "ja": "いかりのこな"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 48,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 54,
+          "move_id": 147,
+          "name": {
+            "de": "Pilzspore",
+            "ja": "キノコのほうし"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Alomomola",
+      "species": "Alomomola",
+      "national_dex_number": 594,
+      "types": [
+        "Water",
+        "Water"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 336
+        },
+        {
+          "dex": "Blueberry",
+          "number": 85
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mamolida",
+        "ja": "ママンボウ",
+        "en": "Alomomola"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 594,
+        "filename": "594.png",
+        "path": "assets/pokemon/large/594.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/594.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 594,
+        "evolution_chain_id": 302
+      },
+      "description_de": "Fischer nehmen Mamolida gern auf lange Seereisen mit. Sie glauben, dass sie mit diesem Pokémon an ihrer Seite weder Arzt noch Medizin benötigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 589,
+          "name": {
+            "de": "Kameradschaft",
+            "ja": "なかよくする"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 453,
+          "name": {
+            "de": "Wasserdüse",
+            "ja": "アクアジェット"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 361,
+          "name": {
+            "de": "Heilopfer",
+            "ja": "いやしのねがい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 33,
+          "move_id": 487,
+          "name": {
+            "de": "Überflutung",
+            "ja": "みずびたし"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 37,
+          "move_id": 273,
+          "name": {
+            "de": "Wunschtraum",
+            "ja": "ねがいごと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 362,
+          "name": {
+            "de": "Lake",
+            "ja": "しおみず"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 219,
+          "name": {
+            "de": "Bodyguard",
+            "ja": "しんぴのまもり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 25
+        },
+        {
+          "level": 49,
+          "move_id": 250,
+          "name": {
+            "de": "Whirlpool",
+            "ja": "うずしお"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 55,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Joltik",
+      "species": "Joltik",
+      "national_dex_number": 595,
+      "types": [
+        "Bug",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 132
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Wattzapf",
+        "ja": "バチュル",
+        "en": "Joltik"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 595,
+        "filename": "595.png",
+        "path": "assets/pokemon/large/595.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/595.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 595,
+        "evolution_chain_id": 303
+      },
+      "description_de": "Wattzapf klammert sich häufig an andere Pokémon. Es nimmt dort statische Elektrizität auf, weil es selbst keine elektrische Ladung erzeugen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 210,
+          "name": {
+            "de": "Zornklinge",
+            "ja": "れんぞくぎり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 527,
+          "name": {
+            "de": "Elektronetz",
+            "ja": "エレキネット"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 55,
+          "pp": 15
+        },
+        {
+          "level": 8,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 81,
+          "name": {
+            "de": "Fadenschuss",
+            "ja": "いとをはく"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 37,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 44,
+          "move_id": 380,
+          "name": {
+            "de": "Magensäfte",
+            "ja": "いえき"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 405,
+          "name": {
+            "de": "Käfergebrumm",
+            "ja": "むしのさざめき"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Galvantula",
+      "species": "Galvantula",
+      "national_dex_number": 596,
+      "types": [
+        "Bug",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 133
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Voltula",
+        "ja": "デンチュラ",
+        "en": "Galvantula"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 596,
+        "filename": "596.png",
+        "path": "assets/pokemon/large/596.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/596.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 596,
+        "evolution_chain_id": 303
+      },
+      "description_de": "Voltula schleudert elektrisch geladene Haare aus seinem Hinterleib auf Gegner. Wer davon getroffen wird, kann bis zu drei Tage und Nächte gelähmt sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 210,
+          "name": {
+            "de": "Zornklinge",
+            "ja": "れんぞくぎり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 527,
+          "name": {
+            "de": "Elektronetz",
+            "ja": "エレキネット"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 55,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 81,
+          "name": {
+            "de": "Fadenschuss",
+            "ja": "いとをはく"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
