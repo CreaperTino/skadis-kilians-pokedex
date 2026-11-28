@@ -1,0 +1,1000 @@
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Staravia",
+        "ja": "ムクバード",
+        "en": "Staravia"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 397,
+        "filename": "397.png",
+        "path": "assets/pokemon/large/397.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/397.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 397,
+        "evolution_chain_id": 206
+      },
+      "description_de": "Staravia leben in riesigen Schwärmen. Zwischen den verschiedenen Gruppen kommt es allerdings häufig zu heftigen Auseinandersetzungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 13,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 23,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 38,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 43,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 515,
+          "name": {
+            "de": "Wagemut",
+            "ja": "いのちがけ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Staraptor",
+      "species": "Staraptor",
+      "national_dex_number": 398,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 99
+        },
+        {
+          "dex": "Kitakami",
+          "number": 30
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Staraptor",
+        "ja": "ムクホーク",
+        "en": "Staraptor"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 398,
+        "filename": "398.png",
+        "path": "assets/pokemon/large/398.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/398.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 398,
+        "evolution_chain_id": 206
+      },
+      "description_de": "Die Muskeln in Staraptors Flügeln und Beinen sind sehr kräftig. Es kann problemlos fliegen, während es ein kleines Pokémon mit seinen Krallen festhält.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 13,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 23,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 41,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 49,
+          "move_id": 413,
+          "name": {
+            "de": "Sturzflug",
+            "ja": "ブレイブバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 57,
+          "move_id": 515,
+          "name": {
+            "de": "Wagemut",
+            "ja": "いのちがけ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Kricketot",
+      "species": "Kricketot",
+      "national_dex_number": 401,
+      "types": [
+        "Bug",
+        "Bug"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 33
+        },
+        {
+          "dex": "Kitakami",
+          "number": 61
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Zirpurze",
+        "ja": "コロボーシ",
+        "en": "Kricketot"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 401,
+        "filename": "401.png",
+        "path": "assets/pokemon/large/401.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/401.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 401,
+        "evolution_chain_id": 208
+      },
+      "description_de": "Zirpurze verständigt sich mit anderen, indem es seine Fühler gegeneinanderschlägt. Die dabei entstehenden Geräusche sind typisch für den Herbst.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 6,
+          "move_id": 522,
+          "name": {
+            "de": "Käfertrutz",
+            "ja": "むしのていこう"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 50,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Kricketune",
+      "species": "Kricketune",
+      "national_dex_number": 402,
+      "types": [
+        "Bug",
+        "Bug"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 34
+        },
+        {
+          "dex": "Kitakami",
+          "number": 62
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Zirpeise",
+        "ja": "コロトック",
+        "en": "Kricketune"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 402,
+        "filename": "402.png",
+        "path": "assets/pokemon/large/402.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/402.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 402,
+        "evolution_chain_id": 208
+      },
+      "description_de": "Wenn Zirpeise ruft, kreuzt es seine messerscharfen Arme vor der Brust. Es kann spontan immer neue Melodien hervorbringen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 14,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 18,
+          "move_id": 47,
+          "name": {
+            "de": "Gesang",
+            "ja": "うたう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 22,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 26,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 404,
+          "name": {
+            "de": "Kreuzschere",
+            "ja": "シザークロス"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 36,
+          "move_id": 565,
+          "name": {
+            "de": "Stachelfinale",
+            "ja": "とどめばり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 38,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 564,
+          "name": {
+            "de": "Klebenetz",
+            "ja": "ねばねばネット"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 405,
+          "name": {
+            "de": "Käfergebrumm",
+            "ja": "むしのさざめき"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 195,
+          "name": {
+            "de": "Abgesang",
+            "ja": "ほろびのうた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Shinx",
+      "species": "Shinx",
+      "national_dex_number": 403,
+      "types": [
+        "Electric",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 94
+        },
+        {
+          "dex": "Kitakami",
+          "number": 109
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Sheinux",
+        "ja": "コリンク",
+        "en": "Shinx"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 403,
+        "filename": "403.png",
+        "path": "assets/pokemon/large/403.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/403.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 403,
+        "evolution_chain_id": 209
+      },
+      "description_de": "Sheinux erzeugt Elektrizität, indem es seine Muskeln zusammenzieht. Zittert es vor Aufregung, ist das ein Zeichen dafür, dass es besonders viel Strom erzeugt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 16,
+          "move_id": 209,
+          "name": {
+            "de": "Funkensprung",
+            "ja": "スパーク"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 46,
+          "name": {
+            "de": "Brüller",
+            "ja": "ほえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 521,
+          "name": {
+            "de": "Voltwechsel",
+            "ja": "ボルトチェンジ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 528,
+          "name": {
+            "de": "Stromstoß",
+            "ja": "ワイルドボルト"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 90,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Luxio",
+      "species": "Luxio",
+      "national_dex_number": 404,
+      "types": [
+        "Electric",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 95
+        },
+        {
+          "dex": "Kitakami",
+          "number": 110
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Luxio",
+        "ja": "ルクシオ",
+        "en": "Luxio"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {

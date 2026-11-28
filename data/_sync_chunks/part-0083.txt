@@ -1,0 +1,1000 @@
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "ja": "りゅうのいぶき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 328,
+          "name": {
+            "de": "Sandgrab",
+            "ja": "すなじごく"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 35,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 34,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 62,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 72,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 82,
+          "move_id": 407,
+          "name": {
+            "de": "Drachenstoß",
+            "ja": "ドラゴンダイブ"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 100,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Munchlax",
+      "species": "Munchlax",
+      "national_dex_number": 446,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 102
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mampfaxo",
+        "ja": "ゴンベ",
+        "en": "Munchlax"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 446,
+        "filename": "446.png",
+        "path": "assets/pokemon/large/446.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/446.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 446,
+        "evolution_chain_id": 72
+      },
+      "description_de": "Mampfaxos einzige Sorge ist es, möglichst große Mengen Nahrung in sich hineinzustopfen. Ob das Essen verdorben oder frisch, lecker oder fade ist, spielt für es keine Rolle.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 122,
+          "name": {
+            "de": "Schlecker",
+            "ja": "したでなめる"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 8,
+          "move_id": 278,
+          "name": {
+            "de": "Aufbereitung",
+            "ja": "リサイクル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 16,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 254,
+          "name": {
+            "de": "Horter",
+            "ja": "たくわえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 256,
+          "name": {
+            "de": "Verzehrer",
+            "ja": "のみこむ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 28,
+          "move_id": 34,
+          "name": {
+            "de": "Bodyslam",
+            "ja": "のしかかり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 85,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 374,
+          "name": {
+            "de": "Schleuder",
+            "ja": "なげつける"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 133,
+          "name": {
+            "de": "Amnesie",
+            "ja": "ドわすれ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 118,
+          "name": {
+            "de": "Metronom",
+            "ja": "ゆびをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 187,
+          "name": {
+            "de": "Bauchtrommel",
+            "ja": "はらだいこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 387,
+          "name": {
+            "de": "Zuflucht",
+            "ja": "とっておき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Riolu",
+      "species": "Riolu",
+      "national_dex_number": 447,
+      "types": [
+        "Fighting",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 163
+        },
+        {
+          "dex": "Kitakami",
+          "number": 64
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Riolu",
+        "ja": "リオル",
+        "en": "Riolu"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 447,
+        "filename": "447.png",
+        "path": "assets/pokemon/large/447.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/447.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 447,
+        "evolution_chain_id": 232
+      },
+      "description_de": "Riolu ist voller Energie und besitzt so viel Ausdauer, dass es die ganze Nacht laufen kann. Mit ihm spazieren zu gehen, kann deshalb ganz schön anstrengend sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 203,
+          "name": {
+            "de": "Ausdauer",
+            "ja": "こらえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 8,
+          "move_id": 232,
+          "name": {
+            "de": "Metallklaue",
+            "ja": "メタルクロー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 50,
+          "pp": 35
+        },
+        {
+          "level": 12,
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 249,
+          "name": {
+            "de": "Zertrümmerer",
+            "ja": "いわくだき"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 410,
+          "name": {
+            "de": "Vakuumwelle",
+            "ja": "しんくうは"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 28,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 32,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 395,
+          "name": {
+            "de": "Kraftwelle",
+            "ja": "はっけい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 48,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 52,
+          "move_id": 515,
+          "name": {
+            "de": "Wagemut",
+            "ja": "いのちがけ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Lucario",
+      "species": "Lucario",
+      "national_dex_number": 448,
+      "types": [
+        "Fighting",
+        "Steel"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 164
+        },
+        {
+          "dex": "Kitakami",
+          "number": 65
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Lucario",
+        "ja": "ルカリオ",
+        "en": "Lucario"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 448,
+        "filename": "448.png",
+        "path": "assets/pokemon/large/448.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/448.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 448,
+        "evolution_chain_id": 232
+      },
+      "description_de": "Lucario kontrolliert die sogenannten Auren – Wellen mit so gewaltiger Kraft, dass sie riesige Felsen zerschmettern können. Mit ihnen überwältigt es auch seine Beute.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 232,
+          "name": {
+            "de": "Metallklaue",
+            "ja": "メタルクロー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 50,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 249,
+          "name": {
+            "de": "Zertrümmerer",
+            "ja": "いわくだき"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 410,
+          "name": {
+            "de": "Vakuumwelle",
+            "ja": "しんくうは"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 515,
+          "name": {
+            "de": "Wagemut",
+            "ja": "いのちがけ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 791,
+          "name": {
+            "de": "Lebenstropfen",
+            "ja": "いのちのしずく"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 395,
+          "name": {
+            "de": "Kraftwelle",
+            "ja": "はっけい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 347,
+          "name": {
+            "de": "Gedankengut",
+            "ja": "めいそう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 319,
+          "name": {
+            "de": "Metallsound",
+            "ja": "きんぞくおん"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 32,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 198,
+          "name": {
+            "de": "Knochenhatz",
+            "ja": "ボーンラッシュ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 25,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 505,
+          "name": {
+            "de": "Heilwoge",
+            "ja": "いやしのはどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 309,
+          "name": {
+            "de": "Sternenhieb",
+            "ja": "コメットパンチ"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 90,

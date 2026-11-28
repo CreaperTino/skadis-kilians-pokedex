@@ -1,0 +1,1000 @@
+      "image": {
+        "national_dex_number": 467,
+        "filename": "467.png",
+        "path": "assets/pokemon/large/467.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/467.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 467,
+        "evolution_chain_id": 61
+      },
+      "description_de": "Wenn Magbrant tief einatmet, lodert das Feuer in seinem Bauch stärker auf. Dabei kann es eine Temperatur von über 2.000 Grad Celsius erreichen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 123,
+          "name": {
+            "de": "Smog",
+            "ja": "スモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 172,
+          "name": {
+            "de": "Flammenrad",
+            "ja": "かえんぐるま"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 7,
+          "name": {
+            "de": "Feuerschlag",
+            "ja": "ほのおのパンチ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 67,
+          "name": {
+            "de": "Fußkick",
+            "ja": "けたぐり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "ja": "かえんほうしゃ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 58,
+          "move_id": 126,
+          "name": {
+            "de": "Feuersturm",
+            "ja": "だいもんじ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 64,
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Yanmega",
+      "species": "Yanmega",
+      "national_dex_number": 469,
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 4
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Yanmega",
+        "ja": "メガヤンマ",
+        "en": "Yanmega"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 469,
+        "filename": "469.png",
+        "path": "assets/pokemon/large/469.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/469.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 469,
+        "evolution_chain_id": 95
+      },
+      "description_de": "Yanmega greift am liebsten an, indem es im schnellen Vorbeiflug in den Kopf seiner Gegner beißt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 405,
+          "name": {
+            "de": "Käfergebrumm",
+            "ja": "むしのさざめき"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 14,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 17,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 22,
+          "move_id": 48,
+          "name": {
+            "de": "Superschall",
+            "ja": "ちょうおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 38,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 43,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 49,
+          "move_id": 369,
+          "name": {
+            "de": "Kehrtwende",
+            "ja": "とんぼがえり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 70,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Leafeon",
+      "species": "Leafeon",
+      "national_dex_number": 470,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 185
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Folipurba",
+        "ja": "リーフィア",
+        "en": "Leafeon"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 470,
+        "filename": "470.png",
+        "path": "assets/pokemon/large/470.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/470.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 470,
+        "evolution_chain_id": 67
+      },
+      "description_de": "In Galar schätzt man besonders den unverwechselbaren Duft, der von Folipurbas Blättern ausgeht. Aus diesem Aroma wird sogar ein beliebtes Parfüm hergestellt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 226,
+          "name": {
+            "de": "Stafette",
+            "ja": "バトンタッチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 10,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 15,
+          "move_id": 608,
+          "name": {
+            "de": "Kulleraugen",
+            "ja": "つぶらなひとみ"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 345,
+          "name": {
+            "de": "Zauberblatt",
+            "ja": "マジカルリーフ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 35,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 50,
+          "move_id": 348,
+          "name": {
+            "de": "Laubklinge",
+            "ja": "リーフブレード"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 55,
+          "move_id": 387,
+          "name": {
+            "de": "Zuflucht",
+            "ja": "とっておき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Glaceon",
+      "species": "Glaceon",
+      "national_dex_number": 471,
+      "types": [
+        "Ice",
+        "Ice"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 186
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Glaziola",
+        "ja": "グレイシア",
+        "en": "Glaceon"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 471,
+        "filename": "471.png",
+        "path": "assets/pokemon/large/471.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/471.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 471,
+        "evolution_chain_id": 67
+      },
+      "description_de": "Wer von dem wunderschönen Schneefall fasziniert ist, den Glaziola erzeugt, kann schneller gefrieren, als er merkt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 226,
+          "name": {
+            "de": "Stafette",
+            "ja": "バトンタッチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,

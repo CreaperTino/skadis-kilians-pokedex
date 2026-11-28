@@ -1,0 +1,1000 @@
+          "number": 143
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Driftlon",
+        "ja": "フワンテ",
+        "en": "Drifloon"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 425,
+        "filename": "425.png",
+        "path": "assets/pokemon/large/425.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/425.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 425,
+        "evolution_chain_id": 219
+      },
+      "description_de": "Vielleicht weil es Gesellschaft sucht, nähert sich Driftlon gern Kindern. Spielen diese jedoch zu wild mit ihm, läuft es oft schnell wieder davon.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 107,
+          "name": {
+            "de": "Komprimator",
+            "ja": "ちいさくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 4,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 8,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 506,
+          "name": {
+            "de": "Bürde",
+            "ja": "たたりめ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 247,
+          "name": {
+            "de": "Spukball",
+            "ja": "シャドーボール"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 254,
+          "name": {
+            "de": "Horter",
+            "ja": "たくわえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 255,
+          "name": {
+            "de": "Entfessler",
+            "ja": "はきだす"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 256,
+          "name": {
+            "de": "Verzehrer",
+            "ja": "のみこむ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 194,
+          "name": {
+            "de": "Abgangsbund",
+            "ja": "みちづれ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 226,
+          "name": {
+            "de": "Stafette",
+            "ja": "バトンタッチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 40,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Drifblim",
+      "species": "Drifblim",
+      "national_dex_number": 426,
+      "types": [
+        "Ghost",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 144
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Drifzepeli",
+        "ja": "フワライド",
+        "en": "Drifblim"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 426,
+        "filename": "426.png",
+        "path": "assets/pokemon/large/426.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/426.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 426,
+        "evolution_chain_id": 219
+      },
+      "description_de": "Manche sagen, Drifzepeli bestehe aus Seelen, die voller Reue sind und lautlos durch die Abenddämmerung schweben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 107,
+          "name": {
+            "de": "Komprimator",
+            "ja": "ちいさくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 668,
+          "name": {
+            "de": "Kraftabsorber",
+            "ja": "ちからをすいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 506,
+          "name": {
+            "de": "Bürde",
+            "ja": "たたりめ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 247,
+          "name": {
+            "de": "Spukball",
+            "ja": "シャドーボール"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 254,
+          "name": {
+            "de": "Horter",
+            "ja": "たくわえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 255,
+          "name": {
+            "de": "Entfessler",
+            "ja": "はきだす"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 256,
+          "name": {
+            "de": "Verzehrer",
+            "ja": "のみこむ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 31,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 194,
+          "name": {
+            "de": "Abgangsbund",
+            "ja": "みちづれ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 42,
+          "move_id": 226,
+          "name": {
+            "de": "Stafette",
+            "ja": "バトンタッチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 48,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 54,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Mismagius",
+      "species": "Mismagius",
+      "national_dex_number": 429,
+      "types": [
+        "Ghost",
+        "Ghost"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 115
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Traunmagil",
+        "ja": "ムウマージ",
+        "en": "Mismagius"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 429,
+        "filename": "429.png",
+        "path": "assets/pokemon/large/429.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/429.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 429,
+        "evolution_chain_id": 98
+      },
+      "description_de": "Traunmagil ist für seinen Zorn und die Flüche gefürchtet, die es verbreitet. Manchmal wirkt es jedoch auch Zauber, die Menschen helfen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 180,
+          "name": {
+            "de": "Groll",
+            "ja": "うらみ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 345,
+          "name": {
+            "de": "Zauberblatt",
+            "ja": "マジカルリーフ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 566,
+          "name": {
+            "de": "Phantomkraft",
+            "ja": "ゴーストダイブ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 595,
+          "name": {
+            "de": "Magieflamme",
+            "ja": "マジカルフレイム"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Honchkrow",
+      "species": "Honchkrow",
+      "national_dex_number": 430,
+      "types": [
+        "Dark",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 233
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kramshef",
+        "ja": "ドンカラス",
+        "en": "Honchkrow"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 430,
+        "filename": "430.png",
+        "path": "assets/pokemon/large/430.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/430.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 430,
+        "evolution_chain_id": 97
+      },
+      "description_de": "Kramshef verzeiht seinen Untergebenen weder Fehler noch Verrat. Nur so kann es die Ordnung innerhalb seines Schwarms aufrechterhalten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 511,
+          "name": {
+            "de": "Verzögerung",
+            "ja": "さきおくり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 25,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 35,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 45,
+          "move_id": 492,
+          "name": {
+            "de": "Schmarotzer",
+            "ja": "イカサマ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 95,
+          "pp": 15
+        },
+        {
+          "level": 55,
+          "move_id": 399,
+          "name": {
+            "de": "Finsteraura",
+            "ja": "あくのはどう"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 65,
+          "move_id": 894,
+          "name": {
+            "de": "Vendetta",
+            "ja": "ほうふく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 1,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Chingling",
+      "species": "Chingling",
+      "national_dex_number": 433,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 142
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Klingplim",
+        "ja": "リーシャン",
+        "en": "Chingling"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 433,
+        "filename": "433.png",
+        "path": "assets/pokemon/large/433.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/433.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 433,
+        "evolution_chain_id": 184
+      },
+      "description_de": "Bei jedem Hüpfer erzeugt Klingplim einen hellen Klingelton. Mit seinen schrillen Rufen kann es Gegner sogar betäuben.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 35,
+          "name": {
+            "de": "Wickel",
+            "ja": "まきつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 15,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 7,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 10,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 13,
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 387,
+          "name": {
+            "de": "Zuflucht",
+            "ja": "とっておき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 5
+        },
+        {
+          "level": 19,
+          "move_id": 494,
+          "name": {
+            "de": "Zwango",
+            "ja": "なかまづくり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Stunky",
+      "species": "Stunky",
+      "national_dex_number": 434,
+      "types": [
+        "Poison",
+        "Dark"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 226
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Skunkapuh",
+        "ja": "スカンプー",
+        "en": "Stunky"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 434,
+        "filename": "434.png",
+        "path": "assets/pokemon/large/434.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/434.png",
