@@ -1,0 +1,1000 @@
+        {
+          "level": 20,
+          "move_id": 50,
+          "name": {
+            "de": "Aussetzer",
+            "ja": "かなしばり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "ja": "アクアテール"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 41,
+          "move_id": 706,
+          "name": {
+            "de": "Psychobeißer",
+            "ja": "サイコファング"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 834,
+          "name": {
+            "de": "Wellentackle",
+            "ja": "ウェーブタックル"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Jangmo-o",
+      "species": "Jangmo-o",
+      "national_dex_number": 782,
+      "types": [
+        "Dragon",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 131
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Miniras",
+        "ja": "ジャラコ",
+        "en": "Jangmo-o"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 782,
+        "filename": "782.png",
+        "path": "assets/pokemon/large/782.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/782.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 782,
+        "evolution_chain_id": 408
+      },
+      "description_de": "Miniras trainiert das Kämpfen, indem es seine Kopfschuppen gegen die seiner Artgenossen schlägt. Diese Duelle stärken sowohl seine Fähigkeiten als auch seinen Kampfgeist.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 4,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 8,
+          "move_id": 525,
+          "name": {
+            "de": "Drachenrute",
+            "ja": "ドラゴンテール"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 28,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 568,
+          "name": {
+            "de": "Kampfgebrüll",
+            "ja": "おたけび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 40,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 200,
+          "name": {
+            "de": "Wutanfall",
+            "ja": "げきりん"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hakamo-o",
+      "species": "Hakamo-o",
+      "national_dex_number": 783,
+      "types": [
+        "Dragon",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 132
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mediras",
+        "ja": "ジャランゴ",
+        "en": "Hakamo-o"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 783,
+        "filename": "783.png",
+        "path": "assets/pokemon/large/783.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/783.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 783,
+        "evolution_chain_id": 408
+      },
+      "description_de": "Die vernarbten Stellen ohne Schuppen gelten als Zeichen seiner Stärke. Mediras zeigt sie stolz Gegnern, die es besiegt hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 525,
+          "name": {
+            "de": "Drachenrute",
+            "ja": "ドラゴンテール"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 28,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 38,
+          "move_id": 568,
+          "name": {
+            "de": "Kampfgebrüll",
+            "ja": "おたけび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 44,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 50,
+          "move_id": 200,
+          "name": {
+            "de": "Wutanfall",
+            "ja": "げきりん"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 56,
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Kommo-o",
+      "species": "Kommo-o",
+      "national_dex_number": 784,
+      "types": [
+        "Dragon",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 133
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Grandiras",
+        "ja": "ジャラランガ",
+        "en": "Kommo-o"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet Kitakami erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 784,
+        "filename": "784.png",
+        "path": "assets/pokemon/large/784.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/784.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 784,
+        "evolution_chain_id": 408
+      },
+      "description_de": "Grandiras lässt seine Schwanzschuppen klappern, um Gegner einzuschüchtern. Es kämpft nur gegen diejenigen, die diesem Eindruck standhalten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 525,
+          "name": {
+            "de": "Drachenrute",
+            "ja": "ドラゴンテール"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 28,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 38,
+          "move_id": 568,
+          "name": {
+            "de": "Kampfgebrüll",
+            "ja": "おたけび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 44,
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 52,
+          "move_id": 200,
+          "name": {
+            "de": "Wutanfall",
+            "ja": "げきりん"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 60,
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 68,
+          "move_id": 775,
+          "name": {
+            "de": "Seelentanz",
+            "ja": "ソウルビート"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 76,
+          "move_id": 586,
+          "name": {
+            "de": "Überschallknall",
+            "ja": "ばくおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Cosmog",
+      "species": "Cosmog",
+      "national_dex_number": 789,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Cosmog",
+        "ja": "コスモッグ",
+        "en": "Cosmog"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 789,
+        "filename": "789.png",
+        "path": "assets/pokemon/large/789.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/789.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 789,
+        "evolution_chain_id": 413
+      },
+      "description_de": "Cosmogs hilfloser Körper besteht aus Gas und kann schon von einer leichten Brise davongetragen werden. Das scheint es jedoch überhaupt nicht zu stören.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 100,
+          "name": {
+            "de": "Teleport",
+            "ja": "テレポート"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 150,
+          "name": {
+            "de": "Platscher",
+            "ja": "はねる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        }
+      ]
+    },
+    {
+      "entry_name": "Cosmoem",
+      "species": "Cosmoem",
+      "national_dex_number": 790,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Cosmovum",
+        "ja": "コスモウム",
+        "en": "Cosmoem"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 790,
+        "filename": "790.png",
+        "path": "assets/pokemon/large/790.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/790.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 790,
+        "evolution_chain_id": 413
+      },
+      "description_de": "Ein König, der vor langer Zeit über Alola herrschte, nannte Cosmovum den „Kokon der Sterne“ und ließ zu seiner Verehrung einen Altar errichten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 100,
+          "name": {
+            "de": "Teleport",
+            "ja": "テレポート"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Solgaleo",
+      "species": "Solgaleo",
+      "national_dex_number": 791,
+      "types": [
+        "Psychic",
+        "Steel"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Solgaleo",
+        "ja": "ソルガレオ",
+        "en": "Solgaleo"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC Indigo-Disk über die Snackworth-Legenden-Begegnungen erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 791,
+        "filename": "791.png",
+        "path": "assets/pokemon/large/791.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/791.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 791,
+        "evolution_chain_id": 413
+      },
+      "description_de": "Wenn Solgaleo ein Ultrapforte öffnet, gelangen manchmal Energie und Lebewesen aus anderen Welten in diese Welt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 100,
+          "name": {
+            "de": "Teleport",
+            "ja": "テレポート"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 232,
+          "name": {
+            "de": "Metallklaue",
+            "ja": "メタルクロー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 50,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 322,
+          "name": {
+            "de": "Kosmik-Kraft",
+            "ja": "コスモパワー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 568,
+          "name": {
+            "de": "Kampfgebrüll",

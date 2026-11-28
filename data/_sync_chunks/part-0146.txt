@@ -1,0 +1,1000 @@
+          "name": {
+            "de": "Ladestrahl",
+            "ja": "チャージビーム"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 8,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 427,
+          "name": {
+            "de": "Psychoklinge",
+            "ja": "サイコカッター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 500,
+          "name": {
+            "de": "Kraftvorrat",
+            "ja": "アシストパワー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 20,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 350,
+          "name": {
+            "de": "Felswurf",
+            "ja": "ロックブラスト"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 25,
+          "pp": 10
+        },
+        {
+          "level": 56,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 64,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 72,
+          "move_id": 722,
+          "name": {
+            "de": "Photonen-Geysir",
+            "ja": "フォトンゲイザー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 80,
+          "move_id": 356,
+          "name": {
+            "de": "Erdanziehung",
+            "ja": "じゅうりょく"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 88,
+          "move_id": 711,
+          "name": {
+            "de": "Prisma-Laser",
+            "ja": "プリズムレーザー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 160,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Magearna",
+      "species": "Magearna",
+      "national_dex_number": 801,
+      "types": [
+        "Steel",
+        "Fairy"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Magearna",
+        "ja": "マギアナ",
+        "en": "Magearna"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 801,
+        "filename": "801.png",
+        "path": "assets/pokemon/large/801.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/801.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 801,
+        "evolution_chain_id": 422
+      },
+      "description_de": "Magearna kann sein Bewusstsein mit dem anderer Lebewesen verbinden und dadurch ihre Gefühle verstehen. Deshalb eignet es sich gut dazu, sich um Menschen zu kümmern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 360,
+          "name": {
+            "de": "Gyroball",
+            "ja": "ジャイロボール"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 6,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 602,
+          "name": {
+            "de": "Magnetregler",
+            "ja": "じばそうさ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 62,
+          "name": {
+            "de": "Aurorastrahl",
+            "ja": "オーロラビーム"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 199,
+          "name": {
+            "de": "Zielschuss",
+            "ja": "ロックオン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 48,
+          "move_id": 508,
+          "name": {
+            "de": "Gangwechsel",
+            "ja": "ギアチェンジ"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 54,
+          "move_id": 271,
+          "name": {
+            "de": "Trickbetrug",
+            "ja": "トリック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 60,
+          "move_id": 442,
+          "name": {
+            "de": "Eisenschädel",
+            "ja": "アイアンヘッド"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 66,
+          "move_id": 396,
+          "name": {
+            "de": "Aurasphäre",
+            "ja": "はどうだん"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 72,
+          "move_id": 430,
+          "name": {
+            "de": "Lichtkanone",
+            "ja": "ラスターカノン"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 78,
+          "move_id": 220,
+          "name": {
+            "de": "Leidteiler",
+            "ja": "いたみわけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 84,
+          "move_id": 192,
+          "name": {
+            "de": "Blitzkanone",
+            "ja": "でんじほう"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 90,
+          "move_id": 705,
+          "name": {
+            "de": "Kanonenbouquet",
+            "ja": "フルールカノン"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 130,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Grookey",
+      "species": "Grookey",
+      "national_dex_number": 810,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 227
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Chimpep",
+        "ja": "サルノリ",
+        "en": "Grookey"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 810,
+        "filename": "810.png",
+        "path": "assets/pokemon/large/810.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/810.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 810,
+        "evolution_chain_id": 430
+      },
+      "description_de": "Wenn Chimpep mit seinem besonderen Stock einen Rhythmus schlägt, übertragen die entstehenden Schallwellen belebende Energie auf Pflanzen und Blumen in der Umgebung.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 6,
+          "move_id": 785,
+          "name": {
+            "de": "Zweigstoß",
+            "ja": "えだづき"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 8,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "ja": "はっぱカッター"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 17,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 20,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Thwackey",
+      "species": "Thwackey",
+      "national_dex_number": 811,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 228
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Chimstix",
+        "ja": "バチンキー",
+        "en": "Thwackey"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 811,
+        "filename": "811.png",
+        "path": "assets/pokemon/large/811.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/811.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 811,
+        "evolution_chain_id": 430
+      },
+      "description_de": "Je schneller Chimstix mit seinen beiden Stöcken einen Rhythmus schlagen kann, desto mehr Anerkennung erhält es von seinen Artgenossen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 785,
+          "name": {
+            "de": "Zweigstoß",
+            "ja": "えだづき"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "ja": "はっぱカッター"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 19,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 24,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Rillaboom",
+      "species": "Rillaboom",
+      "national_dex_number": 812,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 229
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Gortrom",
+        "ja": "ゴリランダー",
+        "en": "Rillaboom"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 812,
+        "filename": "812.png",
+        "path": "assets/pokemon/large/812.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/812.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 812,
+        "evolution_chain_id": 430
+      },
+      "description_de": "Durch sein Trommeln nutzt Gortrom die Kraft seines besonderen Baumstumpfs. Dessen Wurzeln folgen im Kampf seinen Bewegungen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 458,
+          "name": {
+            "de": "Doppelschlag",
+            "ja": "ダブルアタック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 35,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 568,
+          "name": {
+            "de": "Kampfgebrüll",
+            "ja": "おたけび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 580,
+          "name": {
+            "de": "Grasfeld",
+            "ja": "グラスフィールド"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 785,
+          "name": {
+            "de": "Zweigstoß",
+            "ja": "えだづき"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 12,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "ja": "はっぱカッター"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 19,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 24,
+          "move_id": 282,
+          "name": {
+            "de": "Abschlag",
+            "ja": "はたきおとす"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 38,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {

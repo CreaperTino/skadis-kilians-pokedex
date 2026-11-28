@@ -1,0 +1,1000 @@
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 701,
+        "filename": "701.png",
+        "path": "assets/pokemon/large/701.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/701.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 701,
+        "evolution_chain_id": 359
+      },
+      "description_de": "Mit seinen wendigen und schnellen Bewegungen bringt Resladero seine Gegner zur Erschöpfung. Dann beendet es den Kampf mit einem besonders eindrucksvollen Angriff.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 4,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 8,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 12,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 227,
+          "name": {
+            "de": "Zugabe",
+            "ja": "アンコール"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 20,
+          "move_id": 297,
+          "name": {
+            "de": "Daunenreigen",
+            "ja": "フェザーダンス"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 280,
+          "name": {
+            "de": "Durchbruch",
+            "ja": "かわらわり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 340,
+          "name": {
+            "de": "Sprungfeder",
+            "ja": "とびはねる"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 85,
+          "pp": 5
+        },
+        {
+          "level": 32,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 355,
+          "name": {
+            "de": "Ruheort",
+            "ja": "はねやすめ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 560,
+          "name": {
+            "de": "Flying Press",
+            "ja": "フライングプレス"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 136,
+          "name": {
+            "de": "Turmkick",
+            "ja": "とびひざげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 130,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 143,
+          "name": {
+            "de": "Himmelsfeger",
+            "ja": "ゴッドバード"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 140,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Dedenne",
+      "species": "Dedenne",
+      "national_dex_number": 702,
+      "types": [
+        "Electric",
+        "Fairy"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 200
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Dedenne",
+        "ja": "デデンネ",
+        "en": "Dedenne"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 702,
+        "filename": "702.png",
+        "path": "assets/pokemon/large/702.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/702.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 702,
+        "evolution_chain_id": 360
+      },
+      "description_de": "Mit seinen Schnurrhaaren empfängt Dedenne elektrische Wellen, die andere Dedenne aussenden. So teilen diese Pokémon einander mit, wo sie Nahrung oder Strom finden können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 609,
+          "name": {
+            "de": "Wangenrubbler",
+            "ja": "ほっぺすりすり"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 20,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 10,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 20,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 570,
+          "name": {
+            "de": "Parabolladung",
+            "ja": "パラボラチャージ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 521,
+          "name": {
+            "de": "Voltwechsel",
+            "ja": "ボルトチェンジ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 156,
+          "name": {
+            "de": "Erholung",
+            "ja": "ねむる"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 35,
+          "move_id": 173,
+          "name": {
+            "de": "Schnarcher",
+            "ja": "いびき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 162,
+          "name": {
+            "de": "Superzahn",
+            "ja": "いかりのまえば"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 55,
+          "move_id": 494,
+          "name": {
+            "de": "Zwango",
+            "ja": "なかまづくり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 87,
+          "name": {
+            "de": "Donner",
+            "ja": "かみなり"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Carbink",
+      "species": "Carbink",
+      "national_dex_number": 703,
+      "types": [
+        "Rock",
+        "Fairy"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Kitakami",
+          "number": 167
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Rocara",
+        "ja": "メレシー",
+        "en": "Carbink"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Außerhalb der Regionaldex-Einträge im Grundspiel als Geschenk, Tausch oder regulärer Ingame-Erhalt verfügbar.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 703,
+        "filename": "703.png",
+        "path": "assets/pokemon/large/703.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/703.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 703,
+        "evolution_chain_id": 361
+      },
+      "description_de": "Wird Rocara angegriffen, wehrt es alle Gegner mit starken Energiestrahlen ab, die es aus den Edelsteinen in seinem Körper schießt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 5,
+          "move_id": 470,
+          "name": {
+            "de": "Schutzteiler",
+            "ja": "ガードシェア"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 10,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 15,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 25,
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 35,
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 285,
+          "name": {
+            "de": "Fähigkeitstausch",
+            "ja": "スキルスワップ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 50,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 55,
+          "move_id": 585,
+          "name": {
+            "de": "Mondgewalt",
+            "ja": "ムーンフォース"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 95,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Goomy",
+      "species": "Goomy",
+      "national_dex_number": 704,
+      "types": [
+        "Dragon",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 172
+        },
+        {
+          "dex": "Kitakami",
+          "number": 178
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Viscora",
+        "ja": "ヌメラ",
+        "en": "Goomy"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 704,
+        "filename": "704.png",
+        "path": "assets/pokemon/large/704.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/704.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 704,
+        "evolution_chain_id": 362
+      },
+      "description_de": "Da Viscoras Körper größtenteils aus Wasser besteht, trocknet es bei sehr trockenem Wetter aus. Es gilt als das schwächste aller Drachen-Pokémon.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 5,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 10,
+          "move_id": 225,
+          "name": {
+            "de": "Feuerodem",
+            "ja": "りゅうのいぶき"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 25,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 35,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 174,
+          "name": {
+            "de": "Fluch",
+            "ja": "のろい"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 34,
+          "name": {
+            "de": "Bodyslam",
+            "ja": "のしかかり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 85,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 330,
+          "name": {
+            "de": "Lehmbrühe",
+            "ja": "だくりゅう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hisuian Sliggoo",
+      "species": "Hisuian Sliggoo",
+      "national_dex_number": 705,
+      "types": [
+        "Steel",
+        "Dragon"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hisui Viscargot",
+        "ja": "ヌメイル（ヒスイのすがた）",
+        "en": "Hisuian Sliggoo"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Nur über Pokémon HOME übertragbar",
+        "details": "Kein regulärer Fangort in Karmesin/Purpur; Übertragung aus einem kompatiblen Spiel über Pokémon HOME erforderlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 705,
+        "filename": "705.png",
+        "path": "assets/pokemon/large/705.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/705.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 705,
+        "evolution_chain_id": 362
+      },
+      "description_de": "Viscargot ist zwar nicht besonders stark, doch sein Körper ist mit einem ätzenden Schleim bedeckt, der alles zersetzen kann. Deshalb halten sich Fressfeinde von ihm fern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 151,
+          "name": {
+            "de": "Säurepanzer",
+            "ja": "とける"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,

@@ -1,0 +1,1000 @@
+          "pp": 35
+        },
+        {
+          "level": 3,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 8,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 10,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 17,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 22,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 24,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 31,
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 322,
+          "name": {
+            "de": "Kosmik-Kraft",
+            "ja": "コスモパワー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 38,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 43,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 504,
+          "name": {
+            "de": "Hausbruch",
+            "ja": "からをやぶる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Minior (Core)",
+      "species": "Minior (Core)",
+      "national_dex_number": 774,
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Meteno",
+        "ja": "メテノ",
+        "en": "Minior"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Minior im DLC-Gebiet Blaubeer-Akademie erhältlich; Kernform entsteht im Kampf.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
+      },
+      "image": {
+        "national_dex_number": 774,
+        "filename": "774.png",
+        "path": "assets/pokemon/large/774.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/774.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 774,
+        "evolution_chain_id": 400
+      },
+      "description_de": "Meteno lebt in der Ozonschicht und wird dort zur Beute stärkerer Pokémon. Bei einem Fluchtversuch stürzt es schließlich auf die Erde.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 3,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 8,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 10,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 17,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 22,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 24,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 31,
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 36,
+          "move_id": 322,
+          "name": {
+            "de": "Kosmik-Kraft",
+            "ja": "コスモパワー"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 38,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 43,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 504,
+          "name": {
+            "de": "Hausbruch",
+            "ja": "からをやぶる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Komala",
+      "species": "Komala",
+      "national_dex_number": 775,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 315
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Koalelu",
+        "ja": "ネッコアラ",
+        "en": "Komala"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 775,
+        "filename": "775.png",
+        "path": "assets/pokemon/large/775.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/775.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 775,
+        "evolution_chain_id": 401
+      },
+      "description_de": "Koalelu schläft von dem Moment an, in dem es geboren wird. Fällt es in einen besonders tiefen Schlaf, bewegt es sich überhaupt nicht mehr.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 6,
+          "move_id": 254,
+          "name": {
+            "de": "Horter",
+            "ja": "たくわえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 6,
+          "move_id": 255,
+          "name": {
+            "de": "Entfessler",
+            "ja": "はきだす"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 6,
+          "move_id": 256,
+          "name": {
+            "de": "Verzehrer",
+            "ja": "のみこむ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 11,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "ja": "こうそくスピン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 26,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 31,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 244,
+          "name": {
+            "de": "Psycho-Plus",
+            "ja": "じこあんじ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 46,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Mimikyu",
+      "species": "Mimikyu",
+      "national_dex_number": 778,
+      "types": [
+        "Ghost",
+        "Fairy"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 239
+        },
+        {
+          "dex": "Kitakami",
+          "number": 189
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mimigma",
+        "ja": "ミミッキュ",
+        "en": "Mimikyu"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 778,
+        "filename": "778.png",
+        "path": "assets/pokemon/large/778.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/778.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 778,
+        "evolution_chain_id": 404
+      },
+      "description_de": "Mimigma trägt einen Fetzen Stoff, der wie ein Pikachu-Kostüm aussieht, damit es weniger furchterregend wirkt. Leider sieht es dadurch nur noch unheimlicher aus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 150,
+          "name": {
+            "de": "Platscher",
+            "ja": "はねる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 383,
+          "name": {
+            "de": "Imitator",
+            "ja": "まねっこ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 6,
+          "move_id": 425,
+          "name": {
+            "de": "Schattenstoß",
+            "ja": "かげうち"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 608,
+          "name": {
+            "de": "Kulleraugen",
+            "ja": "つぶらなひとみ"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 102,
+          "name": {
+            "de": "Mimikry",
+            "ja": "ものまね"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 42,
+          "move_id": 421,
+          "name": {
+            "de": "Dunkelklaue",
+            "ja": "シャドークロー"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 54,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 60,
+          "move_id": 220,
+          "name": {
+            "de": "Leidteiler",
+            "ja": "いたみわけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Bruxish",
+      "species": "Bruxish",
+      "national_dex_number": 779,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 335
+        },
+        {
+          "dex": "Blueberry",
+          "number": 55
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Knirfish",
+        "ja": "ハギギシリ",
+        "en": "Bruxish"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 779,
+        "filename": "779.png",
+        "path": "assets/pokemon/large/779.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/779.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 779,
+        "evolution_chain_id": 405
+      },
+      "description_de": "Knirfish gräbt sich in den Sand ein und strahlt mit dem Fortsatz auf seinem Kopf Psycho-Kräfte aus. So beobachtet es seine Umgebung und wartet auf Beute.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 4,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 9,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 17,
+          "move_id": 453,
+          "name": {
+            "de": "Wasserdüse",
+            "ja": "アクアジェット"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 20
+        },

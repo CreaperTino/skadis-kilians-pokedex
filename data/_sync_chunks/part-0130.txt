@@ -1,0 +1,1000 @@
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 24,
+          "move_id": 423,
+          "name": {
+            "de": "Eiszahn",
+            "ja": "こおりのキバ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 27,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 105,
+          "name": {
+            "de": "Genesung",
+            "ja": "じこさいせい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 33,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 41,
+          "move_id": 59,
+          "name": {
+            "de": "Blizzard",
+            "ja": "ふぶき"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 46,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 51,
+          "move_id": 556,
+          "name": {
+            "de": "Eiszapfhagel",
+            "ja": "つららおとし"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 85,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hisuian Avalugg",
+      "species": "Hisuian Avalugg",
+      "national_dex_number": 713,
+      "types": [
+        "Ice",
+        "Rock"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hisui Arktilas",
+        "ja": "クレベース（ヒスイのすがた）",
+        "en": "Hisuian Avalugg"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Event-exklusiv",
+        "details": "Die betreffende Art/Form ist in Karmesin/Purpur nur über ein zeitlich begrenztes Event bzw. eine Event-Verteilung erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 713,
+        "filename": "713.png",
+        "path": "assets/pokemon/large/713.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/713.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 713,
+        "evolution_chain_id": 366
+      },
+      "description_de": "In den kalten Regionen nahe den Polen schwimmt Arktilas zwischen Eisbergen. Dabei tragen manche Exemplare ganze Gruppen von Arktip auf ihrem Rücken.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 181,
+          "name": {
+            "de": "Pulverschnee",
+            "ja": "こなゆき"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "ja": "こうそくスピン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 9,
+          "move_id": 174,
+          "name": {
+            "de": "Fluch",
+            "ja": "のろい"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 196,
+          "name": {
+            "de": "Eissturm",
+            "ja": "こごえるかぜ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 55,
+          "pp": 15
+        },
+        {
+          "level": 15,
+          "move_id": 182,
+          "name": {
+            "de": "Schutzschild",
+            "ja": "まもる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 18,
+          "move_id": 419,
+          "name": {
+            "de": "Lawine",
+            "ja": "ゆきなだれ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 24,
+          "move_id": 423,
+          "name": {
+            "de": "Eiszahn",
+            "ja": "こおりのキバ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 27,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 105,
+          "name": {
+            "de": "Genesung",
+            "ja": "じこさいせい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 33,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 41,
+          "move_id": 59,
+          "name": {
+            "de": "Blizzard",
+            "ja": "ふぶき"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 46,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 51,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 61,
+          "move_id": 836,
+          "name": {
+            "de": "Frostfallwind",
+            "ja": "ひょうざんおろし"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 100,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Noibat",
+      "species": "Noibat",
+      "national_dex_number": 714,
+      "types": [
+        "Flying",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 303
+        },
+        {
+          "dex": "Kitakami",
+          "number": 88
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "eF-eM",
+        "ja": "オンバット",
+        "en": "Noibat"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 714,
+        "filename": "714.png",
+        "path": "assets/pokemon/large/714.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/714.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 714,
+        "evolution_chain_id": 367
+      },
+      "description_de": "Nach Einbruch der Dunkelheit verlassen eF-eM die Höhlen, in denen sie tagsüber schlafen. Mit ihren Ultraschallwellen machen sie sich auf die Suche nach reifen Früchten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 4,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 8,
+          "move_id": 48,
+          "name": {
+            "de": "Superschall",
+            "ja": "ちょうおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 20,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 24,
+          "move_id": 314,
+          "name": {
+            "de": "Windschnitt",
+            "ja": "エアカッター"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 28,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 32,
+          "move_id": 162,
+          "name": {
+            "de": "Superzahn",
+            "ja": "いかりのまえば"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 44,
+          "move_id": 355,
+          "name": {
+            "de": "Ruheort",
+            "ja": "はねやすめ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 49,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 52,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Noivern",
+      "species": "Noivern",
+      "national_dex_number": 715,
+      "types": [
+        "Flying",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 304
+        },
+        {
+          "dex": "Kitakami",
+          "number": 89
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "UHaFnir",
+        "ja": "オンバーン",
+        "en": "Noivern"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 715,
+        "filename": "715.png",
+        "path": "assets/pokemon/large/715.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/715.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 715,
+        "evolution_chain_id": 367
+      },
+      "description_de": "UHaFnir ist aggressiv und grausam. Gegner, die sich im Dunkeln nicht wehren können, quält es ohne jede Gnade.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 48,
+          "name": {
+            "de": "Superschall",
+            "ja": "ちょうおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 236,
+          "name": {
+            "de": "Mondschein",
+            "ja": "つきのひかり"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 12,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 17,
+          "name": {
+            "de": "Flügelschlag",
+            "ja": "つばさでうつ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 35
+        },
+        {
+          "level": 20,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 24,
+          "move_id": 314,
+          "name": {
+            "de": "Windschnitt",
+            "ja": "エアカッター"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 28,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 32,
+          "move_id": 162,
+          "name": {
+            "de": "Superzahn",
+            "ja": "いかりのまえば"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 44,
+          "move_id": 355,
+          "name": {
+            "de": "Ruheort",
+            "ja": "はねやすめ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 51,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 56,
+          "move_id": 542,
+          "name": {
+            "de": "Orkan",
+            "ja": "ぼうふう"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 110,
+          "pp": 10
+        },
+        {
+          "level": 62,
+          "move_id": 586,
+          "name": {
+            "de": "Überschallknall",
+            "ja": "ばくおんぱ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 140,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Diancie",
+      "species": "Diancie",
+      "national_dex_number": 719,
+      "types": [
+        "Rock",
+        "Fairy"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Diancie",
+        "ja": "ディアンシー",
+        "en": "Diancie"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Event-exklusiv",
+        "details": "Die betreffende Art/Form ist in Karmesin/Purpur nur über ein zeitlich begrenztes Event bzw. eine Event-Verteilung erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 719,
+        "filename": "719.png",
+        "path": "assets/pokemon/large/719.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/719.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 719,
+        "evolution_chain_id": 371
+      },
+      "description_de": "Diancie entstand durch eine plötzliche Verwandlung von Rocara. Sein rosa schimmernder Körper soll der schönste Anblick auf der ganzen Welt sein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 591,
+          "name": {
+            "de": "Diamantsturm",
+            "ja": "ダイヤストーム"
