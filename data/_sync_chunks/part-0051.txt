@@ -1,0 +1,1000 @@
+          "move_id": 108,
+          "name": {
+            "de": "Rauchwolke",
+            "ja": "えんまく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 6,
+          "move_id": 172,
+          "name": {
+            "de": "Flammenrad",
+            "ja": "かえんぐるま"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 18,
+          "move_id": 347,
+          "name": {
+            "de": "Gedankengut",
+            "ja": "めいそう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 46,
+          "name": {
+            "de": "Brüller",
+            "ja": "ほえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 424,
+          "name": {
+            "de": "Feuerzahn",
+            "ja": "ほのおのキバ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 54,
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 66,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 72,
+          "move_id": 126,
+          "name": {
+            "de": "Feuersturm",
+            "ja": "だいもんじ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 78,
+          "move_id": 284,
+          "name": {
+            "de": "Eruption",
+            "ja": "ふんか"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Suicune",
+      "species": "Suicune",
+      "national_dex_number": 245,
+      "types": [
+        "Water",
+        "Water"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Suicune",
+        "ja": "スイクン",
+        "en": "Suicune"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC Indigo-Disk über die Snackworth-Legenden-Begegnungen erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 245,
+        "filename": "245.png",
+        "path": "assets/pokemon/large/245.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/245.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 245,
+        "evolution_chain_id": 125
+      },
+      "description_de": "Suicune verkörpert die Reinheit einer klaren Quelle. Anmutig durchstreift es das Land und besitzt die Fähigkeit, verschmutztes Wasser zu reinigen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 54,
+          "name": {
+            "de": "Weißnebel",
+            "ja": "しろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 6,
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 18,
+          "move_id": 347,
+          "name": {
+            "de": "Gedankengut",
+            "ja": "めいそう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 46,
+          "name": {
+            "de": "Brüller",
+            "ja": "ほえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 423,
+          "name": {
+            "de": "Eiszahn",
+            "ja": "こおりのキバ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 366,
+          "name": {
+            "de": "Rückenwind",
+            "ja": "おいかぜ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 42,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 54,
+          "move_id": 57,
+          "name": {
+            "de": "Surfer",
+            "ja": "なみのり"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 60,
+          "move_id": 243,
+          "name": {
+            "de": "Spiegelcape",
+            "ja": "ミラーコート"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 66,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 72,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 78,
+          "move_id": 59,
+          "name": {
+            "de": "Blizzard",
+            "ja": "ふぶき"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 110,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Larvitar",
+      "species": "Larvitar",
+      "national_dex_number": 246,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 316
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Larvitar",
+        "ja": "ヨーギラス",
+        "en": "Larvitar"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 246,
+        "filename": "246.png",
+        "path": "assets/pokemon/large/246.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/246.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 246,
+        "evolution_chain_id": 126
+      },
+      "description_de": "Larvitar wird tief unter der Erde geboren. Nachdem es sich durch die umliegende Erde gefressen hat, kommt es an die Oberfläche und entwickelt sich zu einer Puppe.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 3,
+          "move_id": 88,
+          "name": {
+            "de": "Steinwurf",
+            "ja": "いわおとし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 6,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 9,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 18,
+          "move_id": 707,
+          "name": {
+            "de": "Fruststampfer",
+            "ja": "じだんだ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 24,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 27,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 31,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 33,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 39,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Pupitar",
+      "species": "Pupitar",
+      "national_dex_number": 247,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 317
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Pupitar",
+        "ja": "サナギラス",
+        "en": "Pupitar"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 247,
+        "filename": "247.png",
+        "path": "assets/pokemon/large/247.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/247.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 247,
+        "evolution_chain_id": 126
+      },
+      "description_de": "Selbst in seinem harten Panzer kann sich Pupitar frei bewegen. Es ist schnell und verfügt über eine enorme Zerstörungskraft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 88,
+          "name": {
+            "de": "Steinwurf",
+            "ja": "いわおとし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 9,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 12,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 15,
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 18,
+          "move_id": 707,
+          "name": {
+            "de": "Fruststampfer",
+            "ja": "じだんだ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 24,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 27,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 37,
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 42,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 47,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Tyranitar",
+      "species": "Tyranitar",
+      "national_dex_number": 248,
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 318
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Despotar",
+        "ja": "バンギラス",
+        "en": "Tyranitar"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 248,
+        "filename": "248.png",
+        "path": "assets/pokemon/large/248.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/248.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 248,
+        "evolution_chain_id": 126
+      },
+      "description_de": "Sein Körper ist so widerstandsfähig, dass ihm keine Attacke etwas anhaben kann. Deshalb fordert Despotar besonders gern starke Gegner heraus.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [

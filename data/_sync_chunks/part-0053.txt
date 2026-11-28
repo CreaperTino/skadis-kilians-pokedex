@@ -1,0 +1,1000 @@
+        {
+          "dex": "Blueberry",
+          "number": 183
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Reptain",
+        "ja": "ジュプトル",
+        "en": "Grovyle"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 253,
+        "filename": "253.png",
+        "path": "assets/pokemon/large/253.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/253.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 253,
+        "evolution_chain_id": 130
+      },
+      "description_de": "Die Blätter an Reptains Körper tarnen es hervorragend im Wald. Es ist ein geschickter Kletterer und bewegt sich mühelos durch die Bäume des Dschungels.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 670,
+          "name": {
+            "de": "Blattwerk",
+            "ja": "このは"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 9,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 348,
+          "name": {
+            "de": "Laubklinge",
+            "ja": "リーフブレード"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 45,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 50,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 55,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Sceptile",
+      "species": "Sceptile",
+      "national_dex_number": 254,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 184
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Gewaldro",
+        "ja": "ジュカイン",
+        "en": "Sceptile"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 254,
+        "filename": "254.png",
+        "path": "assets/pokemon/large/254.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/254.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 254,
+        "evolution_chain_id": 130
+      },
+      "description_de": "Die Blätter an Gewaldros Körper sind messerscharf. Es bewegt sich äußerst geschickt durch die Baumkronen und springt seine Gegner von oben oder hinten an.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 670,
+          "name": {
+            "de": "Blattwerk",
+            "ja": "このは"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 5,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 25,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 104,
+          "name": {
+            "de": "Doppelteam",
+            "ja": "かげぶんしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 42,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 49,
+          "move_id": 283,
+          "name": {
+            "de": "Notsituation",
+            "ja": "がむしゃら"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 56,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Torchic",
+      "species": "Torchic",
+      "national_dex_number": 255,
+      "types": [
+        "Fire",
+        "Fire"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 185
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Flemmli",
+        "ja": "アチャモ",
+        "en": "Torchic"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 255,
+        "filename": "255.png",
+        "path": "assets/pokemon/large/255.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/255.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 255,
+        "evolution_chain_id": 131
+      },
+      "description_de": "Flemmli folgt seinem Trainer mit tapsigen Schritten überallhin. Es speit Feuer mit einer Temperatur von über 1.000 Grad Celsius und kann sogar Feuerbälle erzeugen, die Gegner schwarz verkohlen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 3,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 6,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 488,
+          "name": {
+            "de": "Nitroladung",
+            "ja": "ニトロチャージ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 50,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 21,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 340,
+          "name": {
+            "de": "Sprungfeder",
+            "ja": "とびはねる"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 85,
+          "pp": 5
+        },
+        {
+          "level": 27,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 30,
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "ja": "かえんほうしゃ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 90,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 297,
+          "name": {
+            "de": "Daunenreigen",
+            "ja": "フェザーダンス"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 39,
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "ja": "フレアドライブ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Combusken",
+      "species": "Combusken",
+      "national_dex_number": 256,
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 186
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Jungglut",
+        "ja": "ワカシャモ",
+        "en": "Combusken"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 256,
+        "filename": "256.png",
+        "path": "assets/pokemon/large/256.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/256.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 256,
+        "evolution_chain_id": 131
+      },
+      "description_de": "Jungglut trainiert seine Beine, indem es durch Felder und über Berge läuft. Seine Beine vereinen Schnelligkeit und Kraft, sodass es innerhalb einer Sekunde zehn Tritte ausführen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 488,
+          "name": {
+            "de": "Nitroladung",
+            "ja": "ニトロチャージ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 50,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 332,
+          "name": {
+            "de": "Aero-Ass",
+            "ja": "つばめがえし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 340,
+          "name": {
+            "de": "Sprungfeder",
+            "ja": "とびはねる"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 85,
+          "pp": 5
+        },
+        {
+          "level": 35,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 40,
+          "move_id": 299,
+          "name": {
+            "de": "Feuerfeger",
+            "ja": "ブレイズキック"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 339,
+          "name": {
+            "de": "Protzer",
+            "ja": "ビルドアップ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 50,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 55,
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "ja": "フレアドライブ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 120,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Blaziken",
+      "species": "Blaziken",
+      "national_dex_number": 257,
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 187
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Lohgock",
+        "ja": "バシャーモ",
+        "en": "Blaziken"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 257,
+        "filename": "257.png",
+        "path": "assets/pokemon/large/257.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/257.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 257,
+        "evolution_chain_id": 131
+      },
+      "description_de": "Im Kampf stößt Lohgock intensive Flammen aus seinen Handgelenken aus und greift mutig an. Je stärker sein Gegner ist, desto heftiger lodern seine Flammen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"

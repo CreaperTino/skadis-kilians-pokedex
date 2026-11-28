@@ -1,0 +1,1000 @@
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 25,
+          "move_id": 54,
+          "name": {
+            "de": "Weißnebel",
+            "ja": "しろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 25,
+          "move_id": 114,
+          "name": {
+            "de": "Dunkelnebel",
+            "ja": "くろいきり"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 35,
+          "move_id": 226,
+          "name": {
+            "de": "Stafette",
+            "ja": "バトンタッチ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 38,
+          "move_id": 564,
+          "name": {
+            "de": "Klebenetz",
+            "ja": "ねばねばネット"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Masquerain",
+      "species": "Masquerain",
+      "national_dex_number": 284,
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 50
+        },
+        {
+          "dex": "Kitakami",
+          "number": 150
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Maskeregen",
+        "ja": "アメモース",
+        "en": "Masquerain"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 284,
+        "filename": "284.png",
+        "path": "assets/pokemon/large/284.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/284.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 284,
+        "evolution_chain_id": 141
+      },
+      "description_de": "Mit den augenähnlichen Mustern auf seinen Flügeln schüchtert Maskeregen Gegner ein. Schreckt es sie damit nicht ab, flieht es geschickt mit seinen vier Flügeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 18,
+          "name": {
+            "de": "Wirbelwind",
+            "ja": "ふきとばし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "ja": "あまいかおり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 487,
+          "name": {
+            "de": "Überflutung",
+            "ja": "みずびたし"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 17,
+          "move_id": 16,
+          "name": {
+            "de": "Windstoß",
+            "ja": "かぜおこし"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 22,
+          "move_id": 184,
+          "name": {
+            "de": "Grimasse",
+            "ja": "こわいかお"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 22,
+          "move_id": 314,
+          "name": {
+            "de": "Windschnitt",
+            "ja": "エアカッター"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 26,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 32,
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 38,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 44,
+          "move_id": 405,
+          "name": {
+            "de": "Käfergebrumm",
+            "ja": "むしのさざめき"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 483,
+          "name": {
+            "de": "Falterreigen",
+            "ja": "ちょうのまい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Shroomish",
+      "species": "Shroomish",
+      "national_dex_number": 285,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 106
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Knilz",
+        "ja": "キノココ",
+        "en": "Shroomish"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 285,
+        "filename": "285.png",
+        "path": "assets/pokemon/large/285.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/285.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 285,
+        "evolution_chain_id": 142
+      },
+      "description_de": "Knilz lebt in feuchter Erde tief im dunklen Wald. Oft verharrt es regungslos unter abgefallenem Laub. Es ernährt sich von Kompost aus verrotteten Blättern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 5,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 15,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 19,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "ja": "どくのこな"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 26,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 147,
+          "name": {
+            "de": "Pilzspore",
+            "ja": "キノコのほうし"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Breloom",
+      "species": "Breloom",
+      "national_dex_number": 286,
+      "types": [
+        "Grass",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 107
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kapilz",
+        "ja": "キノガッサ",
+        "en": "Breloom"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 286,
+        "filename": "286.png",
+        "path": "assets/pokemon/large/286.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/286.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 286,
+        "evolution_chain_id": 142
+      },
+      "description_de": "Kapilz nähert sich seinem Gegner mit flinken, federnden Schritten und schlägt dann mit seinen dehnbaren Armen zu. Seine Kampftechnik kann es sogar mit der von Boxern aufnehmen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "ja": "どくのこな"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 15,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 19,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 22,
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 28,
+          "move_id": 395,
+          "name": {
+            "de": "Kraftwelle",
+            "ja": "はっけい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 33,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 39,
+          "move_id": 280,
+          "name": {
+            "de": "Durchbruch",
+            "ja": "かわらわり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 50,
+          "move_id": 223,
+          "name": {
+            "de": "Wuchtschlag",
+            "ja": "ばくれつパンチ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 100,
+          "pp": 5
+        },
+        {
+          "level": 55,
+          "move_id": 264,
+          "name": {
+            "de": "Power-Punch",
+            "ja": "きあいパンチ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 150,
+          "pp": 20
+        }
+      ]
+    },
+    {
+      "entry_name": "Slakoth",
+      "species": "Slakoth",
+      "national_dex_number": 287,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 78
+        },
+        {
+          "dex": "Blueberry",
+          "number": 59
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Bummelz",
+        "ja": "ナマケロ",
+        "en": "Slakoth"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 287,
+        "filename": "287.png",
+        "path": "assets/pokemon/large/287.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/287.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 287,
+        "evolution_chain_id": 143
+      },
+      "description_de": "Bummelz liegt täglich mehr als 20 Stunden faul herum. Weil es sich so wenig bewegt, braucht es kaum Nahrung. Seine einzige Mahlzeit am Tag besteht aus gerade einmal drei Blättern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 6,
+          "move_id": 227,
+          "name": {
+            "de": "Zugabe",
+            "ja": "アンコール"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 9,
+          "move_id": 303,
+          "name": {
+            "de": "Tagedieb",
+            "ja": "なまける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 14,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 17,
+          "move_id": 133,
+          "name": {
+            "de": "Amnesie",
+            "ja": "ドわすれ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 25,
+          "move_id": 675,
+          "name": {
+            "de": "Neck Strike",
+            "ja": "じごくづき"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 30,
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 33,
+          "move_id": 175,
+          "name": {
+            "de": "Dreschflegel",
+            "ja": "じたばた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 38,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Vigoroth",
+      "species": "Vigoroth",
+      "national_dex_number": 288,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 79
+        },
+        {
+          "dex": "Blueberry",
+          "number": 60
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Muntier",
+        "ja": "ヤルキモノ",
+        "en": "Vigoroth"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 288,
+        "filename": "288.png",
+        "path": "assets/pokemon/large/288.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/288.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 288,

@@ -1,0 +1,1000 @@
+        "national_dex_number": 180,
+        "filename": "180.png",
+        "path": "assets/pokemon/large/180.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/180.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 180,
+        "evolution_chain_id": 89
+      },
+      "description_de": "An den Stellen, an denen keine Wolle wächst, ist seine Haut gummiartig und leitet keinen Strom. Dort kann man es gefahrlos berühren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 6,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 178,
+          "name": {
+            "de": "Baumwollsaat",
+            "ja": "わたほうし"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 34,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 38,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 43,
+          "move_id": 538,
+          "name": {
+            "de": "Watteschild",
+            "ja": "コットンガード"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 47,
+          "move_id": 605,
+          "name": {
+            "de": "Zauberschein",
+            "ja": "マジカルシャイン"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 56,
+          "move_id": 87,
+          "name": {
+            "de": "Donner",
+            "ja": "かみなり"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Ampharos",
+      "species": "Ampharos",
+      "national_dex_number": 181,
+      "types": [
+        "Electric",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 103
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Ampharos",
+        "ja": "デンリュウ",
+        "en": "Ampharos"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 181,
+        "filename": "181.png",
+        "path": "assets/pokemon/large/181.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/181.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 181,
+        "evolution_chain_id": 89
+      },
+      "description_de": "Das Licht an seinem Schweif ist sogar aus dem Weltraum sichtbar. Damit niemand seinen Aufenthaltsort erkennt, lässt es die Leuchte normalerweise ausgeschaltet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 7,
+          "name": {
+            "de": "Feuerschlag",
+            "ja": "ほのおのパンチ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 86,
+          "name": {
+            "de": "Donnerwelle",
+            "ja": "でんじは"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 192,
+          "name": {
+            "de": "Blitzkanone",
+            "ja": "でんじほう"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 602,
+          "name": {
+            "de": "Magnetregler",
+            "ja": "じばそうさ"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 178,
+          "name": {
+            "de": "Baumwollsaat",
+            "ja": "わたほうし"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 46,
+          "move_id": 538,
+          "name": {
+            "de": "Watteschild",
+            "ja": "コットンガード"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 51,
+          "move_id": 605,
+          "name": {
+            "de": "Zauberschein",
+            "ja": "マジカルシャイン"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 57,
+          "move_id": 113,
+          "name": {
+            "de": "Lichtschild",
+            "ja": "ひかりのかべ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 62,
+          "move_id": 87,
+          "name": {
+            "de": "Donner",
+            "ja": "かみなり"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 110,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Bellossom",
+      "species": "Bellossom",
+      "national_dex_number": 182,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 65
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Blubella",
+        "ja": "キレイハナ",
+        "en": "Bellossom"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 182,
+        "filename": "182.png",
+        "path": "assets/pokemon/large/182.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/182.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 182,
+        "evolution_chain_id": 18
+      },
+      "description_de": "Blubella kommt in tropischen Regionen häufig vor. Wenn es tanzt, reiben seine Blütenblätter aneinander und erzeugen ein angenehmes Klingeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 51,
+          "name": {
+            "de": "Säure",
+            "ja": "ようかいえき"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 77,
+          "name": {
+            "de": "Giftpuder",
+            "ja": "どくのこな"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 79,
+          "name": {
+            "de": "Schlafpuder",
+            "ja": "ねむりごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 80,
+          "name": {
+            "de": "Blättertanz",
+            "ja": "はなびらのまい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 92,
+          "name": {
+            "de": "Toxin",
+            "ja": "どくどく"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 230,
+          "name": {
+            "de": "Lockduft",
+            "ja": "あまいかおり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 236,
+          "name": {
+            "de": "Mondschein",
+            "ja": "つきのひかり"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 483,
+          "name": {
+            "de": "Falterreigen",
+            "ja": "ちょうのまい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 580,
+          "name": {
+            "de": "Grasfeld",
+            "ja": "グラスフィールド"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 585,
+          "name": {
+            "de": "Mondgewalt",
+            "ja": "ムーンフォース"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 95,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Marill",
+      "species": "Marill",
+      "national_dex_number": 183,
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 47
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Marill",
+        "ja": "マリル",
+        "en": "Marill"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 183,
+        "filename": "183.png",
+        "path": "assets/pokemon/large/183.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/183.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 183,
+        "evolution_chain_id": 90
+      },
+      "description_de": "Marill benutzt seinen runden Schweif als Schwimmhilfe. Die Kugel am Ende enthält Nährstoffe, die in Öl umgewandelt wurden.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 55,
+          "name": {
+            "de": "Aquaknarre",
+            "ja": "みずでっぽう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 6,
+          "move_id": 61,
+          "name": {
+            "de": "Blubbstrahl",
+            "ja": "バブルこうせん"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 204,
+          "name": {
+            "de": "Charme",
+            "ja": "あまえる"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 21,
+          "name": {
+            "de": "Slam",
+            "ja": "たたきつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 340,
+          "name": {
+            "de": "Sprungfeder",
+            "ja": "とびはねる"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 85,
+          "pp": 5
+        },
+        {
+          "level": 19,
+          "move_id": 401,
+          "name": {
+            "de": "Nassschweif",
+            "ja": "アクアテール"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 21,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 392,
+          "name": {
+            "de": "Wasserring",
+            "ja": "アクアリング"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 27,
+          "move_id": 240,
+          "name": {
+            "de": "Regentanz",
+            "ja": "あまごい"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 30,
+          "move_id": 56,
+          "name": {
+            "de": "Hydropumpe",
+            "ja": "ハイドロポンプ"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 110,
+          "pp": 5
+        },
+        {
+          "level": 33,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
