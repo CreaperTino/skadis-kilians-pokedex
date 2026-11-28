@@ -78,12 +78,12 @@ def summarize_conditions(conditions):
             summaries.append(desc)
     return summaries
 
-def small_evolution_image(member):
+def small_evolution_image(member, styles):
     """Kleines Nationaldex-Bild für einen Knoten im Entwicklungszweig."""
     number = int(member.get("national_dex_number", 0) or 0)
     path = ROOT / "assets" / "pokemon" / "small" / f"{number:03d}.png"
     if not path.is_file():
-        return Paragraph("–", getSampleStyleSheet()["Tiny"])
+        return Paragraph("–", styles["TinyDex"])
     image = Image(str(path), width=13*mm, height=13*mm, kind="proportional")
     image.hAlign = "CENTER"
     return image
@@ -98,7 +98,7 @@ def evolution_branch_table(ev, styles):
         source_name = source.get("names", {}).get("de", "?")
         target_name = target.get("names", {}).get("de", "?")
         condition = condition_text(edge.get("condition", {}))
-        rows.append([small_evolution_image(source), Paragraph(esc(source_name), styles["TinyDex"]), Paragraph("→", styles["SmallDex"]), small_evolution_image(target), Paragraph(esc(target_name), styles["TinyDex"]), Paragraph(esc(condition), styles["TinyDex"])])
+        rows.append([small_evolution_image(source, styles), Paragraph(esc(source_name), styles["TinyDex"]), Paragraph("→", styles["SmallDex"]), small_evolution_image(target, styles), Paragraph(esc(target_name), styles["TinyDex"]), Paragraph(esc(condition), styles["TinyDex"])])
     if not rows:
         return None
     table = Table(rows, colWidths=[15*mm,25*mm,7*mm,15*mm,25*mm,99*mm], hAlign="LEFT")
