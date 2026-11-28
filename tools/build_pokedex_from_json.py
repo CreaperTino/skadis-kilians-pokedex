@@ -11,7 +11,7 @@ from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle, Image
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle, Image, Flowable
 from reportlab.platypus.tableofcontents import TableOfContents
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -78,42 +78,130 @@ def summarize_conditions(conditions):
             summaries.append(desc)
     return summaries
 
-def small_evolution_image(member, styles):
-    """Kleines Nationaldex-Bild für einen Knoten im Entwicklungszweig."""
-    number = int(member.get("national_dex_number", 0) or 0)
-    path = ROOT / "assets" / "pokemon" / "small" / f"{number:03d}.png"
-    if not path.is_file():
-        return Paragraph("–", styles["TinyDex"])
-    image = Image(str(path), width=13*mm, height=13*mm, kind="proportional")
-    image.hAlign = "CENTER"
-    return image
+class EvolutionTree(Flowable):
+    """Grafischer Entwicklungsbaum: Ursprung oben, Verzweigungen darunter."""
+    def __init__(self, ev, available_width):
+        super().__init__()
+        self.ev = ev
+        self.width = available_width
+        self.node_gap = 27*mm
+        self.level_gap = 29*mm
+        self.image_size = 10*mm
+        self.font_size = 5.8
+        self.edge_conditions = defaultdict(list)
+        for edge in ev.get("edges", []):
+            key = (edge.get("from"), edge.get("to"))
+            self.edge_conditions[key].append(edge.get("condition", {}))
+        self.members = ev.get("members", {})
+        self.children = defaultdict(list)
+        self.parents = defaultdict(list)
+        for source, target in self.edge_conditions:
+            if target not in self.children[source]:
+                self.children[source].append(target)
+            if source not in self.parents[target]:
+                self.parents[target].append(source)
+        self.roots = [sid for sid in self.members if not self.parents[sid]]
+        if not self.roots:
+            self.roots = [next(iter(self.members))]
+        self._leaf_counts = {}
+        self._measure_leaves()
+        self.max_depth = max((self._depth(root) for root in self.roots), default=0)
+        self.height = 13*mm + self.max_depth*self.level_gap + 8*mm
+
+    def _measure_leaves(self):
+        visiting = set()
+        def count(sid):
+            if sid in self._leaf_counts:
+                return self._leaf_counts[sid]
+            if sid in visiting:
+                raise ValueError(f"Zyklus in Entwicklungsdaten bei species_id {sid}")
+            visiting.add(sid)
+            kids = self.children.get(sid, [])
+            value = sum(count(child) for child in kids) if kids else 1
+            visiting.remove(sid)
+            self._leaf_counts[sid] = max(1, value)
+            return self._leaf_counts[sid]
+        for root in self.roots:
+            count(root)
+
+    def _depth(self, sid, seen=None):
+        seen = set() if seen is None else seen
+        if sid in seen:
+            return 0
+        kids = self.children.get(sid, [])
+        return 0 if not kids else 1 + max(self._depth(k, seen | {sid}) for k in kids)
+
+    def wrap(self, availWidth, availHeight):
+        self.width = min(self.width, availWidth)
+        return self.width, self.height
+
+    def draw(self):
+        c = self.canv
+        total_leaves = sum(self._leaf_counts[root] for root in self.roots)
+        slot = self.width / max(1, total_leaves)
+        root_cursor = 0
+        positions = {}
+        def place(sid, start, depth):
+            span = self._leaf_counts[sid] * slot
+            x = start + span/2
+            y = self.height - 7*mm - depth*self.level_gap
+            positions[sid] = (x, y, depth, max(slot, 18*mm))
+            kids = self.children.get(sid, [])
+            cursor = start
+            for child in kids:
+                child_span = self._leaf_counts[child] * slot
+                place(child, cursor, depth+1)
+                cursor += child_span
+            return span
+        for root in self.roots:
+            span = self._leaf_counts[root] * slot
+            place(root, root_cursor, 0)
+            root_cursor += span
+
+        # Verbindungslinien und Entwicklungsbedingungen zuerst zeichnen.
+        c.setStrokeColor(colors.HexColor("#7b8798"))
+        c.setLineWidth(0.65)
+        for (source, target), conditions in self.edge_conditions.items():
+            if source not in positions or target not in positions:
+                continue
+            x1, y1, _, _ = positions[source]
+            x2, y2, _, target_width = positions[target]
+            c.line(x1, y1-self.image_size/2-2, x2, y2+self.image_size/2+2)
+            summaries = summarize_conditions(conditions)
+            label = " / ".join(summaries) if summaries else "Bedingung nicht angegeben"
+            style = ParagraphStyle(
+                "EvolutionCondition", fontName="Helvetica", fontSize=5.0,
+                leading=5.8, alignment=TA_CENTER, textColor=colors.HexColor("#465365")
+            )
+            p = Paragraph(esc(label), style)
+            label_width = min(max(target_width, 18*mm), 36*mm)
+            _, ph = p.wrap(label_width, self.level_gap-12*mm)
+            mid_y = (y1+y2)/2
+            p.drawOn(c, x2-label_width/2, mid_y-ph/2)
+
+        # Pokémon-Knoten mit Bild und deutschem Namen.
+        for sid, (x, y, depth, node_width) in positions.items():
+            member = self.members.get(sid, {})
+            number = int(member.get("national_dex_number", 0) or 0)
+            image_path = ROOT / "assets" / "pokemon" / "small" / f"{number:03d}.png"
+            if image_path.is_file():
+                c.drawImage(str(image_path), x-self.image_size/2, y-self.image_size/2,
+                            width=self.image_size, height=self.image_size,
+                            preserveAspectRatio=True, anchor="c", mask="auto")
+            else:
+                c.setFont("Helvetica", 6)
+                c.drawCentredString(x, y, "Bild fehlt")
+            name = member.get("names", {}).get("de", "?")
+            c.setFont("Helvetica-Bold", self.font_size)
+            c.setFillColor(colors.HexColor("#17233d"))
+            c.drawCentredString(x, y-self.image_size/2-6, name[:24])
+
 
 def evolution_branch_table(ev, styles):
-    """Zeigt jede tatsächliche Entwicklungsverbindung mit kleinen Pokémon-Bildern."""
-    members = ev.get("members", {})
-    rows = []
-    for edge in ev.get("edges", []):
-        source = members.get(edge.get("from"), {})
-        target = members.get(edge.get("to"), {})
-        source_name = source.get("names", {}).get("de", "?")
-        target_name = target.get("names", {}).get("de", "?")
-        condition = condition_text(edge.get("condition", {}))
-        rows.append([small_evolution_image(source, styles), Paragraph(esc(source_name), styles["TinyDex"]), Paragraph("→", styles["SmallDex"]), small_evolution_image(target, styles), Paragraph(esc(target_name), styles["TinyDex"]), Paragraph(esc(condition), styles["TinyDex"])])
-    if not rows:
+    """Erzeugt einen grafischen, nach Entwicklungsstufen angeordneten Baum."""
+    if not ev.get("edges"):
         return None
-    table = Table(rows, colWidths=[15*mm,25*mm,7*mm,15*mm,25*mm,99*mm], hAlign="LEFT")
-    table.setStyle(TableStyle([
-        ("VALIGN",(0,0),(-1,-1),"MIDDLE"),
-        ("ALIGN",(0,0),(0,-1),"CENTER"),
-        ("ALIGN",(2,0),(3,-1),"CENTER"),
-        ("LINEBELOW",(0,0),(-1,-2),0.25,colors.HexColor("#c8ced8")),
-        # 13-mm-Bilder benötigen in den 15-mm-Bildspalten 1-mm-Innenabstand.
-        ("LEFTPADDING",(0,0),(-1,-1),1),
-        ("RIGHTPADDING",(0,0),(-1,-1),1),
-        ("TOPPADDING",(0,0),(-1,-1),2),
-        ("BOTTOMPADDING",(0,0),(-1,-1),2)
-    ]))
-    return table
+    return EvolutionTree(ev, 186*mm)
 
 def image_for_entry(e):
     ref=e.get("image") or {}
