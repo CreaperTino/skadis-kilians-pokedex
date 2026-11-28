@@ -59,10 +59,10 @@ def main():
     for idx,e in enumerate(entries,1):
         names=e.get("names",{}); n=int(e.get("national_dex_number",0)); moves=e.get("level_up_moves",[]); de=names.get("de") or e.get("entry_name") or f"Pokémon {n}"
         ja=names.get("ja",""); en=names.get("en",""); dex=" · ".join(f"{x.get('dex')} #{int(x.get('number',0)):03d}" for x in e.get("regional_dex",[])) or "–"; types=" / ".join(TYPE_DE.get(t,t) for t in e.get("types",[])) or "–"
-        story += [Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"]),Paragraph(f"Deutsch: {esc(de)}　|　日本語: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),Paragraph(f"Regionaldex: {esc(dex)}　|　Typ: {esc(types)}",styles["SmallDex"]),Spacer(1,2*mm),Paragraph("<b>Pokédex:</b> "+esc(e.get("description_de") or "Keine Beschreibung hinterlegt."),styles["SmallDex"]),Paragraph("<b>Erwerb:</b> "+esc(e.get("acquisition",{}).get("category","nicht klassifiziert"))+" – "+esc(e.get("acquisition",{}).get("details","")),styles["TinyDex"])]
+        story += [Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"]),Paragraph(f"Deutsch: {esc(de)}　|　{jp('日本語')}: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),Paragraph(f"Regionaldex: {esc(dex)}　|　Typ: {esc(types)}",styles["SmallDex"]),Spacer(1,2*mm),Paragraph("<b>Pokédex:</b> "+esc(e.get("description_de") or "Keine Beschreibung hinterlegt."),styles["SmallDex"]),Paragraph("<b>Erwerb:</b> "+esc(e.get("acquisition",{}).get("category","nicht klassifiziert"))+" – "+esc(e.get("acquisition",{}).get("details","")),styles["TinyDex"])]
         ev=evol_by_species.get(e.get("evolution_ref",{}).get("species_id"))
         if ev:
-            fam=" → ".join(f"{x.get('names',{}).get('de','?')} ({x.get('names',{}).get('ja','')})" for x in ev["family"])
+            fam=" → ".join(f"{x.get('names',{}).get('de','?')} ({jp(x.get('names',{}).get('ja',''))})" for x in ev["family"])
             story.append(Paragraph("<b>Entwicklungsfamilie:</b> "+esc(fam),styles["SmallDex"]))
             for target,c in ev["incoming"]:
                 nm=ev["names"].get(target,{})
@@ -72,7 +72,7 @@ def main():
                 story.append(Paragraph(f"<b>Entwicklung zu:</b> {esc(de)} → {esc(nm.get('de','?'))} · {esc(condition_text(c))}",styles["TinyDex"]))
         else: story.append(Paragraph("<b>Entwicklung:</b> Keine Entwicklungsdaten zugeordnet.",styles["TinyDex"]))
         story += [Spacer(1,2*mm),Paragraph(f"<b>Level-up-Attacken ({len(moves)}):</b>",styles["SmallDex"])]
-        rows=[["Level","Attacke","日本語","Typ","Stärke","AP"]]
+        rows=[["Level","Attacke",Paragraph(jp("日本語"),styles["JpDex"]),"Typ","Stärke","AP"]]
         for m in moves:
             nm=m.get("name",{}); typ=m.get("type",{})
             rows.append([str(m.get("level","–")),esc(nm.get("de","–")),Paragraph(jp(nm.get("ja","–")),styles["JpDex"]),esc(typ.get("de","–")),"–" if m.get("power") is None else str(m.get("power")),str(m.get("pp","–"))])
