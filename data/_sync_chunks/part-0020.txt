@@ -1,0 +1,1000 @@
+      },
+      "description_de": "Wenn sich in einer Vollmondnacht Schatten selbstständig bewegen und lachen, steckt angeblich Gengar dahinter.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 109,
+          "name": {
+            "de": "Konfusstrahl",
+            "ja": "あやしいひかり"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 122,
+          "name": {
+            "de": "Schlecker",
+            "ja": "したでなめる"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 195,
+          "name": {
+            "de": "Abgesang",
+            "ja": "ほろびのうた"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 212,
+          "name": {
+            "de": "Horrorblick",
+            "ja": "くろいまなざし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 325,
+          "name": {
+            "de": "Finsterfaust",
+            "ja": "シャドーパンチ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 513,
+          "name": {
+            "de": "Typenspiegel",
+            "ja": "ミラータイプ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 12,
+          "move_id": 371,
+          "name": {
+            "de": "Gegenstoß",
+            "ja": "しっぺがえし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 180,
+          "name": {
+            "de": "Groll",
+            "ja": "うらみ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 174,
+          "name": {
+            "de": "Fluch",
+            "ja": "のろい"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 506,
+          "name": {
+            "de": "Bürde",
+            "ja": "たたりめ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 30,
+          "move_id": 101,
+          "name": {
+            "de": "Nachtnebel",
+            "ja": "ナイトヘッド"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 36,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 42,
+          "move_id": 399,
+          "name": {
+            "de": "Finsteraura",
+            "ja": "あくのはどう"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 247,
+          "name": {
+            "de": "Spukball",
+            "ja": "シャドーボール"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 54,
+          "move_id": 194,
+          "name": {
+            "de": "Abgangsbund",
+            "ja": "みちづれ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 60,
+          "move_id": 138,
+          "name": {
+            "de": "Traumfresser",
+            "ja": "ゆめくい"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 100,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Drowzee",
+      "species": "Drowzee",
+      "national_dex_number": 96,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 66
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Traumato",
+        "ja": "スリープ",
+        "en": "Drowzee"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 96,
+        "filename": "096.png",
+        "path": "assets/pokemon/large/096.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/096.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 96,
+        "evolution_chain_id": 42
+      },
+      "description_de": "Wenn man oft neben ihm schläft, zeigt es einem manchmal Träume, die es zuvor anderen Menschen gestohlen hat.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 5,
+          "move_id": 50,
+          "name": {
+            "de": "Aussetzer",
+            "ja": "かなしばり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 9,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 13,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 17,
+          "move_id": 139,
+          "name": {
+            "de": "Giftwolke",
+            "ja": "どくガス"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 21,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 244,
+          "name": {
+            "de": "Psycho-Plus",
+            "ja": "じこあんじ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 37,
+          "move_id": 94,
+          "name": {
+            "de": "Psychokinese",
+            "ja": "サイコキネシス"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 41,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 45,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 49,
+          "move_id": 248,
+          "name": {
+            "de": "Seher",
+            "ja": "みらいよち"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hypno",
+      "species": "Hypno",
+      "national_dex_number": 97,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 67
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hypno",
+        "ja": "スリーパー",
+        "en": "Hypno"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 97,
+        "filename": "097.png",
+        "path": "assets/pokemon/large/097.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/097.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 97,
+        "evolution_chain_id": 42
+      },
+      "description_de": "Vermeide es, ihm in die Augen zu sehen. Es versucht, andere mit seinem Pendel in Schlaf zu versetzen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 1,
+          "name": {
+            "de": "Klaps",
+            "ja": "はたく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 50,
+          "name": {
+            "de": "Aussetzer",
+            "ja": "かなしばり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 415,
+          "name": {
+            "de": "Wechseldich",
+            "ja": "すりかえ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 13,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 17,
+          "move_id": 139,
+          "name": {
+            "de": "Giftwolke",
+            "ja": "どくガス"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 21,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 25,
+          "move_id": 244,
+          "name": {
+            "de": "Psycho-Plus",
+            "ja": "じこあんじ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 37,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 42,
+          "move_id": 94,
+          "name": {
+            "de": "Psychokinese",
+            "ja": "サイコキネシス"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 47,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 51,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 56,
+          "move_id": 248,
+          "name": {
+            "de": "Seher",
+            "ja": "みらいよち"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hisuian Voltorb",
+      "species": "Hisuian Voltorb",
+      "national_dex_number": 100,
+      "types": [
+        "Electric",
+        "Grass"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Hisui Voltobal",
+        "ja": "ビリリダマ（ヒスイのすがた）",
+        "en": "Hisuian Voltorb"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Event-exklusiv",
+        "details": "Die betreffende Art/Form ist in Karmesin/Purpur nur über ein zeitlich begrenztes Event bzw. eine Event-Verteilung erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 100,
+        "filename": "100.png",
+        "path": "assets/pokemon/large/100.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/100.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 100,
+        "evolution_chain_id": 44
+      },
+      "description_de": "Man sagt, dass es sich als Pokéball tarnt. Schon bei der kleinsten Erschütterung kann es explodieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 268,
+          "name": {
+            "de": "Ladevorgang",
+            "ja": "じゅうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 84,
+          "name": {
+            "de": "Donnerschock",
+            "ja": "でんきショック"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 6,
+          "move_id": 78,
+          "name": {
+            "de": "Stachelspore",
+            "ja": "しびれごな"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 9,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 11,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 16,
+          "move_id": 451,
+          "name": {
+            "de": "Ladestrahl",
+            "ja": "チャージビーム"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 50,
+          "pp": 10
+        },
+        {
+          "level": 20,
+          "move_id": 129,
+          "name": {
+            "de": "Sternschauer",
+            "ja": "スピードスター"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 486,
+          "name": {
+            "de": "Elektroball",
+            "ja": "エレキボール"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 26,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 29,
+          "move_id": 412,
+          "name": {
+            "de": "Energieball",
+            "ja": "エナジーボール"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 34,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 34,
+          "move_id": 435,
+          "name": {
+            "de": "Ladungsstoß",
+            "ja": "ほうでん"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 41,
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5
+        },
+        {
+          "level": 46,
+          "move_id": 360,
+          "name": {
+            "de": "Gyroball",
+            "ja": "ジャイロボール"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 50,
+          "move_id": 580,
+          "name": {
+            "de": "Grasfeld",
+            "ja": "グラスフィールド"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Voltorb",
+      "species": "Voltorb",
+      "national_dex_number": 100,
+      "types": [
+        "Electric",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 207
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Voltobal",
+        "ja": "ビリリダマ",
+        "en": "Voltorb"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 100,
+        "filename": "100.png",
+        "path": "assets/pokemon/large/100.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/100.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {

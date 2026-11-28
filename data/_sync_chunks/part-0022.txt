@@ -1,0 +1,1000 @@
+        "de": "Alola Kokowei",
+        "ja": "ナッシー（アローラのすがた）",
+        "en": "Alolan Exeggutor"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Alola-Form im DLC-Bereich Blaubeer-Akademie.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
+      },
+      "image": {
+        "national_dex_number": 103,
+        "filename": "103.png",
+        "path": "assets/pokemon/large/103.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/103.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 103,
+        "evolution_chain_id": 45
+      },
+      "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 115,
+          "name": {
+            "de": "Reflektor",
+            "ja": "リフレクター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Exeggutor",
+      "species": "Exeggutor",
+      "national_dex_number": 103,
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 4
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kokowei",
+        "ja": "ナッシー",
+        "en": "Exeggutor"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 103,
+        "filename": "103.png",
+        "path": "assets/pokemon/large/103.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/103.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 103,
+        "evolution_chain_id": 45
+      },
+      "description_de": "Jeder der drei Köpfe von Kokowei hat eigene Gedanken. Die Köpfe scheinen sich kaum füreinander zu interessieren.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 71,
+          "name": {
+            "de": "Absorber",
+            "ja": "すいとる"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 20,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 72,
+          "name": {
+            "de": "Megasauger",
+            "ja": "メガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 73,
+          "name": {
+            "de": "Egelsamen",
+            "ja": "やどりぎのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 95,
+          "name": {
+            "de": "Hypnose",
+            "ja": "さいみんじゅつ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 115,
+          "name": {
+            "de": "Reflektor",
+            "ja": "リフレクター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 202,
+          "name": {
+            "de": "Gigasauger",
+            "ja": "ギガドレイン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 235,
+          "name": {
+            "de": "Synthese",
+            "ja": "こうごうせい"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 437,
+          "name": {
+            "de": "Blättersturm",
+            "ja": "リーフストーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 130,
+          "pp": 5
+        },
+        {
+          "level": 1,
+          "move_id": 452,
+          "name": {
+            "de": "Holzhammer",
+            "ja": "ウッドハンマー"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 473,
+          "name": {
+            "de": "Psychoschock",
+            "ja": "サイコショック"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hitmonlee",
+      "species": "Hitmonlee",
+      "national_dex_number": 106,
+      "types": [
+        "Fighting",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 93
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kicklee",
+        "ja": "サワムラー",
+        "en": "Hitmonlee"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 106,
+        "filename": "106.png",
+        "path": "assets/pokemon/large/106.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/106.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 106,
+        "evolution_chain_id": 47
+      },
+      "description_de": "Dieses erstaunliche Pokémon besitzt einen hervorragenden Gleichgewichtssinn. Es kann aus jeder Position mehrere Tritte hintereinander ausführen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 490,
+          "name": {
+            "de": "Fußtritt",
+            "ja": "ローキック"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 4,
+          "move_id": 24,
+          "name": {
+            "de": "Doppelkick",
+            "ja": "にどげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 30,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 67,
+          "name": {
+            "de": "Fußkick",
+            "ja": "けたぐり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 12,
+          "move_id": 203,
+          "name": {
+            "de": "Ausdauer",
+            "ja": "こらえる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 21,
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 24,
+          "move_id": 299,
+          "name": {
+            "de": "Feuerfeger",
+            "ja": "ブレイズキック"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 28,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 32,
+          "move_id": 25,
+          "name": {
+            "de": "Megakick",
+            "ja": "メガトンキック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 36,
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5
+        },
+        {
+          "level": 40,
+          "move_id": 179,
+          "name": {
+            "de": "Gegenschlag",
+            "ja": "きしかいせい"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 136,
+          "name": {
+            "de": "Turmkick",
+            "ja": "とびひざげり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 130,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 853,
+          "name": {
+            "de": "Fersenkick",
+            "ja": "かかとおとし"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Hitmonchan",
+      "species": "Hitmonchan",
+      "national_dex_number": 107,
+      "types": [
+        "Fighting",
+        "Fighting"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 94
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Nockchan",
+        "ja": "エビワラー",
+        "en": "Hitmonchan"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 107,
+        "filename": "107.png",
+        "path": "assets/pokemon/large/107.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/107.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 107,
+        "evolution_chain_id": 47
+      },
+      "description_de": "Seine Fausthiebe schneiden durch die Luft. Sie sind so schnell, dass bereits eine leichte Berührung Verbrennungen verursachen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 1,
+          "move_id": 270,
+          "name": {
+            "de": "Rechte Hand",
+            "ja": "てだすけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 183,
+          "name": {
+            "de": "Tempohieb",
+            "ja": "マッハパンチ"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 8,
+          "move_id": 410,
+          "name": {
+            "de": "Vakuumwelle",
+            "ja": "しんくうは"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 12,
+          "move_id": 197,
+          "name": {
+            "de": "Scanner",
+            "ja": "みきり"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 16,
+          "move_id": 418,
+          "name": {
+            "de": "Patronenhieb",
+            "ja": "バレットパンチ"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 21,
+          "move_id": 501,
+          "name": {
+            "de": "Rapidschutz",
+            "ja": "ファストガード"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 7,
+          "name": {
+            "de": "Feuerschlag",
+            "ja": "ほのおのパンチ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 8,
+          "name": {
+            "de": "Eishieb",
+            "ja": "れいとうパンチ"
+          },
+          "type": {
+            "de": "Eis"
+          },
+          "power": 75,
+          "pp": 15
+        },
+        {
+          "level": 24,
+          "move_id": 9,
+          "name": {
+            "de": "Donnerschlag",
+            "ja": "かみなりパンチ"
+          },
+          "type": {
+            "de": "Elektro"
+          },

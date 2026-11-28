@@ -1,0 +1,1000 @@
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 414,
+          "name": {
+            "de": "Erdkräfte",
+            "ja": "だいちのちから"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 54,
+          "move_id": 90,
+          "name": {
+            "de": "Geofissur",
+            "ja": "じわれ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Dugtrio",
+      "species": "Dugtrio",
+      "national_dex_number": 51,
+      "types": [
+        "Ground",
+        "Ground"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 149
+        },
+        {
+          "dex": "Blueberry",
+          "number": 67
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Digdri",
+        "ja": "ダグトリオ",
+        "en": "Dugtrio"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 51,
+        "filename": "051.png",
+        "path": "assets/pokemon/large/051.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/051.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 51,
+        "evolution_chain_id": 21
+      },
+      "description_de": "Drei Digda bilden gemeinsam ein Digdri. Indem sie sich bis zu 100 Kilometer tief in die Erde graben, können sie gewaltige Erdbeben auslösen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 161,
+          "name": {
+            "de": "Triplette",
+            "ja": "トライアタック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 189,
+          "name": {
+            "de": "Lehmschelle",
+            "ja": "どろかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 20,
+          "pp": 10
+        },
+        {
+          "level": 16,
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 389,
+          "name": {
+            "de": "Tiefschlag",
+            "ja": "ふいうち"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 5
+        },
+        {
+          "level": 24,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 42,
+          "move_id": 414,
+          "name": {
+            "de": "Erdkräfte",
+            "ja": "だいちのちから"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 54,
+          "move_id": 90,
+          "name": {
+            "de": "Geofissur",
+            "ja": "じわれ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Alolan Meowth",
+      "species": "Alolan Meowth",
+      "national_dex_number": 52,
+      "types": [
+        "Dark",
+        "Dark"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Alola Mauzi",
+        "ja": "ニャース（アローラのすがた）",
+        "en": "Alolan Meowth"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Außerhalb der Regionaldex-Einträge im Grundspiel als Geschenk, Tausch oder regulärer Ingame-Erhalt verfügbar.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 52,
+        "filename": "052.png",
+        "path": "assets/pokemon/large/052.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/052.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 52,
+        "evolution_chain_id": 22
+      },
+      "description_de": "Es sammelt leidenschaftlich gerne glänzende Gegenstände. Wenn es gute Laune hat, zeigt es seinem Trainer vielleicht sogar seine Schätze.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 8,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 12,
+          "move_id": 6,
+          "name": {
+            "de": "Zahltag",
+            "ja": "ネコにこばん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 154,
+          "name": {
+            "de": "Kratzfurie",
+            "ja": "みだれひっかき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 18,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 36,
+          "move_id": 400,
+          "name": {
+            "de": "Nachthieb",
+            "ja": "つじぎり"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Galarian Meowth",
+      "species": "Galarian Meowth",
+      "national_dex_number": 52,
+      "types": [
+        "Steel",
+        "Steel"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Galar Mauzi",
+        "ja": "ニャース（ガラルのすがた）",
+        "en": "Galarian Meowth"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Außerhalb der Regionaldex-Einträge im Grundspiel als Geschenk, Tausch oder regulärer Ingame-Erhalt verfügbar.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 52,
+        "filename": "052.png",
+        "path": "assets/pokemon/large/052.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/052.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 52,
+        "evolution_chain_id": 22
+      },
+      "description_de": "Es sammelt leidenschaftlich gerne glänzende Gegenstände. Wenn es gute Laune hat, zeigt es seinem Trainer vielleicht sogar seine Schätze.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 8,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 12,
+          "move_id": 6,
+          "name": {
+            "de": "Zahltag",
+            "ja": "ネコにこばん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 232,
+          "name": {
+            "de": "Metallklaue",
+            "ja": "メタルクロー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 50,
+          "pp": 35
+        },
+        {
+          "level": 20,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 207,
+          "name": {
+            "de": "Angeberei",
+            "ja": "いばる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 29,
+          "move_id": 154,
+          "name": {
+            "de": "Kratzfurie",
+            "ja": "みだれひっかき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 18,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 36,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 319,
+          "name": {
+            "de": "Metallsound",
+            "ja": "きんぞくおん"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 44,
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Meowth",
+      "species": "Meowth",
+      "national_dex_number": 52,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 141
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mauzi",
+        "ja": "ニャース",
+        "en": "Meowth"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 52,
+        "filename": "052.png",
+        "path": "assets/pokemon/large/052.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/052.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 52,
+        "evolution_chain_id": 22
+      },
+      "description_de": "Es sammelt leidenschaftlich gerne glänzende Gegenstände. Wenn es gute Laune hat, zeigt es seinem Trainer vielleicht sogar seine Schätze.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 252,
+          "name": {
+            "de": "Mogelhieb",
+            "ja": "ねこだまし"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 10
+        },
+        {
+          "level": 4,
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10
+        },
+        {
+          "level": 8,
+          "move_id": 10,
+          "name": {
+            "de": "Kratzer",
+            "ja": "ひっかく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 12,
+          "move_id": 6,
+          "name": {
+            "de": "Zahltag",
+            "ja": "ネコにこばん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 16,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 20,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 154,
+          "name": {
+            "de": "Kratzfurie",
+            "ja": "みだれひっかき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 18,
+          "pp": 15
+        },
+        {
+          "level": 32,
+          "move_id": 103,
+          "name": {
+            "de": "Kreideschrei",
+            "ja": "いやなおと"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 36,
+          "move_id": 163,
+          "name": {
+            "de": "Schlitzer",
+            "ja": "きりさく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 40,
+          "move_id": 417,
+          "name": {
+            "de": "Ränkeschmied",
+            "ja": "わるだくみ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Alolan Persian",
+      "species": "Alolan Persian",
+      "national_dex_number": 53,
+      "types": [
+        "Dark",
+        "Dark"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Alola Snobilikat",
+        "ja": "ペルシアン（アローラのすがた）",
+        "en": "Alolan Persian"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": "PokeAPI pokemon_form_names.csv"
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Außerhalb der Regionaldex-Einträge im Grundspiel als Geschenk, Tausch oder regulärer Ingame-Erhalt verfügbar.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 53,
+        "filename": "053.png",
+        "path": "assets/pokemon/large/053.png",
+        "source_archive": "large_images_2.rar",
+        "source_member": "large_images_2/053.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 53,
+        "evolution_chain_id": 22
+      },
+      "description_de": "Dieses stolze Pokémon lässt sich nur mit viel Mühe für Menschen gewinnen. Sobald es sich ärgert, setzt es seine Krallen ein.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, deutsch übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 10,
+          "name": {
