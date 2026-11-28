@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the complete Pokédex PDF with Japanese text, compact evolution data and artwork."""
-import json, html, re
+import json, html, re, unicodedata
 from pathlib import Path
 from collections import defaultdict
 from PIL import Image as PILImage
@@ -12,6 +12,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle, Image
+from reportlab.platypus.tableofcontents import TableOfContents
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"/"scarlet_violet_playable_pokemon.json"
@@ -111,6 +112,24 @@ def footer(c,doc):
         c.drawRightString(w-12*mm,9*mm,str(doc.page))
         c.restoreState()
 
+class AlphabeticalTOC(TableOfContents):
+    def wrap(self, availWidth, availHeight):
+        def key(entry):
+            name = entry[1].rsplit(' · #', 1)[0].casefold()
+            name = name.replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('ß','ss')
+            return unicodedata.normalize('NFKD', name)
+        self._entries.sort(key=key)
+        return super().wrap(availWidth, availHeight)
+
+class DexDocTemplate(SimpleDocTemplate):
+    def afterFlowable(self, flowable):
+        if isinstance(flowable, Paragraph) and flowable.style.name == 'EntryDex':
+            key = getattr(flowable, '_bookmarkName', None)
+            title = getattr(flowable, '_tocTitle', None)
+            if key and title:
+                self.canv.bookmarkPage(key)
+                self.notify('TOCEntry', (0, title, self.page, key))
+
 def main():
     db=json.loads(DATA.read_text(encoding="utf-8"))
     entries=db.get("entries",[])
@@ -132,6 +151,11 @@ def main():
     styles.add(ParagraphStyle(name="SmallDex",parent=styles["BodyText"],fontSize=7.5,leading=9))
     styles.add(ParagraphStyle(name="TinyDex",parent=styles["BodyText"],fontSize=6.5,leading=7.5))
     styles.add(ParagraphStyle(name="JpDex",parent=styles["BodyText"],fontName="HeiseiKakuGo-W5",fontSize=7.5,leading=9))
+    styles.add(ParagraphStyle(name="TOCTitleDex",parent=styles["Heading1"],fontSize=20,leading=24,spaceAfter=7*mm))
+    styles.add(ParagraphStyle(name="TOCEntry0",parent=styles["Normal"],fontName="Helvetica",fontSize=8.5,leading=11,leftIndent=0,firstLineIndent=0,spaceBefore=1.5))
+
+    toc = AlphabeticalTOC()
+    toc.levelStyles = [styles['TOCEntry0']]
 
     story=[
         Spacer(1,43*mm),
@@ -142,6 +166,9 @@ def main():
         Paragraph(f"826 Formeinträge · {db.get('counts',{}).get('unique_species',733)} Pokémon-Arten · {moves_total:,} Level-up-Attacken".replace(",","."),ParagraphStyle(name="StatsDex",parent=styles["BodyText"],alignment=TA_CENTER,fontSize=11)),
         Spacer(1,10*mm),
         Paragraph("Mit deutschen Pokédex-Texten, japanischer Originalschrift, Erwerbsinformationen, Entwicklungswegen, Bildern und Level-up-Attacken.",styles["SmallDex"]),
+        PageBreak(),
+        Paragraph('Inhaltsverzeichnis',styles['TOCTitleDex']),
+        toc,
         PageBreak()
     ]
 
@@ -155,7 +182,10 @@ def main():
         dex=" · ".join(f"{x.get('dex')} #{int(x.get('number',0)):03d}" for x in e.get("regional_dex",[])) or "–"
         types=" / ".join(TYPE_DE.get(t,t) for t in e.get("types",[])) or "–"
 
-        story.append(Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"]))
+        heading = Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"])
+        heading._bookmarkName = f"dex-entry-{idx}"
+        heading._tocTitle = f"{esc(de)} · #{n:03d}"
+        story.append(heading)
         story.extend([artwork_for_entry(e),Spacer(1,1.5*mm)])
         story.extend([
             Paragraph(f"Deutsch: {esc(de)}　|　{jp('日本語')}: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),
@@ -210,7 +240,8 @@ def main():
             story.append(PageBreak())
 
     OUT.parent.mkdir(parents=True,exist_ok=True)
-    SimpleDocTemplate(str(OUT),pagesize=A4,leftMargin=12*mm,rightMargin=12*mm,topMargin=12*mm,bottomMargin=19*mm,title="Skadi's & Kilian's Pokédex").build(story,onFirstPage=footer,onLaterPages=footer)
+    doc = DexDocTemplate(str(OUT),pagesize=A4,leftMargin=12*mm,rightMargin=12*mm,topMargin=12*mm,bottomMargin=19*mm,title="Skadi's & Kilian's Pokédex")
+    doc.multiBuild(story,onFirstPage=footer,onLaterPages=footer)
     print(f"PDF erstellt: {OUT}; 826 Einträge; {moves_total} Attacken; Entwicklungsdaten zu {len(evol_by_species)} Arten; Bilder für {image_count} Einträge geladen")
 
 if __name__=="__main__":
