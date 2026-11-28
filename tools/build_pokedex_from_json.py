@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the complete Pokédex PDF with Japanese text, evolution data and artwork."""
+"""Build the complete Pokédex PDF with Japanese text, evolution data and compact artwork."""
 import json, html
 from pathlib import Path
 from collections import defaultdict
+from PIL import Image as PILImage
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
@@ -17,6 +18,7 @@ DATA=ROOT/"data"/"scarlet_violet_playable_pokemon.json"
 EVOL=ROOT/"data"/"evolution_chains.json"
 OUT=ROOT/"output"/"Skadis_Kilians_Pokedex.pdf"
 IMAGES=ROOT/"assets"/"pokemon"/"large"
+THUMBNAILS=ROOT/"output"/"thumbnails"
 TYPE_DE={"Bug":"Käfer","Dark":"Unlicht","Dragon":"Drache","Electric":"Elektro","Fairy":"Fee","Fighting":"Kampf","Fire":"Feuer","Flying":"Flug","Ghost":"Geist","Grass":"Pflanze","Ground":"Boden","Ice":"Eis","Normal":"Normal","Poison":"Gift","Psychic":"Psycho","Rock":"Gestein","Steel":"Stahl","Water":"Wasser"}
 
 def esc(v):
@@ -60,6 +62,21 @@ def image_for_entry(e):
     n=int(e.get("national_dex_number",0))
     return IMAGES/f"{n:03d}.png"
 
+def artwork_for_entry(e):
+    source=image_for_entry(e)
+    THUMBNAILS.mkdir(parents=True,exist_ok=True)
+    thumb=THUMBNAILS/(source.stem+".jpg")
+    if not thumb.exists():
+        with PILImage.open(source) as original:
+            rgba=original.convert("RGBA")
+            rgba.thumbnail((480,480),PILImage.Resampling.LANCZOS)
+            background=PILImage.new("RGB",rgba.size,"white")
+            background.paste(rgba,mask=rgba.getchannel("A"))
+            background.save(thumb,format="JPEG",quality=88,optimize=True)
+    artwork=Image(str(thumb),width=34*mm,height=34*mm,kind="proportional")
+    artwork.hAlign="CENTER"
+    return artwork
+
 def footer(c,doc):
     if doc.page>1:
         c.saveState()
@@ -84,7 +101,6 @@ def main():
     if image_count!=len(entries):
         raise ValueError(f"Für {len(entries)-image_count} Formeinträge fehlt das zugeordnete Bild; PDF wird nicht als vollständig ausgegeben.")
 
-    # ReportLab cannot embed the CFF outlines in Noto's TTC; use its Japanese CID font.
     pdfmetrics.registerFont(UnicodeCIDFont("HeiseiKakuGo-W5"))
     evol_by_species=load_evolutions()
 
@@ -118,9 +134,7 @@ def main():
         types=" / ".join(TYPE_DE.get(t,t) for t in e.get("types",[])) or "–"
 
         story.append(Paragraph(f"#{n:03d} · {esc(de)}",styles["EntryDex"]))
-        artwork=Image(str(image_for_entry(e)),width=34*mm,height=34*mm,kind="proportional")
-        artwork.hAlign="CENTER"
-        story.extend([artwork,Spacer(1,1.5*mm)])
+        story.extend([artwork_for_entry(e),Spacer(1,1.5*mm)])
         story.extend([
             Paragraph(f"Deutsch: {esc(de)}　|　{jp('日本語')}: {jp(ja)}　|　English: {esc(en)}",styles["SmallDex"]),
             Paragraph(f"Regionaldex: {esc(dex)}　|　Typ: {esc(types)}",styles["SmallDex"]),
@@ -143,7 +157,7 @@ def main():
             story.append(Paragraph("<b>Entwicklung:</b> Keine Entwicklungsdaten zugeordnet.",styles["TinyDex"]))
 
         story.extend([Spacer(1,2*mm),Paragraph(f"<b>Level-up-Attacken ({len(moves)}):</b>",styles["SmallDex"])])
-        rows=[[ "Level","Attacke",Paragraph(jp("日本語"),styles["JpDex"]),"Typ","Stärke","AP" ]]
+        rows=[["Level","Attacke",Paragraph(jp("日本語"),styles["JpDex"]),"Typ","Stärke","AP"]]
         for m in moves:
             nm=m.get("name",{})
             typ=m.get("type",{})
