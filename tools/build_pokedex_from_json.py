@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Build the complete Pokédex PDF with Japanese text, evolution data and compact artwork."""
-import json, html
+"""Build the complete Pokédex PDF with Japanese text, compact evolution data and artwork."""
+import json, html, re
 from pathlib import Path
 from collections import defaultdict
 from PIL import Image as PILImage
@@ -53,6 +53,28 @@ def condition_text(c):
     if c.get("data_note"):
         desc += " (Hinweis: ältere Datenquelle; nicht separat für Karmesin/Purpur bestätigt)"
     return desc
+
+def summarize_conditions(conditions):
+    """Collapse repeated form-specific edges while retaining the actual game condition."""
+    if not conditions:
+        return []
+    if all(c.get("trigger")=="spin" for c in conditions):
+        items=sorted({c.get("held_item",{}).get("name_de") for c in conditions if c.get("held_item",{}).get("name_de")})
+        if items:
+            times={c.get("time_of_day") for c in conditions}
+            time_label="Tag, Nacht oder Abenddämmerung" if len(times)>1 else {"day":"tags","night":"nachts","dusk":"in der Abenddämmerung"}.get(next(iter(times)),"zu einer bestimmten Tageszeit")
+            note=" (ältere Datenquelle; nicht separat für Karmesin/Purpur bestätigt)" if any(c.get("data_note") for c in conditions) else ""
+            return ["Drehbewegung mit getragenem Zucker-Item ("+", ".join(items)+"); "+time_label+" und Drehrichtung bestimmen die Form."+note]
+    summaries=[]
+    seen=set()
+    for c in conditions:
+        desc=condition_text(c)
+        desc=re.sub(r"; Form-ID \d+ erforderlich","",desc)
+        desc=re.sub(r"; Formbedingung:.*$","",desc)
+        if desc not in seen:
+            seen.add(desc)
+            summaries.append(desc)
+    return summaries
 
 def image_for_entry(e):
     ref=e.get("image") or {}
@@ -147,12 +169,14 @@ def main():
         if ev:
             fam=" → ".join(f"{esc(x.get('names',{}).get('de','?'))} ({jp(x.get('names',{}).get('ja',''))})" for x in ev["family"])
             story.append(Paragraph("<b>Entwicklungsfamilie:</b> "+fam,styles["SmallDex"]))
-            for target,cond in ev["incoming"]:
-                nm=ev["names"].get(target,{})
-                story.append(Paragraph(f"<b>Entwicklung von:</b> {esc(nm.get('de','?'))} → {esc(de)} · {esc(condition_text(cond))}",styles["TinyDex"]))
-            for target,cond in ev["outgoing"]:
-                nm=ev["names"].get(target,{})
-                story.append(Paragraph(f"<b>Entwicklung zu:</b> {esc(de)} → {esc(nm.get('de','?'))} · {esc(condition_text(cond))}",styles["TinyDex"]))
+            for source_id,conditions in __import__("itertools").groupby(sorted(ev["incoming"],key=lambda x:x[0]),key=lambda x:x[0]):
+                source_name=ev["names"].get(source_id,{}).get("de","?")
+                for summary in summarize_conditions([c for _,c in conditions]):
+                    story.append(Paragraph(f"<b>Entwicklung von:</b> {esc(source_name)} → {esc(de)} · {esc(summary)}",styles["TinyDex"]))
+            for target_id,conditions in __import__("itertools").groupby(sorted(ev["outgoing"],key=lambda x:x[0]),key=lambda x:x[0]):
+                target_name=ev["names"].get(target_id,{}).get("de","?")
+                for summary in summarize_conditions([c for _,c in conditions]):
+                    story.append(Paragraph(f"<b>Entwicklung zu:</b> {esc(de)} → {esc(target_name)} · {esc(summary)}",styles["TinyDex"]))
         else:
             story.append(Paragraph("<b>Entwicklung:</b> Keine Entwicklungsdaten zugeordnet.",styles["TinyDex"]))
 
