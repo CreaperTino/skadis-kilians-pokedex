@@ -1,0 +1,30 @@
+name: Vollständigen Pokédex als PDF erstellen
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/scarlet_violet_playable_pokemon.json"
+      - "tools/build_pokedex_from_json.py"
+      - ".github/workflows/build-pokedex-full.yml"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+      - name: Vollständiges PDF aus JSON erzeugen
+        run: python tools/build_pokedex_from_json.py
+      - name: PDF als Workflow-Artefakt bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: skadis-kilians-pokedex-vollbestand
+          path: output/Skadis_Kilians_Pokedex.pdf
+          if-no-files-found: error
