@@ -1,0 +1,1000 @@
+        {
+          "move_id": 453,
+          "name": {
+            "de": "Wasserdüse",
+            "ja": "アクアジェット"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 40,
+          "pp": 20,
+          "level": 13
+        },
+        {
+          "move_id": 352,
+          "name": {
+            "de": "Aquawelle",
+            "ja": "みずのはどう"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 60,
+          "pp": 20,
+          "level": 17
+        },
+        {
+          "move_id": 490,
+          "name": {
+            "de": "Fußtritt",
+            "ja": "ローキック"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 65,
+          "pp": 20,
+          "level": 17
+        },
+        {
+          "move_id": 895,
+          "name": {
+            "de": "Aquaschnitt",
+            "ja": "アクアカッター"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 70,
+          "pp": 20,
+          "level": 21
+        },
+        {
+          "move_id": 403,
+          "name": {
+            "de": "Luftschnitt",
+            "ja": "エアスラッシュ"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 75,
+          "pp": 15,
+          "level": 27
+        },
+        {
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 32
+        },
+        {
+          "move_id": 25,
+          "name": {
+            "de": "Megakick",
+            "ja": "メガトンキック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 5,
+          "level": 38
+        },
+        {
+          "move_id": 512,
+          "name": {
+            "de": "Akrobatik",
+            "ja": "アクロバット"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 55,
+          "pp": 15,
+          "level": 43
+        },
+        {
+          "move_id": 710,
+          "name": {
+            "de": "Aquadurchstoß",
+            "ja": "アクアブレイク"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 85,
+          "pp": 10,
+          "level": 47
+        },
+        {
+          "move_id": 297,
+          "name": {
+            "de": "Daunenreigen",
+            "ja": "フェザーダンス"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 52
+        },
+        {
+          "move_id": 370,
+          "name": {
+            "de": "Nahkampf",
+            "ja": "インファイト"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5,
+          "level": 58
+        },
+        {
+          "move_id": 834,
+          "name": {
+            "de": "Wellentackle",
+            "ja": "ウェーブタックル"
+          },
+          "type": {
+            "de": "Wasser"
+          },
+          "power": 120,
+          "pp": 10,
+          "level": 64
+        }
+      ]
+    },
+    {
+      "entry_name": "Lechonk",
+      "species": "Lechonk",
+      "national_dex_number": 915,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 10
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Ferkuli",
+        "ja": "グルトン",
+        "en": "Lechonk"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 915,
+        "filename": "915.png",
+        "path": "assets/pokemon/large/915.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/915.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 915,
+        "evolution_chain_id": 481
+      },
+      "description_de": "Ferkuli verschmäht alles außer besonders hochwertigem Futter. Sein Körper verströmt einen kräuterartigen Geruch, den Käfer-Pokémon nicht mögen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 574,
+          "name": {
+            "de": "Säuselstimme",
+            "ja": "チャームボイス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 5
+        },
+        {
+          "move_id": 497,
+          "name": {
+            "de": "Widerhall",
+            "ja": "エコーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 8
+        },
+        {
+          "move_id": 341,
+          "name": {
+            "de": "Lehmschuss",
+            "ja": "マッドショット"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 55,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25,
+          "level": 15
+        },
+        {
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 17
+        },
+        {
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15,
+          "level": 21
+        },
+        {
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 24
+        },
+        {
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20,
+          "level": 27
+        },
+        {
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 30
+        },
+        {
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 32
+        },
+        {
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15,
+          "level": 35
+        }
+      ]
+    },
+    {
+      "entry_name": "Oinkologne",
+      "species": "Oinkologne",
+      "national_dex_number": 916,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 11
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Fragrunz",
+        "ja": "パフュートン",
+        "en": "Oinkologne"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 916,
+        "filename": "916.png",
+        "path": "assets/pokemon/large/916.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/916.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 916,
+        "evolution_chain_id": 481
+      },
+      "description_de": "Fragrunz betört weibliche Pokémon mit dem süßen, verführerischen Duft, der von seinem ganzen Körper ausgeht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 574,
+          "name": {
+            "de": "Säuselstimme",
+            "ja": "チャームボイス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 5
+        },
+        {
+          "move_id": 497,
+          "name": {
+            "de": "Widerhall",
+            "ja": "エコーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 8
+        },
+        {
+          "move_id": 341,
+          "name": {
+            "de": "Lehmschuss",
+            "ja": "マッドショット"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 55,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25,
+          "level": 15
+        },
+        {
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 17
+        },
+        {
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15,
+          "level": 23
+        },
+        {
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20,
+          "level": 26
+        },
+        {
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 27
+        },
+        {
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 34
+        },
+        {
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 38
+        },
+        {
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15,
+          "level": 42
+        },
+        {
+          "move_id": 414,
+          "name": {
+            "de": "Erdkräfte",
+            "ja": "だいちのちから"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 48
+        },
+        {
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "ja": "ゲップ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 10,
+          "level": 54
+        }
+      ]
+    },
+    {
+      "entry_name": "Oinkologne (Female)",
+      "species": "Oinkologne (Female)",
+      "national_dex_number": 916,
+      "types": [
+        "Normal",
+        "Normal"
+      ],
+      "regional_dex": [],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Fragrunz",
+        "ja": "パフュートン",
+        "en": "Oinkologne"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Weibliche Form durch Entwicklung eines weiblichen Ferkuli.",
+        "confidence": "medium",
+        "source": "Bulbapedia availability / Paldea Pokédex plus in-game form mechanics; form-level route inferred where noted"
+      },
+      "image": {
+        "national_dex_number": 916,
+        "filename": "916.png",
+        "path": "assets/pokemon/large/916.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/916.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 916,
+        "evolution_chain_id": 481
+      },
+      "description_de": "Fragrunz betört weibliche Pokémon mit dem süßen, verführerischen Duft, der von seinem ganzen Körper ausgeht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 39,
+          "name": {
+            "de": "Rutenschlag",
+            "ja": "しっぽをふる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 574,
+          "name": {
+            "de": "Säuselstimme",
+            "ja": "チャームボイス"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 3
+        },
+        {
+          "move_id": 497,
+          "name": {
+            "de": "Widerhall",
+            "ja": "エコーボイス"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 6
+        },
+        {
+          "move_id": 341,
+          "name": {
+            "de": "Lehmschuss",
+            "ja": "マッドショット"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 55,
+          "pp": 15,
+          "level": 9
+        },
+        {
+          "move_id": 343,
+          "name": {
+            "de": "Bezirzer",
+            "ja": "ほしがる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 60,
+          "pp": 25,
+          "level": 12
+        },
+        {
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 15
+        },
+        {
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15,
+          "level": 17
+        },
+        {
+          "move_id": 281,
+          "name": {
+            "de": "Gähner",
+            "ja": "あくび"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 23
+        },
+        {
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20,
+          "level": 28
+        },
+        {
+          "move_id": 526,
+          "name": {
+            "de": "Kraftschub",
+            "ja": "ふるいたてる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 30
+        },
+        {
+          "move_id": 253,
+          "name": {
+            "de": "Aufruhr",
+            "ja": "さわぐ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 34
+        },
+        {
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15,
+          "level": 39
+        },
+        {
+          "move_id": 414,
+          "name": {
+            "de": "Erdkräfte",
+            "ja": "だいちのちから"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 45
+        },
+        {
+          "move_id": 562,
+          "name": {
+            "de": "Rülpser",
+            "ja": "ゲップ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 10,
+          "level": 51
+        }
+      ]
+    },
+    {
+      "entry_name": "Tarountula",
+      "species": "Tarountula",
+      "national_dex_number": 917,
+      "types": [
+        "Bug",
+        "Bug"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 12
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Tarundel",
+        "ja": "タマンチュラ",
+        "en": "Tarountula"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 917,
+        "filename": "917.png",
+        "path": "assets/pokemon/large/917.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/917.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 917,
+        "evolution_chain_id": 482
+      },
+      "description_de": "Der Faden, den Tarundel an seinem Hinterleib absondert, ist so stark wie Draht. Forschende untersuchen noch immer, worin das Geheimnis seiner Festigkeit liegt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 81,
+          "name": {
+            "de": "Fadenschuss",
+            "ja": "いとをはく"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": null,
+          "pp": 40,
+          "level": 1
+        },
+        {
+          "move_id": 522,
+          "name": {
+            "de": "Käfertrutz",
+            "ja": "むしのていこう"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 50,
+          "pp": 20,
+          "level": 5
+        },
+        {
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10,
+          "level": 8
+        },
+        {
+          "move_id": 364,
+          "name": {
+            "de": "Offenlegung",
+            "ja": "フェイント"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 30,
+          "pp": 10,
+          "level": 11
+        },
+        {
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20,
+          "level": 14
+        },
+        {
+          "move_id": 335,
+          "name": {
+            "de": "Rückentzug",
+            "ja": "とおせんぼう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5,
+          "level": 18
+        },
+        {
+          "move_id": 68,
+          "name": {
+            "de": "Konter",
+            "ja": "カウンター"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": null,

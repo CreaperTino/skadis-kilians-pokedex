@@ -1,0 +1,1000 @@
+          "name": {
+            "de": "Mülltreffer",
+            "ja": "ダストシュート"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 120,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Cyclizar",
+      "species": "Cyclizar",
+      "national_dex_number": 967,
+      "types": [
+        "Dragon",
+        "Normal"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 295
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Mopex",
+        "ja": "モトトカゲ",
+        "en": "Cyclizar"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 967,
+        "filename": "967.png",
+        "path": "assets/pokemon/large/967.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/967.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 967,
+        "evolution_chain_id": 506
+      },
+      "description_de": "Mopex kann mit einem Menschen auf dem Rücken mehr als 110 Kilometer pro Stunde erreichen. Die Körperwärme des Reiters wärmt seinen Rücken und muntert es auf.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 7,
+          "move_id": 229,
+          "name": {
+            "de": "Turbodreher",
+            "ja": "こうそくスピン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 50,
+          "pp": 40
+        },
+        {
+          "level": 11,
+          "move_id": 269,
+          "name": {
+            "de": "Verhöhner",
+            "ja": "ちょうはつ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 14,
+          "move_id": 784,
+          "name": {
+            "de": "Breitseite",
+            "ja": "ワイドブレイカー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 15
+        },
+        {
+          "level": 18,
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30
+        },
+        {
+          "level": 23,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 27,
+          "move_id": 369,
+          "name": {
+            "de": "Kehrtwende",
+            "ja": "とんぼがえり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 70,
+          "pp": 20
+        },
+        {
+          "level": 31,
+          "move_id": 880,
+          "name": {
+            "de": "Schwanzabwurf",
+            "ja": "しっぽきり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 0,
+          "pp": 10
+        },
+        {
+          "level": 36,
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 508,
+          "name": {
+            "de": "Gangwechsel",
+            "ja": "ギアチェンジ"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 406,
+          "name": {
+            "de": "Drachenpuls",
+            "ja": "りゅうのはどう"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 85,
+          "pp": 10
+        },
+        {
+          "level": 51,
+          "move_id": 38,
+          "name": {
+            "de": "Risikotackle",
+            "ja": "すてみタックル"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 15
+        },
+        {
+          "level": 57,
+          "move_id": 407,
+          "name": {
+            "de": "Drachenstoß",
+            "ja": "ドラゴンダイブ"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 100,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Orthworm",
+      "species": "Orthworm",
+      "national_dex_number": 968,
+      "types": [
+        "Steel",
+        "Steel"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 296
+        },
+        {
+          "dex": "Kitakami",
+          "number": 96
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Schlurm",
+        "ja": "ミミズズ",
+        "en": "Orthworm"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 968,
+        "filename": "968.png",
+        "path": "assets/pokemon/large/968.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/968.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 968,
+        "evolution_chain_id": 507
+      },
+      "description_de": "Schlurm lebt in trockenen Wüsten. Es hält seinen Metallkörper instand, indem es Eisen aus dem Boden aufnimmt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 35,
+          "name": {
+            "de": "Wickel",
+            "ja": "まきつく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 15,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 7,
+          "move_id": 189,
+          "name": {
+            "de": "Lehmschelle",
+            "ja": "どろかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 20,
+          "pp": 10
+        },
+        {
+          "level": 12,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 16,
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 21,
+          "move_id": 442,
+          "name": {
+            "de": "Eisenschädel",
+            "ja": "アイアンヘッド"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 26,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 30,
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 34,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 38,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 43,
+          "move_id": 231,
+          "name": {
+            "de": "Eisenschweif",
+            "ja": "アイアンテール"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 100,
+          "pp": 15
+        },
+        {
+          "level": 47,
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10
+        },
+        {
+          "level": 52,
+          "move_id": 880,
+          "name": {
+            "de": "Schwanzabwurf",
+            "ja": "しっぽきり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 0,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Glimmet",
+      "species": "Glimmet",
+      "national_dex_number": 969,
+      "types": [
+        "Rock",
+        "Poison"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 308
+        },
+        {
+          "dex": "Kitakami",
+          "number": 156
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Lumispross",
+        "ja": "キラーメ",
+        "en": "Glimmet"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 969,
+        "filename": "969.png",
+        "path": "assets/pokemon/large/969.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/969.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 969,
+        "evolution_chain_id": 508
+      },
+      "description_de": "Die giftigen Mineralkristalle von Lumispross sehen aus wie Blütenblätter. Um sich zu schützen, verstreut es giftigen Staub wie Blütenpollen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 88,
+          "name": {
+            "de": "Steinwurf",
+            "ja": "いわおとし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 7,
+          "move_id": 491,
+          "name": {
+            "de": "Säurespeier",
+            "ja": "アシッドボム"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 474,
+          "name": {
+            "de": "Giftschock",
+            "ja": "ベノムショック"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 26,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 33,
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 37,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 41,
+          "move_id": 151,
+          "name": {
+            "de": "Säurepanzer",
+            "ja": "とける"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 46,
+          "move_id": 482,
+          "name": {
+            "de": "Schlammwoge",
+            "ja": "ヘドロウェーブ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 95,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Glimmora",
+      "species": "Glimmora",
+      "national_dex_number": 970,
+      "types": [
+        "Rock",
+        "Poison"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 309
+        },
+        {
+          "dex": "Kitakami",
+          "number": 157
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Lumiflora",
+        "ja": "キラフロル",
+        "en": "Glimmora"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 970,
+        "filename": "970.png",
+        "path": "assets/pokemon/large/970.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/970.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 970,
+        "evolution_chain_id": 508
+      },
+      "description_de": "Die Blütenblätter von Lumiflora bestehen aus kristallisierter Giftenergie. Erst vor Kurzem wurde entdeckt, dass sie Tera-Kristallen ähneln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 88,
+          "name": {
+            "de": "Steinwurf",
+            "ja": "いわおとし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 390,
+          "name": {
+            "de": "Giftspitzen",
+            "ja": "どくびし"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 1,
+          "move_id": 479,
+          "name": {
+            "de": "Katapult",
+            "ja": "うちおとす"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 596,
+          "name": {
+            "de": "Schutzstacheln",
+            "ja": "ニードルガード"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 7,
+          "move_id": 491,
+          "name": {
+            "de": "Säurespeier",
+            "ja": "アシッドボム"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 40,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 246,
+          "name": {
+            "de": "Antik-Kraft",
+            "ja": "げんしのちから"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 5
+        },
+        {
+          "level": 15,
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 18,
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 22,
+          "move_id": 474,
+          "name": {
+            "de": "Giftschock",
+            "ja": "ベノムショック"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 65,
+          "pp": 10
+        },
+        {
+          "level": 26,
+          "move_id": 201,
+          "name": {
+            "de": "Sandsturm",
+            "ja": "すなあらし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 29,
+          "move_id": 120,
+          "name": {
+            "de": "Finale",
+            "ja": "じばく"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 200,
+          "pp": 5
+        },
+        {
+          "level": 33,
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 39,
+          "move_id": 408,
+          "name": {
+            "de": "Juwelenkraft",
+            "ja": "パワージェム"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 44,
+          "move_id": 151,
+          "name": {
+            "de": "Säurepanzer",
+            "ja": "とける"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 50,
+          "move_id": 482,
+          "name": {
+            "de": "Schlammwoge",
+            "ja": "ヘドロウェーブ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 95,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Greavard",
+      "species": "Greavard",
+      "national_dex_number": 971,
+      "types": [
+        "Ghost",
+        "Ghost"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 311
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Gruff",
+        "ja": "ボチ",
+        "en": "Greavard"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 971,
+        "filename": "971.png",
+        "path": "assets/pokemon/large/971.png",
+        "source_archive": "large_images_1.rar",

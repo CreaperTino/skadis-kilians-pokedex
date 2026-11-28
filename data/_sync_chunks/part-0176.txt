@@ -1,0 +1,1000 @@
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10
+        },
+        {
+          "level": 47,
+          "move_id": 667,
+          "name": {
+            "de": "Pferdestärke",
+            "ja": "１０まんばりき"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 95,
+          "pp": 10
+        },
+        {
+          "level": 51,
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 56,
+          "move_id": 12,
+          "name": {
+            "de": "Guillotine",
+            "ja": "ハサミギロチン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Capsakid",
+      "species": "Capsakid",
+      "national_dex_number": 951,
+      "types": [
+        "Grass",
+        "Grass"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 250
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Chilingel",
+        "ja": "カプサイジ",
+        "en": "Capsakid"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 951,
+        "filename": "951.png",
+        "path": "assets/pokemon/large/951.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/951.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 951,
+        "evolution_chain_id": 498
+      },
+      "description_de": "Traditionelle Gerichte aus Paldea können extrem scharf sein, weil man als Zutat die ausgefallenen Vorderzähne von Chilingel verwendet.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 670,
+          "name": {
+            "de": "Blattwerk",
+            "ja": "このは"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 4,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 10,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "ja": "はっぱカッター"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 17,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 21,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 38,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Scovillain",
+      "species": "Scovillain",
+      "national_dex_number": 952,
+      "types": [
+        "Grass",
+        "Fire"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 251
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Halupenjo",
+        "ja": "スコヴィラン",
+        "en": "Scovillain"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 952,
+        "filename": "952.png",
+        "path": "assets/pokemon/large/952.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/952.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 952,
+        "evolution_chain_id": 498
+      },
+      "description_de": "Die scharfen Stoffe im grünen Kopf von Halupenjo reizen sein Gehirn und machen es aggressiv. Wenn es einmal in Rage gerät, ist es kaum noch aufzuhalten.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30
+        },
+        {
+          "level": 1,
+          "move_id": 424,
+          "name": {
+            "de": "Feuerzahn",
+            "ja": "ほのおのキバ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 65,
+          "pp": 15
+        },
+        {
+          "level": 1,
+          "move_id": 670,
+          "name": {
+            "de": "Blattwerk",
+            "ja": "このは"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 40,
+          "pp": 40
+        },
+        {
+          "level": 4,
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25
+        },
+        {
+          "level": 10,
+          "move_id": 74,
+          "name": {
+            "de": "Wachstum",
+            "ja": "せいちょう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20
+        },
+        {
+          "level": 13,
+          "move_id": 75,
+          "name": {
+            "de": "Rasierblatt",
+            "ja": "はっぱカッター"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 55,
+          "pp": 25
+        },
+        {
+          "level": 17,
+          "move_id": 241,
+          "name": {
+            "de": "Sonnentag",
+            "ja": "にほんばれ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 5
+        },
+        {
+          "level": 21,
+          "move_id": 331,
+          "name": {
+            "de": "Kugelsaat",
+            "ja": "タネマシンガン"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30
+        },
+        {
+          "level": 24,
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15
+        },
+        {
+          "level": 28,
+          "move_id": 428,
+          "name": {
+            "de": "Zen-Kopfstoß",
+            "ja": "しねんのずつき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 33,
+          "move_id": 388,
+          "name": {
+            "de": "Sorgensamen",
+            "ja": "なやみのタネ"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 38,
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 44,
+          "move_id": 402,
+          "name": {
+            "de": "Samenbomben",
+            "ja": "タネばくだん"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 48,
+          "move_id": 76,
+          "name": {
+            "de": "Solarstrahl",
+            "ja": "ソーラービーム"
+          },
+          "type": {
+            "de": "Pflanze"
+          },
+          "power": 120,
+          "pp": 10
+        },
+        {
+          "level": 48,
+          "move_id": 315,
+          "name": {
+            "de": "Hitzekoller",
+            "ja": "オーバーヒート"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 130,
+          "pp": 5
+        }
+      ]
+    },
+    {
+      "entry_name": "Rellor",
+      "species": "Rellor",
+      "national_dex_number": 953,
+      "types": [
+        "Bug",
+        "Bug"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 254
+        },
+        {
+          "dex": "Blueberry",
+          "number": 30
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Relluk",
+        "ja": "シガロコ",
+        "en": "Rellor"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 953,
+        "filename": "953.png",
+        "path": "assets/pokemon/large/953.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/953.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 953,
+        "evolution_chain_id": 499
+      },
+      "description_de": "Relluk rollt seine Schlammkugel umher, während die Energie heranreift, die es für seine Entwicklung benötigt. Irgendwann ist der Zeitpunkt für die Entwicklung gekommen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 4,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 7,
+          "move_id": 522,
+          "name": {
+            "de": "Käfertrutz",
+            "ja": "むしのていこう"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 50,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 341,
+          "name": {
+            "de": "Lehmschuss",
+            "ja": "マッドショット"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 55,
+          "pp": 15
+        },
+        {
+          "level": 20,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10
+        },
+        {
+          "level": 35,
+          "move_id": 679,
+          "name": {
+            "de": "Anfallen",
+            "ja": "とびかかる"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 80,
+          "pp": 15
+        }
+      ]
+    },
+    {
+      "entry_name": "Rabsca",
+      "species": "Rabsca",
+      "national_dex_number": 954,
+      "types": [
+        "Bug",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 255
+        },
+        {
+          "dex": "Blueberry",
+          "number": 31
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Skarabaks",
+        "ja": "ベラカス",
+        "en": "Rabsca"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 954,
+        "filename": "954.png",
+        "path": "assets/pokemon/large/954.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/954.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 954,
+        "evolution_chain_id": 499
+      },
+      "description_de": "In der Kugel schläft ein Junges. Skarabaks rollt sie sanft mit seinen Beinen hin und her, damit das Kleine bequem weiterschlafen kann.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35
+        },
+        {
+          "level": 1,
+          "move_id": 93,
+          "name": {
+            "de": "Konfusion",
+            "ja": "ねんりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 50,
+          "pp": 25
+        },
+        {
+          "level": 1,
+          "move_id": 111,
+          "name": {
+            "de": "Einigler",
+            "ja": "まるくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 4,
+          "move_id": 28,
+          "name": {
+            "de": "Sandwirbel",
+            "ja": "すなかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": null,
+          "pp": 15
+        },
+        {
+          "level": 7,
+          "move_id": 522,
+          "name": {
+            "de": "Käfertrutz",
+            "ja": "むしのていこう"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 50,
+          "pp": 20
+        },
+        {
+          "level": 11,
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20
+        },
+        {
+          "level": 15,
+          "move_id": 60,
+          "name": {
+            "de": "Psystrahl",
+            "ja": "サイケこうせん"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 65,
+          "pp": 20
+        },
+        {
+          "level": 20,
+          "move_id": 450,
+          "name": {
+            "de": "Käferbiss",
+            "ja": "むしくい"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 60,
+          "pp": 20
+        },
+        {
+          "level": 24,
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 90,
+          "pp": 20
+        },
+        {
+          "level": 29,
+          "move_id": 326,
+          "name": {
+            "de": "Sondersensor",
+            "ja": "じんつうりき"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 20
+        },
+        {
+          "level": 35,
+          "move_id": 679,
+          "name": {
+            "de": "Anfallen",
+            "ja": "とびかかる"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 80,
+          "pp": 15
+        },
+        {
+          "level": 40,
+          "move_id": 384,
+          "name": {
+            "de": "Krafttausch",
+            "ja": "パワースワップ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 385,
+          "name": {
+            "de": "Schutztausch",
+            "ja": "ガードスワップ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 40,
+          "move_id": 683,
+          "name": {
+            "de": "Initiativetausch",
+            "ja": "スピードスワップ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 10
+        },
+        {
+          "level": 45,
+          "move_id": 405,
+          "name": {
+            "de": "Käfergebrumm",
+            "ja": "むしのさざめき"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 90,
+          "pp": 10
+        },
+        {
+          "level": 50,
+          "move_id": 94,
+          "name": {
+            "de": "Psychokinese",
+            "ja": "サイコキネシス"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 90,
+          "pp": 10
+        }
+      ]
+    },
+    {
+      "entry_name": "Flittle",
+      "species": "Flittle",
+      "national_dex_number": 955,
+      "types": [
+        "Psychic",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 263
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Flattutu",
+        "ja": "ヒラヒナ",
+        "en": "Flittle"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 955,
+        "filename": "955.png",
+        "path": "assets/pokemon/large/955.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/955.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 955,
+        "evolution_chain_id": 500
+      },
+      "description_de": "Flattutu streift durch Ödland. Wenn jemand ihm seine geliebten Beeren stiehlt, verfolgt es den Dieb und nimmt Rache.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "level": 1,
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40
+        },
+        {
+          "level": 1,
+          "move_id": 64,
+          "name": {
+            "de": "Pikser",
+            "ja": "つつく"
+          },
+          "type": {
+            "de": "Flug"
+          },
+          "power": 35,

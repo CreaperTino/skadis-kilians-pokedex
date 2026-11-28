@@ -1,0 +1,1000 @@
+            "de": "Pflanze"
+          },
+          "power": 25,
+          "pp": 30,
+          "level": 45
+        },
+        {
+          "move_id": 242,
+          "name": {
+            "de": "Knirscher",
+            "ja": "かみくだく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 50
+        },
+        {
+          "move_id": 783,
+          "name": {
+            "de": "Aura-Rad",
+            "ja": "オーラぐるま"
+          },
+          "type": {
+            "de": "Elektro"
+          },
+          "power": 110,
+          "pp": 10,
+          "level": 55
+        },
+        {
+          "move_id": 37,
+          "name": {
+            "de": "Fuchtler",
+            "ja": "あばれる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 120,
+          "pp": 10,
+          "level": 60
+        }
+      ]
+    },
+    {
+      "entry_name": "Cufant",
+      "species": "Cufant",
+      "national_dex_number": 878,
+      "types": [
+        "Steel",
+        "Steel"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 124
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Kupfanti",
+        "ja": "ゾウドウ",
+        "en": "Cufant"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 878,
+        "filename": "878.png",
+        "path": "assets/pokemon/large/878.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/878.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 878,
+        "evolution_chain_id": 460
+      },
+      "description_de": "Kupfanti gräbt mit seinem Rüssel im Boden. Es ist außerdem sehr stark und kann problemlos Lasten von mehr als fünf Tonnen tragen.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40,
+          "level": 1
+        },
+        {
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20,
+          "level": 5
+        },
+        {
+          "move_id": 249,
+          "name": {
+            "de": "Zertrümmerer",
+            "ja": "いわくだき"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 10
+        },
+        {
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20,
+          "level": 15
+        },
+        {
+          "move_id": 23,
+          "name": {
+            "de": "Stampfer",
+            "ja": "ふみつけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 20,
+          "level": 20
+        },
+        {
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 25
+        },
+        {
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 30
+        },
+        {
+          "move_id": 70,
+          "name": {
+            "de": "Stärke",
+            "ja": "かいりき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 35
+        },
+        {
+          "move_id": 442,
+          "name": {
+            "de": "Eisenschädel",
+            "ja": "アイアンヘッド"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 40
+        },
+        {
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 45
+        },
+        {
+          "move_id": 667,
+          "name": {
+            "de": "Pferdestärke",
+            "ja": "１０まんばりき"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 95,
+          "pp": 10,
+          "level": 50
+        },
+        {
+          "move_id": 276,
+          "name": {
+            "de": "Kraftkoloss",
+            "ja": "ばかぢから"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5,
+          "level": 55
+        }
+      ]
+    },
+    {
+      "entry_name": "Copperajah",
+      "species": "Copperajah",
+      "national_dex_number": 879,
+      "types": [
+        "Steel",
+        "Steel"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 125
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Patinaraja",
+        "ja": "ダイオウドウ",
+        "en": "Copperajah"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 879,
+        "filename": "879.png",
+        "path": "assets/pokemon/large/879.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/879.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 879,
+        "evolution_chain_id": 460
+      },
+      "description_de": "Patinaraja kam vor langer Zeit aus einer anderen Region und arbeitete mit den Menschen zusammen. Seine grüne Haut ist wasserabweisend.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 45,
+          "name": {
+            "de": "Heuler",
+            "ja": "なきごえ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 40,
+          "level": 1
+        },
+        {
+          "move_id": 205,
+          "name": {
+            "de": "Walzer",
+            "ja": "ころがる"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 30,
+          "pp": 20,
+          "level": 1
+        },
+        {
+          "move_id": 249,
+          "name": {
+            "de": "Zertrümmerer",
+            "ja": "いわくだき"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 523,
+          "name": {
+            "de": "Dampfwalze",
+            "ja": "じならし"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 60,
+          "pp": 20,
+          "level": 15
+        },
+        {
+          "move_id": 23,
+          "name": {
+            "de": "Stampfer",
+            "ja": "ふみつけ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 65,
+          "pp": 20,
+          "level": 20
+        },
+        {
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 25
+        },
+        {
+          "move_id": 91,
+          "name": {
+            "de": "Schaufler",
+            "ja": "あなをほる"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 30
+        },
+        {
+          "move_id": 70,
+          "name": {
+            "de": "Stärke",
+            "ja": "かいりき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 37
+        },
+        {
+          "move_id": 442,
+          "name": {
+            "de": "Eisenschädel",
+            "ja": "アイアンヘッド"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 44
+        },
+        {
+          "move_id": 583,
+          "name": {
+            "de": "Knuddler",
+            "ja": "じゃれつく"
+          },
+          "type": {
+            "de": "Fee"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 51
+        },
+        {
+          "move_id": 667,
+          "name": {
+            "de": "Pferdestärke",
+            "ja": "１０まんばりき"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 95,
+          "pp": 10,
+          "level": 58
+        },
+        {
+          "move_id": 276,
+          "name": {
+            "de": "Kraftkoloss",
+            "ja": "ばかぢから"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 120,
+          "pp": 5,
+          "level": 65
+        }
+      ]
+    },
+    {
+      "entry_name": "Duraludon",
+      "species": "Duraludon",
+      "national_dex_number": 884,
+      "types": [
+        "Steel",
+        "Dragon"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Blueberry",
+          "number": 161
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Duraludon",
+        "ja": "ジュラルドン",
+        "en": "Duraludon"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Über DLC erhältlich",
+        "details": "Im DLC-Gebiet der Blaubeer-Akademie erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 884,
+        "filename": "884.png",
+        "path": "assets/pokemon/large/884.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/884.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 884,
+        "evolution_chain_id": 465
+      },
+      "description_de": "Duraludons Körper glänzt wie poliertes Metall. Er ist zugleich leicht und sehr stabil. Allerdings rostet dieses Pokémon leicht.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 232,
+          "name": {
+            "de": "Metallklaue",
+            "ja": "メタルクロー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 50,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 249,
+          "name": {
+            "de": "Zertrümmerer",
+            "ja": "いわくだき"
+          },
+          "type": {
+            "de": "Kampf"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 6
+        },
+        {
+          "move_id": 468,
+          "name": {
+            "de": "Klauenwetzer",
+            "ja": "つめとぎ"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 319,
+          "name": {
+            "de": "Metallsound",
+            "ja": "きんぞくおん"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 40,
+          "level": 18
+        },
+        {
+          "move_id": 784,
+          "name": {
+            "de": "Breitseite",
+            "ja": "ワイドブレイカー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 15,
+          "level": 24
+        },
+        {
+          "move_id": 525,
+          "name": {
+            "de": "Drachenrute",
+            "ja": "ドラゴンテール"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 60,
+          "pp": 10,
+          "level": 30
+        },
+        {
+          "move_id": 334,
+          "name": {
+            "de": "Eisenabwehr",
+            "ja": "てっぺき"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 36
+        },
+        {
+          "move_id": 116,
+          "name": {
+            "de": "Energiefokus",
+            "ja": "きあいだめ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 42
+        },
+        {
+          "move_id": 337,
+          "name": {
+            "de": "Drachenklaue",
+            "ja": "ドラゴンクロー"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 48
+        },
+        {
+          "move_id": 430,
+          "name": {
+            "de": "Lichtkanone",
+            "ja": "ラスターカノン"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 54
+        },
+        {
+          "move_id": 368,
+          "name": {
+            "de": "Metallstoß",
+            "ja": "メタルバースト"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 60
+        },
+        {
+          "move_id": 63,
+          "name": {
+            "de": "Hyperstrahl",
+            "ja": "はかいこうせん"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 150,
+          "pp": 5,
+          "level": 66
+        }
+      ]
+    },
+    {
+      "entry_name": "Dreepy",
+      "species": "Dreepy",
+      "national_dex_number": 885,
+      "types": [
+        "Dragon",
+        "Ghost"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 305
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Grolldra",
+        "ja": "ドラメシヤ",
+        "en": "Dreepy"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 885,
+        "filename": "885.png",
+        "path": "assets/pokemon/large/885.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/885.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 885,
+        "evolution_chain_id": 466
+      },
+      "description_de": "Nachdem Grolldra als Geist-Pokémon wiedergeboren wurde, streift es durch die Gebiete, in denen es einst als Lebewesen der urzeitlichen Meere lebte.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25,
+          "level": 1
+        },
+        {
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 611,
+          "name": {
+            "de": "Plage",
+            "ja": "まとわりつく"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 20,
+          "pp": 20,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "entry_name": "Drakloak",
+      "species": "Drakloak",
+      "national_dex_number": 886,
+      "types": [
+        "Dragon",
+        "Ghost"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 306
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Phandra",
+        "ja": "ドロンチ",
+        "en": "Drakloak"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 886,
+        "filename": "886.png",
+        "path": "assets/pokemon/large/886.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/886.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 886,
+        "evolution_chain_id": 466
+      },
+      "description_de": "Phandra kann schneller als 190 Kilometer pro Stunde fliegen. Es kämpft gemeinsam mit Grolldra und kümmert sich liebevoll um sie, bis sie sich weiterentwickeln.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 44,
+          "name": {
+            "de": "Biss",
+            "ja": "かみつく"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 25,
+          "level": 1
+        },
+        {
+          "move_id": 98,
+          "name": {
+            "de": "Ruckzuckhieb",
+            "ja": "でんこうせっか"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 611,
+          "name": {
+            "de": "Plage",
+            "ja": "まとわりつく"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 20,
+          "pp": 20,
+          "level": 1
+        },
+        {
+          "move_id": 199,
+          "name": {
+            "de": "Zielschuss",
+            "ja": "ロックオン"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5,
+          "level": 6
+        },
+        {
+          "move_id": 372,
+          "name": {
+            "de": "Gewissheit",
+            "ja": "ダメおし"
+          },
+          "type": {
+            "de": "Unlicht"
+          },
+          "power": 60,
+          "pp": 10,
+          "level": 12
+        },
+        {
+          "move_id": 506,
+          "name": {
+            "de": "Bürde",
+            "ja": "たたりめ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 65,
+          "pp": 10,
+          "level": 18
+        },
+        {
+          "move_id": 97,
+          "name": {
+            "de": "Agilität",
+            "ja": "こうそくいどう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 24
+        },
+        {
+          "move_id": 458,
+          "name": {
+            "de": "Doppelschlag",
+            "ja": "ダブルアタック"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 35,
+          "pp": 10,
+          "level": 30
+        },
+        {
+          "move_id": 369,
+          "name": {
+            "de": "Kehrtwende",
+            "ja": "とんぼがえり"
+          },
+          "type": {
+            "de": "Käfer"
+          },
+          "power": 70,
+          "pp": 20,
+          "level": 36
+        },
+        {
+          "move_id": 349,
+          "name": {
+            "de": "Drachentanz",
+            "ja": "りゅうのまい"
+          },
+          "type": {
+            "de": "Drache"
+          },
+          "power": null,
+          "pp": 20,
+          "level": 42
+        },
+        {
+          "move_id": 566,
+          "name": {
+            "de": "Phantomkraft",
+            "ja": "ゴーストダイブ"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 48
+        },
+        {
+          "move_id": 36,
+          "name": {
+            "de": "Bodycheck",
+            "ja": "とっしん"

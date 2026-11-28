@@ -1,0 +1,1000 @@
+      },
+      "evolution_ref": {
+        "species_id": 934,
+        "evolution_chain_id": 489
+      },
+      "description_de": "Viele Pokémon versammeln sich um Saltigant, weil sie hoffen, von seinem mineralreichen Salz lecken zu können.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 106,
+          "name": {
+            "de": "Härtner",
+            "ja": "かたくなる"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 335,
+          "name": {
+            "de": "Rückentzug",
+            "ja": "とおせんぼう"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5,
+          "level": 1
+        },
+        {
+          "move_id": 350,
+          "name": {
+            "de": "Felswurf",
+            "ja": "ロックブラスト"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 25,
+          "pp": 10,
+          "level": 1
+        },
+        {
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 1
+        },
+        {
+          "move_id": 88,
+          "name": {
+            "de": "Steinwurf",
+            "ja": "いわおとし"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 50,
+          "pp": 15,
+          "level": 5
+        },
+        {
+          "move_id": 341,
+          "name": {
+            "de": "Lehmschuss",
+            "ja": "マッドショット"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 55,
+          "pp": 15,
+          "level": 7
+        },
+        {
+          "move_id": 317,
+          "name": {
+            "de": "Felsgrab",
+            "ja": "がんせきふうじ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 60,
+          "pp": 15,
+          "level": 10
+        },
+        {
+          "move_id": 397,
+          "name": {
+            "de": "Steinpolitur",
+            "ja": "ロックカット"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20,
+          "level": 13
+        },
+        {
+          "move_id": 29,
+          "name": {
+            "de": "Kopfnuss",
+            "ja": "ずつき"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 70,
+          "pp": 15,
+          "level": 16
+        },
+        {
+          "move_id": 864,
+          "name": {
+            "de": "Pökelsalz",
+            "ja": "しおづけ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 40,
+          "pp": 15,
+          "level": 24
+        },
+        {
+          "move_id": 105,
+          "name": {
+            "de": "Genesung",
+            "ja": "じこさいせい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 5,
+          "level": 30
+        },
+        {
+          "move_id": 157,
+          "name": {
+            "de": "Steinhagel",
+            "ja": "いわなだれ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 75,
+          "pp": 10,
+          "level": 34
+        },
+        {
+          "move_id": 446,
+          "name": {
+            "de": "Tarnsteine",
+            "ja": "ステルスロック"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 20,
+          "level": 40
+        },
+        {
+          "move_id": 484,
+          "name": {
+            "de": "Rammboss",
+            "ja": "ヘビーボンバー"
+          },
+          "type": {
+            "de": "Stahl"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 44
+        },
+        {
+          "move_id": 89,
+          "name": {
+            "de": "Erdbeben",
+            "ja": "じしん"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 100,
+          "pp": 10,
+          "level": 49
+        },
+        {
+          "move_id": 444,
+          "name": {
+            "de": "Steinkante",
+            "ja": "ストーンエッジ"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": 100,
+          "pp": 5,
+          "level": 54
+        },
+        {
+          "move_id": 153,
+          "name": {
+            "de": "Explosion",
+            "ja": "だいばくはつ"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 250,
+          "pp": 5,
+          "level": 60
+        }
+      ]
+    },
+    {
+      "entry_name": "Charcadet",
+      "species": "Charcadet",
+      "national_dex_number": 935,
+      "types": [
+        "Fire",
+        "Fire"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 165
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Knarbon",
+        "ja": "カルボウ",
+        "en": "Charcadet"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 935,
+        "filename": "935.png",
+        "path": "assets/pokemon/large/935.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/935.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 935,
+        "evolution_chain_id": 490
+      },
+      "description_de": "Wenn Knarbon kämpft, steigt seine Feuerkraft auf über 1.000 Grad Celsius. Besonders gern frisst es Beeren mit hohem Fettgehalt.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25,
+          "level": 1
+        },
+        {
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15,
+          "level": 8
+        },
+        {
+          "move_id": 83,
+          "name": {
+            "de": "Feuerwirbel",
+            "ja": "ほのおのうず"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 35,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 261,
+          "name": {
+            "de": "Irrlicht",
+            "ja": "おにび"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 16
+        },
+        {
+          "move_id": 101,
+          "name": {
+            "de": "Nachtnebel",
+            "ja": "ナイトヘッド"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 20
+        },
+        {
+          "move_id": 488,
+          "name": {
+            "de": "Nitroladung",
+            "ja": "ニトロチャージ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 50,
+          "pp": 20,
+          "level": 24
+        },
+        {
+          "move_id": 510,
+          "name": {
+            "de": "Einäschern",
+            "ja": "やきつくす"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 15,
+          "level": 28
+        },
+        {
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 32
+        }
+      ]
+    },
+    {
+      "entry_name": "Armarouge",
+      "species": "Armarouge",
+      "national_dex_number": 936,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 166
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Crimanzo",
+        "ja": "グレンアルマ",
+        "en": "Armarouge"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 936,
+        "filename": "936.png",
+        "path": "assets/pokemon/large/936.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/936.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 936,
+        "evolution_chain_id": 490
+      },
+      "description_de": "Crimanzo trägt eine Rüstung, die durch Psycho- und Feuerenergie verstärkt wurde. Damit kann es glühende Feuerbälle abfeuern.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25,
+          "level": 1
+        },
+        {
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 469,
+          "name": {
+            "de": "Rundumschutz",
+            "ja": "ワイドガード"
+          },
+          "type": {
+            "de": "Gestein"
+          },
+          "power": null,
+          "pp": 10,
+          "level": 1
+        },
+        {
+          "move_id": 595,
+          "name": {
+            "de": "Magieflamme",
+            "ja": "マジカルフレイム"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 75,
+          "pp": 10,
+          "level": 1
+        },
+        {
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15,
+          "level": 8
+        },
+        {
+          "move_id": 83,
+          "name": {
+            "de": "Feuerwirbel",
+            "ja": "ほのおのうず"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 35,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 261,
+          "name": {
+            "de": "Irrlicht",
+            "ja": "おにび"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 16
+        },
+        {
+          "move_id": 101,
+          "name": {
+            "de": "Nachtnebel",
+            "ja": "ナイトヘッド"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 20
+        },
+        {
+          "move_id": 488,
+          "name": {
+            "de": "Nitroladung",
+            "ja": "ニトロチャージ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 50,
+          "pp": 20,
+          "level": 24
+        },
+        {
+          "move_id": 510,
+          "name": {
+            "de": "Einäschern",
+            "ja": "やきつくす"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 15,
+          "level": 28
+        },
+        {
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 32
+        },
+        {
+          "move_id": 347,
+          "name": {
+            "de": "Gedankengut",
+            "ja": "めいそう"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 20,
+          "level": 37
+        },
+        {
+          "move_id": 502,
+          "name": {
+            "de": "Seitentausch",
+            "ja": "サイドチェンジ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 42
+        },
+        {
+          "move_id": 53,
+          "name": {
+            "de": "Flammenwurf",
+            "ja": "かえんほうしゃ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 90,
+          "pp": 15,
+          "level": 48
+        },
+        {
+          "move_id": 797,
+          "name": {
+            "de": "Flächenmacht",
+            "ja": "ワイドフォース"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 80,
+          "pp": 10,
+          "level": 56
+        },
+        {
+          "move_id": 890,
+          "name": {
+            "de": "Rüstungskanone",
+            "ja": "アーマーキャノン"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 120,
+          "pp": 5,
+          "level": 62
+        }
+      ]
+    },
+    {
+      "entry_name": "Ceruledge",
+      "species": "Ceruledge",
+      "national_dex_number": 937,
+      "types": [
+        "Fire",
+        "Ghost"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 167
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Azugladis",
+        "ja": "ソウブレイズ",
+        "en": "Ceruledge"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 937,
+        "filename": "937.png",
+        "path": "assets/pokemon/large/937.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/937.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 937,
+        "evolution_chain_id": 490
+      },
+      "description_de": "Azugladis entwickelte sich aus einer alten Rüstung, in der sich tiefer Groll angesammelt hatte. Es zerteilt seine Gegner ohne jede Gnade.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 43,
+          "name": {
+            "de": "Silberblick",
+            "ja": "にらみつける"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 30,
+          "level": 1
+        },
+        {
+          "move_id": 52,
+          "name": {
+            "de": "Glut",
+            "ja": "ひのこ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 40,
+          "pp": 25,
+          "level": 1
+        },
+        {
+          "move_id": 310,
+          "name": {
+            "de": "Erstauner",
+            "ja": "おどろかす"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": 30,
+          "pp": 15,
+          "level": 1
+        },
+        {
+          "move_id": 499,
+          "name": {
+            "de": "Klärsmog",
+            "ja": "クリアスモッグ"
+          },
+          "type": {
+            "de": "Gift"
+          },
+          "power": 50,
+          "pp": 15,
+          "level": 8
+        },
+        {
+          "move_id": 83,
+          "name": {
+            "de": "Feuerwirbel",
+            "ja": "ほのおのうず"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 35,
+          "pp": 15,
+          "level": 12
+        },
+        {
+          "move_id": 261,
+          "name": {
+            "de": "Irrlicht",
+            "ja": "おにび"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 16
+        },
+        {
+          "move_id": 101,
+          "name": {
+            "de": "Nachtnebel",
+            "ja": "ナイトヘッド"
+          },
+          "type": {
+            "de": "Geist"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 20
+        },
+        {
+          "move_id": 488,
+          "name": {
+            "de": "Nitroladung",
+            "ja": "ニトロチャージ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 50,
+          "pp": 20,
+          "level": 24
+        },
+        {
+          "move_id": 510,
+          "name": {
+            "de": "Einäschern",
+            "ja": "やきつくす"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 60,
+          "pp": 15,
+          "level": 28
+        },
+        {
+          "move_id": 436,
+          "name": {
+            "de": "Flammensturm",
+            "ja": "ふんえん"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 80,
+          "pp": 15,
+          "level": 32
+        },
+        {
+          "move_id": 14,
+          "name": {
+            "de": "Schwerttanz",
+            "ja": "つるぎのまい"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": null,
+          "pp": 20,
+          "level": 37
+        },
+        {
+          "move_id": 502,
+          "name": {
+            "de": "Seitentausch",
+            "ja": "サイドチェンジ"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": null,
+          "pp": 15,
+          "level": 42
+        },
+        {
+          "move_id": 891,
+          "name": {
+            "de": "Reueschwert",
+            "ja": "むねんのつるぎ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 90,
+          "pp": 10,
+          "level": 48
+        },
+        {
+          "move_id": 427,
+          "name": {
+            "de": "Psychoklinge",
+            "ja": "サイコカッター"
+          },
+          "type": {
+            "de": "Psycho"
+          },
+          "power": 70,
+          "pp": 20,
+          "level": 56
+        },
+        {
+          "move_id": 394,
+          "name": {
+            "de": "Flammenblitz",
+            "ja": "フレアドライブ"
+          },
+          "type": {
+            "de": "Feuer"
+          },
+          "power": 120,
+          "pp": 15,
+          "level": 62
+        }
+      ]
+    },
+    {
+      "entry_name": "Tadbulb",
+      "species": "Tadbulb",
+      "national_dex_number": 938,
+      "types": [
+        "Electric",
+        "Electric"
+      ],
+      "regional_dex": [
+        {
+          "dex": "Paldea",
+          "number": 170
+        }
+      ],
+      "availability": "Karmesin/Purpur-kompatibel laut Spieldatensatz; Erwerbsweg noch nicht klassifiziert",
+      "names": {
+        "de": "Blipp",
+        "ja": "ズピカ",
+        "en": "Tadbulb"
+      },
+      "name_source": {
+        "species": "PokeAPI pokemon_species_names.csv",
+        "form": null
+      },
+      "acquisition": {
+        "category": "Regulär fangbar",
+        "details": "Im Grundspiel (Paldea) erhältlich.",
+        "confidence": "high"
+      },
+      "image": {
+        "national_dex_number": 938,
+        "filename": "938.png",
+        "path": "assets/pokemon/large/938.png",
+        "source_archive": "large_images_1.rar",
+        "source_member": "large_images_1/938.png",
+        "resolution_class": "high-resolution base image",
+        "variant": "base"
+      },
+      "evolution_ref": {
+        "species_id": 938,
+        "evolution_chain_id": 491
+      },
+      "description_de": "Blipp schwebt mithilfe der Elektrizität, die es in seinem Körper speichert. Wenn Gewitterwolken aufziehen, steigt es noch höher in die Luft.",
+      "description_source": "pokemon(2).csv – englischer Pokédex-Text, sinngemäß und kindgerecht ins Deutsche übertragen",
+      "level_up_moves": [
+        {
+          "move_id": 33,
+          "name": {
+            "de": "Tackle",
+            "ja": "たいあたり"
+          },
+          "type": {
+            "de": "Normal"
+          },
+          "power": 40,
+          "pp": 35,
+          "level": 1
+        },
+        {
+          "move_id": 189,
+          "name": {
+            "de": "Lehmschelle",
+            "ja": "どろかけ"
+          },
+          "type": {
+            "de": "Boden"
+          },
+          "power": 20,
+          "pp": 10,
