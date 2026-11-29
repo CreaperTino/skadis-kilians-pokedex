@@ -23,6 +23,20 @@ Die Datenbank enthält deutsche, japanische (Originalschrift) und englische Pok�
 
 Die Entwicklungsfamilien und Entwicklungsbedingungen liegen zusätzlich und getrennt in `data/evolution_chains.json`. Die Zuordnung umfasst 733 Arten und 826 Formeinträge. Formabhängige Bedingungen werden für die kompakte Darstellung im PDF teilweise zusammengefasst.
 
+## Verbindliche Layoutvorgaben für das Pokédex-PDF
+
+Das gewünschte Pokédex-Layout orientiert sich an einer festen A4-Mastervorlage im Sammelkartenstil. Die äußere Gestaltung und die Positionen der Inhaltsbereiche sind fest vorgegeben und dürfen nicht automatisch verschoben, vergrößert oder verkleinert werden.
+
+- **Grundlayout:** A4-Seite mit goldgelbem Außenrahmen. Als Hintergrund dient eine zum Pokémon-Typ passende Gestaltung aus den 18 Pokémon-Typen. Darüber liegt ein fester, transparenter Rahmen.
+- **Pokémon-Kopfbereich:** Pokémon-Nummer und deutscher Name, japanischer Originalname sowie englischer Name und Typ(en).
+- **Pokédex-Eintrag (grüner Bereich):** Die Beschreibung wird in dem dafür vorgesehenen festen Feld dargestellt.
+- **Entwicklungsbaum (roter Bereich):** Es werden ausschließlich tatsächlich vorhandene Vor- und Weiterentwicklungen angezeigt. Leere Platzhalterboxen entfallen. Bei Verzweigungen passt sich die Anordnung sowie die Größe von Pokémon-Abbildungen und Beschriftungen an den verfügbaren Platz an.
+- **Erhalt / Fundort:** Die Angaben zum Erhalt des Pokémon der aktuellen Pokédex-Seite stehen immer am unteren Rand des Entwicklungsbereichs – auch dann, wenn das Pokémon eine Entwicklungsreihe besitzt. Bei Pokémon ohne Entwicklung kann der übrige Bereich für diese Angaben genutzt werden. Verwendet werden ausschließlich die vorhandenen JSON-Felder `acquisition.category` und `acquisition.details`; fehlende Angaben werden nicht erfunden oder aus anderen Einträgen der Entwicklungsfamilie übernommen.
+- **Attacken (blauer Bereich):** Die Feldgröße und Position bleiben fest. Es erscheinen nur tatsächlich vorhandene Level-up-Attacken, ohne Leerzeilen. Die Anzahl der Tabellenzeilen entspricht exakt der Anzahl der Attacken des jeweiligen Eintrags. Zeilenhöhe und Schriftgröße werden gemeinsam so angepasst, dass die Tabelle die verfügbare Höhe ausfüllt und die Inhalte lesbar bleiben. Dafür gelten sinnvolle Mindest- und Höchstwerte für die Schriftgröße.
+- **Priorität bei der Anpassung:** Zuerst bleiben die Geometrie der Mastervorlage und die inhaltliche Richtigkeit erhalten. Danach werden ausschließlich die dynamischen Inhalte innerhalb der festgelegten Bereiche passend angeordnet und skaliert.
+
+Diese Vorgaben beschreiben das verbindliche Ziel-Layout. Die vollständige technische Umsetzung im PDF-Generator ist ein eigener Umsetzungsschritt; ein bereits erfolgreicher PDF-Build belegt daher nicht automatisch, dass alle hier beschriebenen Layoutregeln schon umgesetzt sind.
+
 ## Bilder
 
 Die Pokémon-Abbildungen liegen im Verzeichnis `assets/pokemon/large/` und werden mit **Git Large File Storage (Git LFS)** versioniert. Die Datenbank verweist über `image.path` auf die jeweiligen Bilddateien. Beim PDF-Build wird das Repository einschließlich der LFS-Dateien ausgecheckt.
@@ -53,6 +67,7 @@ Der Generator liegt unter `tools/build_pokedex_from_json.py`. Er erstellt das PD
 - `assets/pokemon/large/` – Pokémon-Abbildungen (Git LFS).
 - `tools/build_pokedex_from_json.py` – PDF-Generator.
 - `.github/workflows/build-pokedex-full.yml` – Workflow zur Prüfung und PDF-Erstellung.
+- `docs/POKEDEX_LAYOUT_RULES.md` – verbindliche technische Layoutregeln für die Umsetzung der A4-Mastervorlage.
 
 ## Quellen und Datenhinweise
 
