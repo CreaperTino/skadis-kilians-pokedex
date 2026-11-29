@@ -27,7 +27,21 @@ Die Entwicklungsfamilien und Entwicklungsbedingungen liegen zusätzlich und getr
 
 Das gewünschte Pokédex-Layout orientiert sich an einer festen A4-Mastervorlage im Sammelkartenstil. Die äußere Gestaltung und die Positionen der Inhaltsbereiche sind fest vorgegeben und dürfen nicht automatisch verschoben, vergrößert oder verkleinert werden.
 
-- **Grundlayout:** A4-Seite mit goldgelbem Außenrahmen. Als Hintergrund dient eine zum Pokémon-Typ passende Gestaltung aus den 18 Pokémon-Typen. Darüber liegt ein fester, transparenter Rahmen.
+### Ebenen und Hintergrund
+
+Die PDF-Seite wird aus drei Ebenen aufgebaut. Die Reihenfolge ist verbindlich:
+
+1. **Typabhängiger Hintergrund ganz hinten:** Für jeden der 18 Pokémon-Typen ist eine eigene Hintergrundgestaltung vorgesehen.
+2. **Feste, transparente A4-Mastervorlage darüber:** Der goldgelbe Außenrahmen und die fest gestalteten Felder liegen über dem Hintergrund. Transparente Bereiche der Vorlage müssen den Typ-Hintergrund durchscheinen lassen.
+3. **Dynamische Pokémon-Inhalte ganz vorne:** Pokémon-Daten, Bilder, Entwicklungsbaum, Erhalt-Informationen und Attackentabelle werden in die dafür vorgesehenen Bereiche gesetzt.
+
+Der Hintergrund darf weder den Masterrahmen noch Texte oder andere dynamische Inhalte beeinträchtigen. Die Mastervorlage selbst bleibt in ihrer Geometrie und Gestaltung unverändert. Bei einem Pokémon mit zwei Typen wird für die Hintergrundauswahl zunächst der Primärtyp verwendet; beide Typen werden weiterhin im Kopfbereich angezeigt.
+
+**Wichtig:** Die Transparenz der Master-PDF muss vor der Umsetzung technisch geprüft werden. Weiße, nicht transparente Flächen würden den darunterliegenden Typ-Hintergrund verdecken. Die Vorlage darf deshalb nicht einfach als undurchsichtiges Seitenbild über den Hintergrund gelegt werden.
+
+### Inhaltsbereiche
+
+- **Grundlayout:** A4-Seite mit goldgelbem Außenrahmen. Die Typ-Hintergründe werden passend zu den 18 Pokémon-Typen bereitgestellt.
 - **Pokémon-Kopfbereich:** Pokémon-Nummer und deutscher Name, japanischer Originalname sowie englischer Name und Typ(en).
 - **Pokédex-Eintrag (grüner Bereich):** Die Beschreibung wird in dem dafür vorgesehenen festen Feld dargestellt.
 - **Entwicklungsbaum (roter Bereich):** Es werden ausschließlich tatsächlich vorhandene Vor- und Weiterentwicklungen angezeigt. Leere Platzhalterboxen entfallen. Bei Verzweigungen passt sich die Anordnung sowie die Größe von Pokémon-Abbildungen und Beschriftungen an den verfügbaren Platz an.
@@ -36,6 +50,16 @@ Das gewünschte Pokédex-Layout orientiert sich an einer festen A4-Mastervorlage
 - **Priorität bei der Anpassung:** Zuerst bleiben die Geometrie der Mastervorlage und die inhaltliche Richtigkeit erhalten. Danach werden ausschließlich die dynamischen Inhalte innerhalb der festgelegten Bereiche passend angeordnet und skaliert.
 
 Diese Vorgaben beschreiben das verbindliche Ziel-Layout. Die vollständige technische Umsetzung im PDF-Generator ist ein eigener Umsetzungsschritt; ein bereits erfolgreicher PDF-Build belegt daher nicht automatisch, dass alle hier beschriebenen Layoutregeln schon umgesetzt sind.
+
+## Master-PDF und benötigte Hintergrunddateien
+
+Die originale A4-Mastervorlage wurde in dieser Unterhaltung bereitgestellt, liegt aber **noch nicht als Datei im GitHub-Repository**. Der Upload ist für den nächsten Schritt am PC vorgesehen.
+
+- Vorgesehener Ablageort der Mastervorlage: `assets/pokedex_master_v1_frame.pdf`.
+- Nach dem Upload muss geprüft werden, ob die Vorlage echte transparente Bereiche enthält und ob ihre Seitengröße und Ausrichtung exakt zum A4-Generator passen.
+- Die 18 typabhängigen Hintergrunddateien müssen ebenfalls im Repository vorhanden sein bzw. dort ergänzt werden. Sie werden getrennt von der Mastervorlage verwaltet.
+- Erst wenn die Master-PDF und die benötigten Hintergründe im Repository liegen, kann der Generator sie zuverlässig aus dem Repository laden.
+- Bis dahin darf der PDF-Generator nicht so geändert werden, dass eine nicht vorhandene Master-PDF als bereits verfügbare Datei vorausgesetzt wird.
 
 ## Bilder
 
@@ -65,6 +89,8 @@ Der Generator liegt unter `tools/build_pokedex_from_json.py`. Er erstellt das PD
 - `data/scarlet_violet_playable_pokemon.json` – vollständige Pokémon-, Form-, Beschreibungs-, Bildreferenz- und Level-up-Attackendaten.
 - `data/evolution_chains.json` – Entwicklungsfamilien und Entwicklungsbedingungen.
 - `assets/pokemon/large/` – Pokémon-Abbildungen (Git LFS).
+- `assets/pokedex_master_v1_frame.pdf` – vorgesehene A4-Mastervorlage (noch am PC hochzuladen).
+- `assets/backgrounds/types/` – vorgesehener Ablageort für die 18 Typ-Hintergründe; Verzeichnis/Dateien müssen vor dem Generator-Build angelegt bzw. bestätigt werden.
 - `tools/build_pokedex_from_json.py` – PDF-Generator.
 - `.github/workflows/build-pokedex-full.yml` – Workflow zur Prüfung und PDF-Erstellung.
 - `docs/POKEDEX_LAYOUT_RULES.md` – verbindliche technische Layoutregeln für die Umsetzung der A4-Mastervorlage.
