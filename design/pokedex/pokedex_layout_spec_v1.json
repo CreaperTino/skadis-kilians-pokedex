@@ -1,0 +1,81 @@
+{
+  "document": "Skadi & Kilians Pokédex",
+  "layout_id": "pokedex_master_v1",
+  "version": "1.0",
+  "status": "frozen",
+  "page": {
+    "format": "A4",
+    "orientation": "portrait",
+    "one_page_per_pokemon": true,
+    "print_scale": "100%",
+    "reference_artwork_pixels": {
+      "width": 1024,
+      "height": 1536
+    },
+    "note": "The approved print test was A4. The raster artwork is a visual reference only; exact production geometry must be measured in the PDF/SVG implementation."
+  },
+  "design": {
+    "style": "collectible-card-inspired Pokédex page",
+    "frame": "metallic gold/yellow, fixed across all Pokémon",
+    "layers_back_to_front": [
+      "type_specific_background",
+      "fixed_gold_frame",
+      "pokemon_data_and_artwork"
+    ],
+    "type_backgrounds": 18,
+    "fonts": {
+      "pokemon_names_and_headings": "Orbitron",
+      "pokedex_data_and_numbers": "Rajdhani",
+      "japanese_names_and_descriptions": "M PLUS Rounded 1c"
+    }
+  },
+  "sections": {
+    "header": {
+      "top_line": [
+        "German Pokémon name",
+        "Japanese Pokémon name"
+      ],
+      "second_line": "English Pokémon name",
+      "language_labels": false
+    },
+    "main": {
+      "left": "Pokémon artwork",
+      "right_top": "Type badges",
+      "right_bottom": "German Pokédex entry"
+    },
+    "evolution": {
+      "fixed_area": true,
+      "supports_at_least": 8,
+      "branching": true,
+      "empty_slots_remain": true,
+      "same_frame_for_pokemon_without_evolutions": true
+    },
+    "level_up_attacks": {
+      "fixed_area": true,
+      "rows": 33,
+      "columns": [
+        "Level",
+        "Attack name (German)",
+        "Attack name (Japanese)",
+        "Type",
+        "Power",
+        "PP"
+      ],
+      "all_rows_on_one_page": true,
+      "print_test": "User confirmed all 33 attack rows were readable on the A4 test print."
+    }
+  },
+  "fixed_rules": [
+    "Exactly one A4 page per Pokémon.",
+    "Use one identical frame for every Pokémon.",
+    "Do not resize or rearrange sections for Pokémon with fewer or no evolutions.",
+    "Unused evolution positions remain empty.",
+    "Do not add height, weight, or egg group fields unless those data are added to the project database and the layout is explicitly revised.",
+    "Layout changes require a new version; V1.0 remains frozen."
+  ],
+  "assets": {
+    "reference_image": "pokedex_master_v1_reference.png",
+    "future_vector_frame": "to_be_created",
+    "future_type_backgrounds": "18 separate files"
+  }
+}
