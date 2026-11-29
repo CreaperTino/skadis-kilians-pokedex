@@ -1,12 +1,40 @@
 # Pokédex-Schriftarten
 
-## Eingebundene Originaldateien
-- Orbitron Variable: `Orbitron-Variable.ttf` — für Pokémon-Namen und Überschriften.
-- Rajdhani Medium: `Rajdhani-Medium.ttf` — für Pokédex-Daten und Nummern.
-- Die jeweiligen SIL Open Font License-Dateien liegen direkt im Familienordner.
+## Festgelegte Schriftverwendung
 
-## M PLUS Rounded 1c – noch ausstehend
-Die Familie ist für japanische Namen und Beschreibungen verbindlich vorgesehen. Die vollständige Regular-TTF-Datei aus Google Fonts ist ca. 3,39 MB groß; der verfügbare Dateiabruf hat sie nicht übertragen (leerer Binärinhalt). Daher wird sie hier ausdrücklich noch nicht als eingebunden markiert. Quelle: https://github.com/google/fonts/tree/main/ofl/mplusrounded1c ; Upstream-Projekt: https://github.com/coz-m/MPLUS_FONTS . Die OFL-Lizenz liegt bereits in diesem Ordner.
+- **Orbitron Variable** — Pokémon-Namen und Überschriften.
+  - Datei: `assets/fonts/Orbitron/Orbitron-Variable.ttf`
+- **Rajdhani Medium** — Pokédex-Daten und Nummern.
+  - Datei: `assets/fonts/Rajdhani/Rajdhani-Medium.ttf`
+- **M PLUS Rounded 1c Regular** — japanische Namen, Beschreibungen und Attackennamen.
+  - Zieldatei: `assets/fonts/M_PLUS_Rounded_1c/MPLUSRounded1c-Regular.ttf`
 
-## Status
-Orbitron und Rajdhani sind als Original-TTFs abgelegt. Die PDF-Einbettung und Glyphenprüfung stehen noch aus. M PLUS Rounded 1c muss vor Abschluss von Schritt 2 vollständig ergänzt und anschließend auf japanische Kanji/Kana geprüft werden.
+Die jeweiligen SIL Open Font License-Dateien liegen in den zugehörigen Familienordnern.
+
+## M PLUS Rounded 1c – vorbereitet, GitHub-Upload steht noch aus
+
+Die einzelne Datei `MPLUSRounded1c-Regular.ttf` wurde bereitgestellt und technisch geprüft. Sie ist eine TrueType-Schriftdatei mit rund 6,5 MB und enthält die benötigten japanischen Kana- und Kanji-Zeichen. Ein Test mit ReportLab war erfolgreich.
+
+**Wichtig:** Die TTF-Datei ist noch nicht in diesem GitHub-Repository vorhanden. Sie muss am PC einmalig über GitHub Desktop in den oben genannten Zielordner kopiert und committed werden.
+
+### Upload über GitHub Desktop
+
+1. Repository `skadis-kilians-pokedex` lokal öffnen.
+2. Datei `MPLUSRounded1c-Regular.ttf` nach `assets/fonts/M_PLUS_Rounded_1c/` kopieren.
+3. Commit-Nachricht: `Add M PLUS Rounded 1c font`.
+4. Commit auf `main` erstellen und anschließend `Push origin` ausführen.
+
+Nicht das ZIP-Paket hochladen, sondern ausschließlich die einzelne TTF-Datei.
+
+Quelle: [Google Fonts – M PLUS Rounded 1c](https://github.com/google/fonts/tree/main/ofl/mplusrounded1c) · [Upstream-Projekt](https://github.com/coz-m/MPLUS_FONTS)
+
+## Technischer Umsetzungsstatus
+
+- [x] Orbitron- und Rajdhani-TTF-Dateien im Repository vorhanden.
+- [x] M PLUS Rounded 1c Regular lokal bereitgestellt und auf japanische Glyphen geprüft.
+- [ ] M PLUS Rounded 1c TTF in das Repository übertragen.
+- [ ] PDF-Generator auf die drei festgelegten Schriftfamilien umstellen und die Schriftdateien einbetten.
+- [ ] GitHub-Workflow so anpassen, dass die Repository-Schriften beim PDF-Build verwendet und geprüft werden.
+- [ ] Erzeugte Test-PDF auf japanische Zeichen und korrekte Darstellung prüfen.
+
+Bis die TTF-Datei im Repository liegt, darf der Generator nicht so geändert werden, dass er diese Datei bereits zwingend voraussetzt. Die bisherige japanische Ersatzschrift bleibt bis zur vollständigen Umstellung aktiv.
