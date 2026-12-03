@@ -1,0 +1,29 @@
+
+# Python Cache-Dateien
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generierte PDF-Dateien
+output/
+font_test_*.pdf
+test_pokedex.pdf
+
+# Temporäre Dateien
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+# Lokale Hintergrund-Fusionen und Bildtests
+*_Ueberblendung_*.png
+*_Fusion_*.png
+
+# Lokale PDF-Testergebnisse
+test_*.pdf
+
+# Lokale Test- und Arbeitsdateien
+*.bak
+*.temp
+# Lokale Sicherungen und Testskripte
+backups/
+tests/

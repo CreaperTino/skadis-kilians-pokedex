@@ -1,0 +1,179 @@
+POKÉDEX-PROJEKT PDF-GENERATOR – TECHNISCHE NOTIZ
+Hintergrund-Überblendung Version 4 Stand: 02.12.2026
+
+1.  ZIEL
+
+Zwei separate Pokémon-Typenhintergründe werden im späteren
+Python-PDF-Generator dynamisch zu einem gemeinsamen A4-Hintergrund
+kombiniert.
+
+-   Primärer Typ: linke Seite
+-   Sekundärer Typ: rechte Seite
+-   Die Überblendung wird vollständig programmatisch berechnet.
+-   Es wird keine Bild-KI für die Kombination benötigt.
+-   Die Originaldateien der 18 Typenhintergründe bleiben unverändert und
+    separat gespeichert.
+
+2.  VERBINDLICHE AUSGABEEIGENSCHAFTEN
+
+-   DIN A4 Hochformat
+-   2480 × 3508 Pixel
+-   RGB
+-   PNG
+-   300 DPI Metadaten
+
+3.  ÜBERBLENDUNGSLOGIK – VERSION 4
+
+Die horizontale Bildbreite wird in vier Viertel unterteilt.
+
+Position Primärer Typ Sekundärer Typ 0–25 % 100 % 0 % 25–50 % 100 % → 50
+% 0 % → 50 % Bildmitte (50 %) 50 % 50 % 50–75 % 50 % → 0 % 50 % → 100 %
+75–100 % 0 % 100 %
+
+Wichtig: - Der Übergang ist weich und kontinuierlich. - Die Gewichtungen
+beider Bilder addieren sich an jeder horizontalen Position zu exakt 100
+%. - Es entsteht dadurch kein weißer Streifen aufgrund fehlender
+Bilddeckung. - Die Überblendung erfolgt durch direkte gewichtete
+Mischung der Bildpixel, nicht durch zwei getrennte Alpha-Ebenen über
+einer weißen Fläche.
+
+Mathematische Definition:
+
+t(x) = clamp((x - 0.25) / 0.50, 0, 1)
+
+Gewicht primärer Typ = 1 - t(x) Gewicht sekundärer Typ = t(x)
+
+Damit gilt für alle x: Gewicht primärer Typ + Gewicht sekundärer Typ =
+1.0
+
+Pixelmischung: Ergebnis(x,y) = Primärbild(x,y) * (1 - t(x)) +
+Sekundärbild(x,y) * t(x)
+
+4.  PYTHON-REFERENZIMPLEMENTIERUNG
+
+Benötigte Bibliotheken: - Pillow - NumPy
+
+Code:
+
+from PIL import Image import numpy as np
+
+A4_WIDTH = 2480 A4_HEIGHT = 3508 DPI = (300, 300)
+
+def fit_to_a4(image): “““Skaliert ein Bild proportional und beschneidet
+mittig auf A4.”“” image = image.convert(“RGB”) src_w, src_h = image.size
+target_ratio = A4_WIDTH / A4_HEIGHT
+
+    if src_w / src_h > target_ratio:
+        new_w = round(src_w * A4_HEIGHT / src_h)
+        new_h = A4_HEIGHT
+    else:
+        new_w = A4_WIDTH
+        new_h = round(src_h * A4_WIDTH / src_w)
+
+    image = image.resize((new_w, new_h), Image.Resampling.LANCZOS)
+
+    left = (new_w - A4_WIDTH) // 2
+    top = (new_h - A4_HEIGHT) // 2
+
+    return image.crop((
+        left,
+        top,
+        left + A4_WIDTH,
+        top + A4_HEIGHT
+    ))
+
+def blend_type_backgrounds_v4(primary_image, secondary_image):
+“““Kombiniert zwei Typenhintergründe nach Überblendung Version 4.
+
+    Primärer Typ links, sekundärer Typ rechts.
+    0–25 %: primärer Typ vollständig.
+    25–75 %: weicher, linearer Übergang.
+    75–100 %: sekundärer Typ vollständig.
+
+    Die beiden Gewichtungen ergeben an jeder x-Position 100 %.
+    """
+    primary = fit_to_a4(primary_image)
+    secondary = fit_to_a4(secondary_image)
+
+    primary_array = np.asarray(primary, dtype=np.float32)
+    secondary_array = np.asarray(secondary, dtype=np.float32)
+
+    x = np.linspace(0.0, 1.0, A4_WIDTH, dtype=np.float32)
+
+    secondary_weight = np.clip(
+        (x - 0.25) / 0.50,
+        0.0,
+        1.0
+    )
+    primary_weight = 1.0 - secondary_weight
+
+    primary_weight = primary_weight[None, :, None]
+    secondary_weight = secondary_weight[None, :, None]
+
+    result = (
+        primary_array * primary_weight
+        + secondary_array * secondary_weight
+    )
+
+    result = np.clip(result, 0, 255).astype(np.uint8)
+
+    return Image.fromarray(result, mode="RGB")
+
+def save_type_background_v4(primary_path, secondary_path, output_path):
+“““Lädt, kombiniert und speichert zwei Typenhintergründe als A4-PNG.”“”
+primary = Image.open(primary_path) secondary =
+Image.open(secondary_path)
+
+    combined = blend_type_backgrounds_v4(primary, secondary)
+    combined.save(output_path, format="PNG", dpi=DPI, optimize=True)
+
+    # Technische Endkontrolle
+    check = Image.open(output_path)
+    assert check.size == (A4_WIDTH, A4_HEIGHT)
+    assert check.mode == "RGB"
+    assert check.format == "PNG"
+
+    return output_path
+
+5.  EINBINDUNG IN DEN SPÄTEREN PDF-GENERATOR
+
+Vorgesehener Ablauf:
+
+1.  Pokémon-Datensatz aus der Datenbank lesen.
+2.  Primären und sekundären Typ bestimmen.
+3.  Passende Typenhintergründe aus dem Asset-Verzeichnis laden.
+4.  Bei einem Pokémon mit nur einem Typ: Einzelhintergrund verwenden.
+5.  Bei zwei Typen: blend_type_backgrounds_v4() aufrufen.
+6.  Kombinierten Hintergrund als unterste PDF-Ebene platzieren.
+7.  Den freigegebenen goldenen Masterrahmen darüberlegen.
+8.  Pokémon-Abbildung und dynamische Pokédex-Daten darüber platzieren.
+9.  PDF-Seite erzeugen.
+
+Die kombinierte Hintergrunddatei kann optional zwischengespeichert
+werden. Ein Cache-Schlüssel sollte beide Typen und die Versionsnummer
+enthalten, zum Beispiel: normal__gift__v4
+
+6.  WICHTIGE ENTWICKLUNGSHINWEISE
+
+-   Die Referenzimplementierung verwendet eine lineare Gewichtung im
+    Übergangsbereich.
+-   Die Gewichtungssumme ist rechnerisch immer 1.0 (100 %).
+-   Es handelt sich um eine direkte RGB-Pixelmischung. Das ist nicht
+    dasselbe wie zwei unabhängige Alpha-Compositing-Schritte über Weiß.
+-   Die Funktion ist für die spätere Integration gedacht und wurde mit
+    den Normal- und Gift-Hintergründen als Prototyp getestet.
+-   Vor der endgültigen Generatorfreigabe sind weitere
+    Typenkombinationen visuell zu prüfen, insbesondere Kombinationen mit
+    stark unterschiedlichen Helligkeiten oder Farben.
+-   Bei der PDF-Ausgabe muss die Platzierung auf A4 proportional
+    erfolgen; keine Verzerrung.
+
+7.  PROJEKTENTSCHEIDUNG
+
+Verbindlicher Name: Überblendung Version 4.
+
+Die Überblendung entsteht später dynamisch im Python-PDF-Generator. Es
+werden keine vorab generierten KI-Kombinationsbilder in der Datenbank
+benötigt.
+
+Die 18 Typenhintergründe bleiben einzelne, austauschbare Bilddateien.

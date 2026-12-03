@@ -21,6 +21,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.platypus import (
     BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, PageBreak,
@@ -83,35 +84,37 @@ def page_chrome(canvas, doc):
         canvas.circle(w/2, h*0.68, 39*mm, stroke=1, fill=0)
         canvas.line(w/2-52*mm, h*0.68, w/2+52*mm, h*0.68)
         canvas.setFillColor(colors.white)
-        canvas.setFont("Helvetica-Bold", 25)
-        canvas.drawCentredString(w/2, h*0.38, "Skadi's & Kilian's")
+        canvas.setFont("Rajdhani", 25)
+        canvas.drawCentredString(w/2, h*0.38, "Skadi´s & Kilian´s")
         canvas.setFillColor(colors.HexColor("#f4c542"))
-        canvas.setFont("Helvetica-Bold", 31)
+        canvas.setFont("Orbitron", 31)
         canvas.drawCentredString(w/2, h*0.32, "POKÉDEX")
         canvas.setFillColor(colors.HexColor("#dce6f5"))
-        canvas.setFont("Helvetica", 11)
+        canvas.setFont("Rajdhani", 11)
         canvas.drawCentredString(w/2, h*0.26, "Karmesin & Purpur · Paldea · Kitakami · Blaubeer-Akademie")
     else:
         canvas.setStrokeColor(colors.HexColor("#222222"))
         canvas.setLineWidth(0.5)
         canvas.line(12*mm, 14*mm, w-12*mm, 14*mm)
-        canvas.setFont("Helvetica", 8)
+        canvas.setFont("Rajdhani", 8)
         canvas.setFillColor(colors.HexColor("#555555"))
-        canvas.drawString(12*mm, 9*mm, "Skadi's & Kilian's Pokédex")
+        canvas.drawString(12*mm, 9*mm, "Skadi´s & Kilian´s Pokédex")
         canvas.drawRightString(w-12*mm, 9*mm, str(doc.page))
     canvas.restoreState()
 
-pdfmetrics.registerFont(UnicodeCIDFont('HeiseiKakuGo-W5'))
+pdfmetrics.registerFont(TTFont('Orbitron', str(ROOT / 'assets/fonts/Orbitron/orbitron-Variable.ttf')))
+pdfmetrics.registerFont(TTFont('Rajdhani', str(ROOT / 'assets/fonts/Rajdhani/Rajdhani-Medium.ttf')))
+pdfmetrics.registerFont(TTFont('MPLUS', str(ROOT / 'assets/fonts/MPLUSRounded1c-Regular.ttf')))
 
 styles = getSampleStyleSheet()
-styles.add(ParagraphStyle(name="CoverTitle", parent=styles["Title"], fontName="Helvetica-Bold",
+styles.add(ParagraphStyle(name="CoverTitle", parent=styles["Title"], fontName="Rajdhani",
                           fontSize=28, leading=34, textColor=colors.white, alignment=TA_CENTER))
-styles.add(ParagraphStyle(name="DexTitle", parent=styles["Heading1"], fontSize=18, leading=22,
+styles.add(ParagraphStyle(name="DexTitle", parent=styles["Heading1"], fontName="Orbitron", fontSize=18, leading=22,
                           spaceAfter=5, textColor=colors.HexColor("#17233d")))
-styles.add(ParagraphStyle(name="Sub", parent=styles["Heading2"], fontSize=11, leading=14,
+styles.add(ParagraphStyle(name="Sub", parent=styles["Heading2"], fontName="Rajdhani", fontSize=11, leading=14,
                           spaceBefore=7, spaceAfter=3))
-styles.add(ParagraphStyle(name="Small", parent=styles["BodyText"], fontSize=8, leading=10))
-styles.add(ParagraphStyle(name="Tiny", parent=styles["BodyText"], fontSize=7, leading=8))
+styles.add(ParagraphStyle(name="Small", parent=styles["BodyText"], fontName="Rajdhani", fontSize=8, leading=10))
+styles.add(ParagraphStyle(name="Tiny", parent=styles["BodyText"], fontName="Rajdhani", fontSize=7, leading=8))
 
 def main():
     print("Lade Pokédex- und Namensdaten …")
@@ -218,7 +221,7 @@ def main():
         types = [german_types.get(t, f"Typ {t}") for t in pokemon_type_rows.get(pokemon_id, [])]
         story.append(Paragraph(f"{index:03d} · {de}", styles["DexTitle"]))
         story.append(Paragraph(
-            f"Deutsch: {de}　|　日本語: <font name='HeiseiKakuGo-W5'>{ja}</font>　|　English: {en}",
+            f"Deutsch: {de}　|　日本語: <font name='MPLUS'>{ja}</font>　|　English: {en}",
             styles["Small"]))
         story.append(Paragraph("Pokédex: " + " · ".join(dex_numbers), styles["Small"]))
         story.append(Paragraph("Typ: " + (" / ".join(types) if types else "nicht verfügbar"), styles["Small"]))
