@@ -45,6 +45,7 @@ TYPE_LABELS = {
     "Bug": "Käfer",
 }
 FIELD_COLOR = "#F4E7CB"
+COPYRIGHT_TEXT = "©Copyright Tino Meier"
 TYPE_FIELD_BOXES = ((1096, 351, 110, 35), (1252, 351, 103, 35))
 
 # Section panel interiors are inset from the fixed gold frame.
@@ -263,6 +264,9 @@ def draw_contents_pages(canvas_obj, entries: list[dict], page_width: float,
         canvas_obj.setFont(font_name, 9)
         canvas_obj.setFillColor(colors.HexColor("#45536A"))
         canvas_obj.drawCentredString(page_width / 2, 25, str(page_index + 1))
+        canvas_obj.setFont(font_name, 7.5)
+        canvas_obj.setFillColor(colors.HexColor("#17233D"))
+        canvas_obj.drawCentredString(page_width / 2, 8, COPYRIGHT_TEXT)
         canvas_obj.showPage()
 
     return toc_pages, card_pages
@@ -810,6 +814,10 @@ def draw_page(canvas_obj, entry: dict, evolution_index: dict,
             )
             x_pos += width
 
+    draw_centered_horizontal_fit(
+        canvas_obj, COPYRIGHT_TEXT, REF_W / 2, 1980, "Rajdhani", 19, 360,
+        sx, sy, page_height, "#FFFFFF", "#17233D",
+    )
     canvas_obj.showPage()
 
 
