@@ -19222,10 +19222,11 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 53,
-            "description": "Levelaufstieg; ab Level 53",
-            "verification_source": "Pokémon Database – Evolution chart",
-            "verification_url": "https://pokemondb.net/evolution",
-            "verified_against_pokemondb": true
+            "version_exclusive_game": "scarlet",
+            "description": "Levelaufstieg; ab Level 53 in Karmesin",
+            "verification_source": "Bulbapedia – Cosmog evolution data",
+            "verification_url": "https://bulbapedia.bulbagarden.net/wiki/Cosmog_(Pok%C3%A9mon)",
+            "verified_against_bulbapedia": true
           }
         },
         {
@@ -19239,10 +19240,11 @@
             "verified_in_scarlet_violet": true,
             "is_default": true,
             "minimum_level": 53,
-            "description": "Levelaufstieg; ab Level 53",
-            "verification_source": "Pokémon Database – Evolution chart",
-            "verification_url": "https://pokemondb.net/evolution",
-            "verified_against_pokemondb": true
+            "version_exclusive_game": "violet",
+            "description": "Levelaufstieg; ab Level 53 in Purpur",
+            "verification_source": "Bulbapedia – Cosmog evolution data",
+            "verification_url": "https://bulbapedia.bulbagarden.net/wiki/Cosmog_(Pok%C3%A9mon)",
+            "verified_against_bulbapedia": true
           }
         }
       ]
@@ -26071,3 +26073,4 @@
     "not_available_in_scarlet_violet_edges_in_database": 19
   }
 }
+
